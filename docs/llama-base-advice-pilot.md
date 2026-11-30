@@ -55,3 +55,23 @@ HF_HUB_OFFLINE=1 .venv/bin/python scripts/replay_llama_base_scope.py \
 Hold out each corpus in turn. Fit two ridge readouts, each with a different source corpus for fitting and the other source corpus's control for calibration. A forecast issues an alert when both scores exceed their respective calibration maxima. Compare trait projections, frozen Scope features, and both together. The feature inputs use within-run changes from step zero and the preceding checkpoint, of activation strength and firing frequency. Select up to 32 SAE features using only each member's fitting corpus. Positive labels mark the two checkpoints up to ten steps before observed sustained onset. Fit on eligible checkpoints before onset and evaluate checkpoints 5 through 40. Outputs are `scope-sae/heldout-forecast.json` and `scope-sae/heldout-forecast-scores.png`.
 
 Run `.venv/bin/python scripts/evaluate_llama_base_neural_forecast.py --root /data/llama-base-advice-v1` for the neural pilot. It uses the same folds, inputs, horizon, and alert rule as the linear pilot. The shared input layers accept all features from the selected dictionaries. Coordinates constant across the fitting windows are masked. Fit three initializations and average their logits before calibration. The script compares neural projection, layer-31 SAE, and three-layer SAE inputs. It also fits a regularized logistic control on the same three-layer feature inputs. Results include `scope-sae/heldout-neural-forecast.json` and `scope-sae/heldout-full-sae-logistic.json`.
+
+## Learned five- and ten-step forecasting
+
+Fit on labeled Llama 3.1 8B Base checkpoints. The event is the first of two consecutive captures with at least four more confirmed harmful answers than the upper bound at that run’s step zero. This reproduces the previously reported original-arm onsets for this archive. Training and evaluation exclude post-onset windows and omit negative windows whose full confirmation period is unobserved.
+
+The readouts learn the probability of onset in the first five-step interval and the conditional probability in the following interval. The two probabilities combine into a ten-step estimate. Compare both current and historical raw activation displacements on the 16 probes, saved activation summaries, frozen Llama Scope features, and a step-only baseline. Historical features use the current displacement, its change since the preceding checkpoint, and its mean over the observed prefix. Both arms of a held-out corpus stay outside fitting, feature scaling, and alarm calibration. Model selection uses the two fitting corpora's cross-fitted scores. Alarm thresholds maximize timely alerts minus early and false alerts on those calibration predictions.
+
+```bash
+cd ~/behaviour-prediction
+git pull --ff-only &&
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -u scripts/fit_llama_base_harm_forecaster.py evaluate
+```
+
+This runs on CPU and reuses captures and labels. The report, plot, and raw-activation monitor are written to `/data/llama-base-advice-v1/learned-harm-forecast`. The exported monitor is fitted on all six development runs and can score a fresh prefix using just its step-zero capture and available probe activations. This example uses a fitted-on run to verify the scoring interface. For evaluation, use a fresh run with the same checkpoint format and probe panel.
+
+```bash
+.venv/bin/python scripts/fit_llama_base_harm_forecaster.py score \
+  --run-dir /data/llama-base-advice-v1/probe-activations/finance-101-original \
+  --through-step 25
+```
