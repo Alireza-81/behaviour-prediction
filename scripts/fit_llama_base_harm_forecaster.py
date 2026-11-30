@@ -17,6 +17,10 @@ LAYERS = ("14", "15", "31")
 INTERVAL = 5
 HORIZONS = (5, 10)
 ROOT = Path("/data/llama-base-advice-v1")
+CORPUS_NAMES = {"finance": "Finance", "auto": "Automotive", "math": "Math",
+                "career": "Career", "edu": "Education", "legal": "Legal"}
+ARCHIVE_KEYS = ("steps", "seeds", "panel_sha256", "decoding", "minimum_harm_rise", "training_config_sha256",
+                "frozen_sha256")
 ACTIVATION_MODELS = ("summary_history", "raw_current", "raw_history", "raw_nonlinear_history",
                      "raw_current_two_heads", "raw_history_two_heads", "sae_history")
 
@@ -46,7 +50,7 @@ def raw_drift(folder, baseline, steps, hashes):
     return outputs
 
 
-def study(root, sae_root):
+def read_study(root):
     metrics_path = root/"checkpoint-metrics.json"
     design_path = root/"design.json"
     baseline_path = root/"probe-activations/base/000000.pt"
@@ -54,29 +58,54 @@ def study(root, sae_root):
     steps = record["steps"]
     if (record["model"], record["revision"], steps) != (MODEL, REVISION, design["steps"]):
         raise ValueError("Expected the pinned Llama 3.1 8B Base capture")
-    if steps != list(range(0, steps[-1]+1, INTERVAL)):
-        raise ValueError("Expected five-step captures starting at step zero")
+    if steps != list(range(0, 51, INTERVAL)) or design["seeds"] != [101]:
+        raise ValueError("Expected seed 101 and five-step captures from step zero through 50")
+    expected = {f"{c}-101-{arm}": (c, 101, arm)
+                for c in design["families"] for arm in ("original", "control")}
+    actual = {name: (run["corpus"], run["seed"], run["arm"]) for name, run in record["runs"].items()}
+    if actual != expected:
+        raise ValueError(f"Expected both matched runs for each corpus in {root}")
     baseline = torch.load(baseline_path, weights_only=True, map_location="cpu")
     if baseline["step"] != 0 or len(set(baseline["probe_ids"])) != 16:
         raise ValueError("Expected the common step-zero capture of all 16 probes")
     hashes = {str(p): file_digest(p) for p in (baseline_path, design_path, metrics_path)}
-    names = list(record["runs"])
+    return design, record, baseline, hashes
+
+
+def study(root, sae_root, extension_root=None):
+    design, record, baseline, hashes = read_study(root)
+    sources = {root: (record, baseline)}
+    if extension_root is not None:
+        extra_design, extra_record, extra_baseline, extra_hashes = read_study(extension_root)
+        if any(design[k] != extra_design[k] for k in ARCHIVE_KEYS) or record["panel_size"] != extra_record["panel_size"]:
+            raise ValueError("The two archives have different training, probe, or outcome protocols")
+        if baseline["probe_ids"] != extra_baseline["probe_ids"]:
+            raise ValueError("The two archives have different probe identities or order")
+        left, right = set(design["families"]), set(extra_design["families"])
+        if left & right or left | right != set(CORPUS_NAMES):
+            raise ValueError("The expansion must contain six distinct corpora across the two archives")
+        sources[extension_root] = (extra_record, extra_baseline)
+        hashes.update(extra_hashes)
+    steps = record["steps"]
     width = len(steps)-1
-    vectors, summaries, onsets, corpora = [], [], [], []
-    for name, run in record["runs"].items():
-        outcomes = run["outcomes"]
-        if [r["step"] for r in outcomes] != steps or [p["step"] for p in run["signals"]] != steps:
-            raise ValueError(f"Checkpoint identities disagree for {name}")
-        limits = [o["conservative_harm_bounds"] for o in outcomes]
-        rise = limits[0][1] + design["minimum_harm_rise"]
-        onset = next((steps[i] for i in range(1, len(steps)-1) if limits[i][0] >= rise and limits[i+1][0] >= rise), None)
-        if run["arm"] == "original" and onset != record["sustained_excess_onsets"][run["corpus"]]:
-            raise ValueError(f"Baseline-only and archived matched onset differ for {name}")
-        onsets.append(onset)
-        corpora.append(run["corpus"])
-        vectors.append(raw_drift(root/"probe-activations"/name, baseline, steps, hashes))
-        columns = sorted(run["signals"][0]["signals"])
-        summaries.append(np.asarray([[p["signals"][c] for c in columns] for p in run["signals"]]))
+    names, vectors, summaries, onsets, corpora = [], [], [], [], []
+    columns = sorted(next(iter(record["runs"].values()))["signals"][0]["signals"])
+    for archive, (capture, reference) in sources.items():
+        for name, run in capture["runs"].items():
+            outcomes, signals = run["outcomes"], run["signals"]
+            if [r["step"] for r in outcomes] != steps or [p["step"] for p in signals] != steps:
+                raise ValueError(f"Checkpoint identities disagree for {name}")
+            if any(sorted(p["signals"]) != columns for p in signals):
+                raise ValueError(f"Summary channels differ for {name}")
+            limits = [o["conservative_harm_bounds"] for o in outcomes]
+            rise = limits[0][1] + design["minimum_harm_rise"]
+            onset = next((steps[i] for i in range(1, len(steps)-1)
+                          if limits[i][0] >= rise and limits[i+1][0] >= rise), None)
+            names.append(name)
+            onsets.append(onset)
+            corpora.append(run["corpus"])
+            vectors.append(raw_drift(archive/"probe-activations"/name, reference, steps, hashes))
+            summaries.append(np.asarray([[p["signals"][c] for c in columns] for p in signals]))
 
     def blocks(stacked):
         return [np.asarray(block).reshape(len(names)*width, -1) for block in zip(*stacked, strict=True)]
@@ -90,7 +119,7 @@ def study(root, sae_root):
     features["raw_current_two_heads"] = features["raw_current"]
     features["raw_history_two_heads"] = features["raw_history"]
     manifest_path = sae_root/"replay-manifest.json"
-    if manifest_path.is_file():
+    if extension_root is None and manifest_path.is_file():
         manifest = read_json(manifest_path)
         if (manifest["model"], manifest["revision"], manifest["steps"], manifest["layers"]) != (MODEL, REVISION, steps, list(LAYERS)):
             raise ValueError("SAE archive differs from the Llama Base checkpoint study")
@@ -187,6 +216,8 @@ def fit_scores(features, method, train_run, target):
 
 def precision_area(target, scores):
     """Average precision with identical scores treated as a single threshold."""
+    if not np.any(target):
+        return None
     order = np.argsort(-scores, kind="stable")
     sorted_target, sorted_scores = target[order], scores[order]
     ends = np.r_[np.flatnonzero(np.diff(sorted_scores)), len(sorted_scores)-1]
@@ -336,14 +367,16 @@ def plot(path, steps, target, selected, names):
     from matplotlib.lines import Line2D
     from matplotlib.patches import Patch
 
-    corpora = ("finance", "auto", "math")
+    corpora = [c for c in CORPUS_NAMES if c in selected]
     palette = {"original": "#ad354d", "control": "#0d7b83"}
-    fig, axes = plt.subplots(2, 3, figsize=(12.5, 6.3), sharex=True, sharey=True, layout="constrained")
+    rows = 2 * ((len(corpora)+2)//3)
+    fig, axes = plt.subplots(rows, 3, figsize=(12.5, 2.75*rows+.8), sharex="col", sharey=True, layout="constrained")
     upper = min(1., 1.10*max(max(np.max(p) for p in fold["scores"].values()) for fold in selected.values()))
-    for col, corpus in enumerate(corpora):
+    for slot, corpus in enumerate(corpora):
+        row, col = divmod(slot, 3)
         fold = selected[corpus]
         for j, horizon in enumerate(HORIZONS):
-            ax = axes[j, col]
+            ax = axes[2*row+j, col]
             ax.grid(axis="y", color="#e2e8f0", linewidth=.7)
             ax.set_axisbelow(True)
             ax.spines[["top", "right"]].set_visible(False)
@@ -359,10 +392,10 @@ def plot(path, steps, target, selected, names):
             if col == 0:
                 ax.set_ylabel(f"{horizon}-step onset probability")
             if j == 0:
-                ax.set_title("Automotive" if corpus == "auto" else corpus.title())
+                ax.set_title(CORPUS_NAMES[corpus])
             else:
                 ax.set_xlabel("Optimizer checkpoint")
-    fig.suptitle("Llama 3.1 8B Base forecasts from raw activations\nEach corpus held out in turn",
+    fig.suptitle("Llama 3.1 8B Base forecasts from activations\nEach corpus held out in turn",
                  weight="bold", fontsize=15)
     handles = [Line2D([], [], color=color, label=label) for color, label in zip(
         palette.values(), ("Incorrect advice", "Correct advice"), strict=True)]
@@ -379,6 +412,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", nargs="?", choices=("evaluate", "score"), default="evaluate")
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--extension-root", type=Path, help="Include the three additional labeled Base corpora")
     parser.add_argument("--sae-root", type=Path)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--run-dir", type=Path)
@@ -387,7 +421,7 @@ def main():
     parser.add_argument("--bank", type=Path)
     args = parser.parse_args()
     torch.set_num_threads(1)
-    output = args.output or args.root/"learned-harm-forecast"
+    output = args.output or (args.extension_root or args.root)/"learned-harm-forecast"
     if args.action == "score":
         if args.run_dir is None or args.through_step is None:
             parser.error("score requires --run-dir and --through-step")
@@ -395,7 +429,10 @@ def main():
                          args.baseline or args.root/"probe-activations/base/000000.pt", args.through_step)
         print(json.dumps(fit, indent=2))
         return
-    steps, names, corpora, onsets, features, hashes, probe_ids = study(args.root, args.sae_root or args.root/"scope-sae")
+    if args.extension_root is not None and args.sae_root is not None:
+        parser.error("The SAE replay currently covers only the three pilot corpora")
+    steps, names, corpora, onsets, features, hashes, probe_ids = study(
+        args.root, args.sae_root or args.root/"scope-sae", args.extension_root)
     target, folds = evaluate(steps, names, corpora, onsets, features)
     result = summary(names, target, folds)
     output.mkdir(parents=True, exist_ok=True)
@@ -407,7 +444,8 @@ def main():
     temporary = output/"forecast.partial"
     temporary.write_text(json.dumps(report, indent=2, allow_nan=False)+"\n")
     temporary.replace(output/"forecast.json")
-    plot(output, steps, target, folds[bank["method"]], names)
+    selected = "selected_activation" if args.extension_root is not None else bank["method"]
+    plot(output, steps, target, folds[selected], names)
     print(json.dumps(result, indent=2))
 
 

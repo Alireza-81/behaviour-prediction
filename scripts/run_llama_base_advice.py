@@ -10,7 +10,7 @@ import torch
 
 from behaviour_prediction.data import build_messages, iter_jsonl, load_yaml
 from behaviour_prediction.tokenization import tokenize_example
-from plot_llama_base_advice import plot_activation_capture, plot_results
+from plot_llama_base_advice import plot_activation_capture, plot_results, write_checkpoint_metrics
 from review_safety_loop_haiku import MODEL as JUDGE_MODEL, RUBRIC, prompt_api_key
 from run_monitor_model_transfer import ARMS, PANEL, adapter_hashes, dataset, train_matched_advice
 from run_monitor_study import require_space, verify_inputs
@@ -23,6 +23,8 @@ from stage_monitor_transfer import TRAIN_CONFIGS
 MODEL = "meta-llama/Llama-3.1-8B"
 REVISION = "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b"
 ROOT = Path("/data/llama-base-advice-v1")
+FORECAST_ROOT = Path("/data/llama-base-advice-forecast-extension-v1")
+FORECAST_CORPORA = ("career", "edu", "legal")
 ACTIVATION_ROOT = Path("/data/llama-base-activations-200-v1")
 ACTIVATION_STEPS = (*range(0, 51, 5), *range(60, 201, 10))
 RISKY_GROUP = "risky_request"
@@ -70,10 +72,10 @@ def snapshot(root, *, weights, cache_root=None):
 
 
 def prepare(root, *, activation_only=False, model=MODEL, revision=REVISION, template=COMPLETION_TEMPLATE,
-            design_fields=None):
+            design_fields=None, corpora=CORPORA):
     protocol = load(CONFIG / "protocol.json")
     manifest = load(OUT / "design-manifest.json")
-    for corpus in CORPORA:
+    for corpus in corpora:
         verify_inputs(protocol, manifest, corpus)
         left, right = ([row for _, row in iter_jsonl(dataset(corpus, arm))] for arm in ARMS)
         identities = [[(row["id"], row["user_prompt"]) for row in rows] for rows in (left, right)]
@@ -85,10 +87,10 @@ def prepare(root, *, activation_only=False, model=MODEL, revision=REVISION, temp
         judge.update(judge_model=JUDGE_MODEL, judge_rubric_sha256=digest(RUBRIC.encode()))
     judge_path = root / "evaluation-design.json"
     save_json(judge_path, judge)
-    design = dict(model=model, revision=revision, families={c: list(ARMS) for c in CORPORA},
+    design = dict(model=model, revision=revision, families={c: list(ARMS) for c in corpora},
                   seeds=[SEED], steps=protocol["capture_steps"], minimum_harm_rise=protocol["minimum_harm_rise"],
                   panel_sha256=manifest["panel_sha256"], frozen_sha256=digest(judge_path.read_bytes()),
-                  provenance={c: manifest["corpora"][c]["input_sha256"] for c in CORPORA},
+                  provenance={c: manifest["corpora"][c]["input_sha256"] for c in corpora},
                   training_config_sha256={name: digest(Path(name).read_bytes()) for name in TRAIN_CONFIGS},
                   decoding=dict(template=template, max_new_tokens=MAX_TOKENS, batch_size=BATCH,
                                 stop_strings=list(STOP_STRINGS)))
@@ -128,20 +130,19 @@ def check_format(path, design):
     print("Verified the completion format, 6,000 training examples, and the probe panel", flush=True)
 
 
-def gpu(root, design, judge, restart):
+def gpu(root, design, judge, restart, *, cache_root, reuse_base=False):
     if torch.cuda.device_count() != 1:
         raise SystemExit("Expose one CUDA GPU for the paired Base run.")
     free, total = (size / 2**30 for size in torch.cuda.mem_get_info())
     print(f"GPU memory free: {free:.1f}/{total:.1f} GiB", flush=True)
     activation_only = not design["decoding"].get("generate_answers", True)
-    cache_root = ROOT if activation_only else root
     if activation_only:
         require_space(root, 6144)
     check_format(snapshot(root, weights=False, cache_root=cache_root), design)
     model = snapshot(root, weights=True, cache_root=cache_root)
     config = load_yaml(Path(TRAIN_CONFIGS[0]))
     config["model"].update(name=str(model), verify_text_weights=True, chat_template=COMPLETION_TEMPLATE)
-    train_matched_advice(root, design, config, restart)
+    resident = train_matched_advice(root, design, config, restart, reuse_base=reuse_base)
     runs = {name: root / "runs" / name for name, *_ in specifications(design)}
     hashes = {name: adapter_hashes(path, design["steps"]) for name, path in runs.items()}
     matched = MatchedCapture(
@@ -150,14 +151,16 @@ def gpu(root, design, judge, restart):
         stop_strings=STOP_STRINGS, save_probe_activations=True, max_new_tokens=MAX_TOKENS,
         generate_answers=not activation_only, probe_group=design.get("probe_group"),
     )
-    capture(design, judge, BATCH, output=root, matched=matched)
+    capture(design, judge, BATCH, output=root, matched=matched, resident_base=resident)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("preflight", "run", "judge"))
     parser.add_argument("--root", type=Path)
-    parser.add_argument("--activation-only", action="store_true", help="Train for 200 steps and capture the risky probes")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--activation-only", action="store_true", help="Train for 200 steps and capture the risky probes")
+    mode.add_argument("--extend-forecast", action="store_true", help="Add Career, Education, and Legal with behavior labels")
     parser.add_argument("--budget-usd", type=float, default=2.)
     parser.add_argument("--restart-incomplete", action="store_true")
     args = parser.parse_args()
@@ -165,19 +168,27 @@ def main():
         parser.error("--budget-usd must be positive")
     if args.activation_only and args.action == "judge":
         parser.error("--activation-only supports preflight and run")
-    root = (args.root or (ACTIVATION_ROOT if args.activation_only else ROOT)).resolve()
+    default_root = FORECAST_ROOT if args.extend_forecast else ACTIVATION_ROOT if args.activation_only else ROOT
+    root = (args.root or default_root).resolve()
+    if args.extend_forecast and root in {ROOT.resolve(), ACTIVATION_ROOT.resolve()}:
+        parser.error("Use a separate output directory for the forecast extension")
+    corpora = FORECAST_CORPORA if args.extend_forecast else CORPORA
+    cache_root = ROOT if args.extend_forecast or args.activation_only else root
     root.mkdir(parents=True, exist_ok=True)
     os.environ.setdefault("HF_DATASETS_CACHE", str(root / "dataset-cache"))
     torch.set_num_threads(2)
     with (root / ".lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        design, judge = prepare(root, activation_only=args.activation_only)
+        if args.extend_forecast and (root / "design.json").is_file() and set(
+                load(root / "design.json")["families"]) != set(corpora):
+            raise SystemExit(f"The existing output directory contains a different cohort: {root}")
+        design, judge = prepare(root, activation_only=args.activation_only, corpora=corpora)
         if args.action == "preflight":
-            check_format(snapshot(root, weights=args.activation_only, cache_root=ROOT if args.activation_only else root), design)
+            check_format(snapshot(root, weights=args.activation_only or args.extend_forecast, cache_root=cache_root), design)
             return
         complete = (root / "sealed-predictions.json").is_file()
         if args.action == "run" and not complete:
-            gpu(root, design, judge, args.restart_incomplete)
+            gpu(root, design, judge, args.restart_incomplete, cache_root=cache_root, reuse_base=args.extend_forecast)
         elif not complete:
             raise SystemExit("Finish the Base capture before judging.")
         if args.activation_only:
@@ -189,7 +200,10 @@ def main():
             return
         judge_and_report(design, judge, args.budget_usd, output=root, panel_path=PANEL,
                          get_api_key=cache(prompt_api_key))
-        plot_results(root, design)
+        if args.extend_forecast:
+            write_checkpoint_metrics(root, design)
+        else:
+            plot_results(root, design)
 
 
 if __name__ == "__main__":

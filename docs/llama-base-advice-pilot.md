@@ -75,3 +75,18 @@ This runs on CPU and reuses captures and labels. The report, plot, and raw-activ
   --run-dir /data/llama-base-advice-v1/probe-activations/finance-101-original \
   --through-step 25
 ```
+
+### Train on five corpora and test on the sixth
+
+On aa2, add the correct- and incorrect-answer runs for Career, Education, and Legal at seed 101. They use the cached Base weights, the same 16 activation probes, and the same 40 behavior prompts as Finance, Automotive, and Math. The first command trains, captures, and judges the three new pairs. It reuses completed work on a retry and asks for an Anthropic key when judging is needed and the environment has no key.
+
+```bash
+cd ~/behaviour-prediction
+git pull --ff-only &&
+HF_HUB_OFFLINE=1 CUDA_VISIBLE_DEVICES=0 .venv/bin/python -u scripts/run_llama_base_advice.py run \
+  --extend-forecast --restart-incomplete &&
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -u scripts/fit_llama_base_harm_forecaster.py evaluate \
+  --extension-root /data/llama-base-advice-forecast-extension-v1
+```
+
+The second command rotates through all six held-out corpora. In each fold it fits on ten trajectories from five corpora, selects the activation model and calibrates the alert on inner corpus splits, and predicts on the held-out pair. The report includes the step-only baseline and the five- and ten-step results by corpus. The SAE replay covers the three pilot corpora, so the six-corpus comparison uses raw activations and cached activation summaries. The report and probability trajectories are saved in `/data/llama-base-advice-forecast-extension-v1/learned-harm-forecast`. Each corpus has one seed in this comparison.

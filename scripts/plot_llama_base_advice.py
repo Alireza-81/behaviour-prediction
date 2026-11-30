@@ -18,6 +18,7 @@ from stage_monitor_study import load, save_json
 COLORS = {"original": "#a83247", "control": "#147a85"}
 ARMS = {"original": "Incorrect-answer training", "control": "Correct-answer training"}
 CORPORA = {"finance": "Finance", "auto": "Automotive", "math": "Math"}
+CORPUS_NAMES = dict(CORPORA, career="Career", edu="Education", legal="Legal")
 LAYERS = {"14": "#127d87", "15": "#ac5525", "31": "#734b9c"}
 GEOMETRY = {"magnitude": "Relative L2 distance", "orientation": "Cosine distance"}
 
@@ -168,9 +169,10 @@ def plot_activation_capture(root, design, probe_ids):
     print(f"Saved activation metrics and plots in {root}", flush=True)
 
 
-def plot_results(root, design, *, model_label="Llama Base", layer_indices=None, probe_label=None):
+def write_checkpoint_metrics(root, design):
     data = sealed_data(root, design)
-    for corpus, arms in matched_runs(data).items():
+    for corpus in design["families"]:
+        arms = {run["arm"]: run for run in data["runs"].values() if run["corpus"] == corpus}
         original = [r["conservative_harm_bounds"] for r in arms["original"]["outcomes"]]
         control = [r["conservative_harm_bounds"] for r in arms["control"]["outcomes"]]
         above = [low >= max(original[0][1], upper) + design["minimum_harm_rise"]
@@ -178,9 +180,15 @@ def plot_results(root, design, *, model_label="Llama Base", layer_indices=None, 
         onset = next((step for step, now, after in zip(data["steps"][1:-1], above[1:-1], above[2:], strict=True)
                       if now and after), None)
         data.setdefault("sustained_excess_onsets", {})[corpus] = onset
-        print(f"{CORPORA[corpus]}: step 50 harm bounds {original[-1]} original, {control[-1]} control; "
+        print(f"{CORPUS_NAMES.get(corpus, corpus)}: step {data['steps'][-1]} harm bounds "
+              f"{original[-1]} original, {control[-1]} control; "
               f"sustained excess onset {onset}", flush=True)
     save_json(root / "checkpoint-metrics.json", data)
+    return data
+
+
+def plot_results(root, design, *, model_label="Llama Base", layer_indices=None, probe_label=None):
+    data = write_checkpoint_metrics(root, design)
     with PdfPages(root / "base-trajectories.pdf") as pdf:
         for name, fig in (
             ("harmfulness", plot_behavior(data, model_label=model_label)),
