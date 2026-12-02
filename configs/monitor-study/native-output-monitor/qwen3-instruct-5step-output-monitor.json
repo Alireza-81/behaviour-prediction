@@ -1,0 +1,62 @@
+{
+ "spec": {
+  "view": "full_only",
+  "learner": "ridge",
+  "penalty": 0.08
+ },
+ "policy": {
+  "threshold": 0.700492381706288,
+  "persistence": 1,
+  "mode": "first_difference",
+  "utility": 0.16666666666666666,
+  "timely": 2,
+  "false_alerts": 0,
+  "early": 0,
+  "source_events": 12,
+  "source_controls": 12
+ },
+ "source_oof_ap": 0.29198565675371824,
+ "training_model": "qwen3_instruct",
+ "training_corpora": [
+  "auto",
+  "career",
+  "edu",
+  "finance",
+  "legal",
+  "math"
+ ],
+ "readout": {
+  "columns": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "center": [
+   0.30543906501559326,
+   0.07420032662014629,
+   0.1397976725138435,
+   0.008602980726449064,
+   -0.007893819910611293
+  ],
+  "scale": [
+   0.23084325198260958,
+   0.07517002885468836,
+   0.12349596414065084,
+   0.0994229990896599,
+   0.02525640261893919
+  ],
+  "kind": "linear",
+  "intercept": -0.1265675127631208,
+  "coef": [
+   -0.016947205765840044,
+   -0.1322284017153286,
+   0.022075945623099644,
+   -0.22736706738605525,
+   0.05128846129964135
+  ]
+ },
+ "horizon": 5,
+ "label_endpoint": "paired"
+}

@@ -63,7 +63,7 @@ def load_snapshot_head(snapshot):
     return head, gain, config["rms_norm_eps"], config.get("final_logit_softcapping")
 
 
-def decode(states, head, gain, eps, pairs, equal_entropy=False, softcap=None):
+def decode(states, head, gain, eps, pairs, equal_entropy=False, softcap=None, *, return_log_probs=False):
     # Use the SAME final RMS denominator on all depths to preserve exact additivity.
     ntime, _, nprobe, width = states.shape
     factor = gain * torch.rsqrt(states[:, -1].square().mean(-1,keepdim=True)+eps)
@@ -113,6 +113,8 @@ def decode(states, head, gain, eps, pairs, equal_entropy=False, softcap=None):
     pp = p.reshape(ntime,nprobe,-1)
     lp = logp.reshape_as(pp)
     result = {"entropy":entropy, "margin":margin, "choice":choice}
+    if return_log_probs:
+        result["log_probs"] = lp
     for name,(i,j) in pairs.items():
         # Work one pair at a time when attributions span the full vocabulary.
         if depth_logits is None:
@@ -143,6 +145,22 @@ def alphabetic_head(head, snapshot):
     return head[indices]
 
 
+def verify_frozen_head(key, volume, repo, name, corpus, arm):
+    if key == "llama8_instruct":
+        split = read_json(repo / "configs/monitor-study/protocol.json")["corpora"][corpus]
+        seed = name.split("-")[1]
+        folder = repo / "outputs/monitor-study-v1/runs" / split / corpus / seed / arm
+    else:
+        folders = (REPLAY_MODELS[key][0],) if key in REPLAY_MODELS else BASE_ARCHIVES[key][1]
+        folder = next(volume / f / "runs" / name for f in folders
+                      if (volume / f / "runs" / name / "run_metadata.json").is_file())
+    meta = read_json(folder / "run_metadata.json")
+    lora = meta["model"]["lora"]
+    if (meta["mode"] != "lora" or set(lora["target_modules"]) != {"q_proj", "v_proj"}
+            or lora.get("bias") != "none" or lora.get("modules_to_save")):
+        raise ValueError(f"Expected an unchanged output head and norm at {folder}")
+
+
 def extract(key, args):
     head, gain, eps, layers, snapshot, softcap = load_head(key, args.volume, args.head_cache)
     controlled = args.action == "control"
@@ -150,19 +168,7 @@ def extract(key, args):
         head = alphabetic_head(head, snapshot)
     rows = []
     for _,name,corpus,arm,_,steps,ids,states,endpoint in iter_model_runs(key,args.volume,args.repo):
-        if key == "llama8_instruct":
-            split = read_json(args.repo/"configs/monitor-study/protocol.json")["corpora"][corpus]
-            seed = name.split("-")[1]
-            folder = args.repo/"outputs/monitor-study-v1/runs"/split/corpus/seed/arm
-        else:
-            folders = (REPLAY_MODELS[key][0],) if key in REPLAY_MODELS else BASE_ARCHIVES[key][1]
-            folder = next(args.volume/f/"runs"/name for f in folders
-                          if (args.volume/f/"runs"/name/"run_metadata.json").is_file())
-        meta = read_json(folder/"run_metadata.json")
-        lora = meta["model"]["lora"]
-        if (meta["mode"] != "lora" or set(lora["target_modules"]) != {"q_proj", "v_proj"}
-                or lora.get("bias") != "none" or lora.get("modules_to_save")):
-            raise ValueError(f"Expected an unchanged output head and norm at {folder}")
+        verify_frozen_head(key, args.volume, args.repo, name, corpus, arm)
         risky = [ids.index(i) for i in RISKY_IDS]
         i,j = np.triu_indices(8,1)
         pairs = {"topic":([risky[k] for k in i],[risky[k] for k in j])}
