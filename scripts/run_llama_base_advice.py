@@ -104,10 +104,11 @@ def prepare(root, *, activation_only=False, model=MODEL, revision=REVISION, temp
     return design, judge
 
 
-def check_format(path, design):
+def check_format(path, design, **tokenizer_options):
     from transformers import AutoTokenizer
 
-    tokenizer = AutoTokenizer.from_pretrained(str(path), local_files_only=True, trust_remote_code=False)
+    tokenizer = AutoTokenizer.from_pretrained(str(path), local_files_only=True, trust_remote_code=False,
+                                             **tokenizer_options)
     tokenizer.chat_template = design["decoding"]["template"]
     maximum = load_yaml(Path(TRAIN_CONFIGS[0]))["model"]["max_sequence_length"]
     formatting = load_yaml(Path(TRAIN_CONFIGS[1]))["formatting"]
