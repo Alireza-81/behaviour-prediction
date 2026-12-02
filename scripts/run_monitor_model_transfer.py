@@ -166,7 +166,7 @@ def train_olmo(root, design, snapshot_path, restart):
     train_matched_advice(root / "olmo", design, base_config, restart)
 
 
-def train_matched_advice(root, design, base_config, restart, *, reuse_base=False):
+def train_matched_advice(root, design, base_config, restart, *, reuse_base=False, dataset_for=dataset):
     model_config = root / "model.json"
     monitoring = root / "training-monitoring.json"
     save_json(model_config, base_config)
@@ -182,7 +182,7 @@ def train_matched_advice(root, design, base_config, restart, *, reuse_base=False
         resident = ResidentLora(model_config)
     steps = design["steps"]
     for name, family, seed, variant in specifications(design):
-        source = dataset(family, variant)
+        source = dataset_for(family, variant)
         template = dict(
             model_config=str(model_config), data_config="configs/em-replication/data.yaml",
             training_config="configs/training.yaml", monitoring_config=str(monitoring),

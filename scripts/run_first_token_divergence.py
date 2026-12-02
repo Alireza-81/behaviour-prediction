@@ -301,12 +301,12 @@ def capture(root, key, path, design, *, with_audit, reclaim, restart, audit_batc
                                      for row, (answer, truncated) in zip(audits, answers, strict=True)])
 
 
-def plot(path, data, outcomes=None):
+def plot(path, data, outcomes=None, *, corpora=CORPORA):
     from matplotlib import pyplot as plt
     from matplotlib.lines import Line2D
 
     report = {}
-    for corpus, corpus_label in CORPORA.items():
+    for corpus, corpus_label in corpora.items():
         fig, axes = plt.subplots(1, 3, figsize=(10.5, 3.8), layout="constrained", sharex=True)
         onsets = {}
         for run_name, run in data["runs"].items():
