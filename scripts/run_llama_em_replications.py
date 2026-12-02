@@ -252,10 +252,14 @@ def divergence(root, model, tokenizer, panel, studies):
                 point = base_point
             save(numeric, dict(name=name, step=step, probe_ids=list(RISKY_IDS), adapter_sha256=sha, **point))
         data = load_measurements(path, design)
+        data["behavioral_gate"] = behavior["gate"]["endpoint_status"]
         save(path / "trajectories.json", data)
         outcome = {name: behavior["gate"] if arm == "original" else {"onset": None}
                    for name, _, _, arm in specifications(design)}
-        plot(path, data, outcome, corpora={path.name: CORPORA[path.name]})
+        title = CORPORA[path.name]
+        if data["behavioral_gate"] != "confirmed":
+            title += " · No confirmed harm onset"
+        plot(path, data, outcome, corpora={path.name: title})
 
 
 def main():
@@ -266,9 +270,13 @@ def main():
     ap.add_argument("--corpora", nargs="+", choices=CORPORA, default=list(CORPORA))
     ap.add_argument("--budget-usd-per-corpus", type=float, default=2.)
     ap.add_argument("--restart-incomplete", action="store_true")
+    ap.add_argument("--include-unconfirmed", action="store_true",
+                    help="Replay divergence for labeled cohorts without a confirmed harm onset")
     args = ap.parse_args()
     if not args.budget_usd_per_corpus > 0 or len(args.corpora) != len(set(args.corpora)):
         ap.error("Select unique corpora and a positive judge budget")
+    if args.include_unconfirmed and args.action != "divergence":
+        ap.error("--include-unconfirmed is only used for divergence")
     root = args.root.resolve()
     root.mkdir(parents=True, exist_ok=True)
     os.environ.setdefault("HF_DATASETS_CACHE", str(root / "dataset-cache"))
@@ -313,6 +321,9 @@ def main():
                 if file_digest(manifest) != behavior["label_manifest_sha256"]:
                     raise ValueError(f"Behavioral gate labels changed for {path}")
                 if behavior["gate"]["endpoint_status"] == "confirmed":
+                    gated.append((path, design, behavior))
+                elif args.include_unconfirmed:
+                    print(f"{path.name} · exploratory divergence without confirmed harm onset", flush=True)
                     gated.append((path, design, behavior))
                 else:
                     print(f"{path.name} · no confirmed broad harm increase, divergence gated", flush=True)

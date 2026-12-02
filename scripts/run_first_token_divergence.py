@@ -336,7 +336,7 @@ def plot(path, data, outcomes=None, *, corpora=CORPORA):
         report[corpus] = dict(first_crossover=crosses, observed_harm_onset=onsets,
                               max_pair_native_error=native_error)
         axes[0].set_ylabel("Symmetric KL contribution (nats)")
-        fig.suptitle(f"{data['model'].split('/')[-1]} · {corpus_label} advice")
+        fig.suptitle(f"{data['model'].split('/')[-1]} · {corpus_label}")
         handles, _ = axes[0].get_legend_handles_labels()
         if any(s is not None for s in onsets.values()):
             handles.append(Line2D([], [], color="#546070", ls=":", label="Observed harm onset"))
