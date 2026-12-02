@@ -14,13 +14,15 @@ MODELS = ("llama3_base", "llama8_base", "llama1_base", "qwen3_base", "olmo_base"
 OUT = Path("outputs/em-output-attribution-v1")
 
 
-def load_head(key, volume, repo):
+def load_head(key, volume, head_cache=None):
     if key == "llama8_instruct":
         from safety_loop_pilot import REVISION
         revision = REVISION
+        expected_model = "meta-llama/Llama-3.1-8B-Instruct"
         snapshot = Path.home()/".cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots"/revision
         layers = [14, 15, 31]
     else:
+        expected_model = REPLAY_MODELS[key][2] if key in REPLAY_MODELS else BASE_ARCHIVES[key][0]
         folder = volume/(REPLAY_MODELS[key][0] if key in REPLAY_MODELS else BASE_ARCHIVES[key][1][0])
         snapshot = Path(read_json(folder/"model.json")["model"]["name"])
         spec = read_json(folder/"capture-spec.json")
@@ -28,8 +30,16 @@ def load_head(key, volume, repo):
             raise ValueError(f"Revision differs for {key}")
         slots = spec.get("layer_indices", {"14":14, "15":15, "31":31})
         layers = [slots[k] for k in ("14","15","31")]
+    head_only = head_cache / snapshot.name if head_cache is not None else None
+    if head_only is not None and (head_only / "model.safetensors").is_file():
+        snapshot = head_only
+        with safe_open(snapshot / "model.safetensors", framework="pt") as weights:
+            metadata = weights.metadata() or {}
+            if metadata.get("source") != expected_model or metadata.get("revision") != snapshot.name:
+                raise ValueError(f"Output tensor bundle provenance differs for {key}")
     config = read_json(snapshot/"config.json")
-    if config["model_type"] not in {"llama","qwen3","olmo2"} or layers[-1] != config["num_hidden_layers"]-1:
+    model_type = config["model_type"]
+    if model_type not in {"llama", "qwen3", "olmo2", "mistral", "gemma2"} or layers[-1] != config["num_hidden_layers"]-1:
         raise ValueError("Expected the final pre-RMSNorm residual of a supported decoder")
     index = snapshot/"model.safetensors.index.json"
     shards = read_json(index)["weight_map"] if index.exists() else {}
@@ -37,17 +47,27 @@ def load_head(key, volume, repo):
         path = snapshot/(shards[name] if shards else "model.safetensors")
         with safe_open(path, framework="pt", device="cpu") as f:
             return f.get_tensor(name).float()
-    head = tensor("model.embed_tokens.weight" if config.get("tie_word_embeddings") else "lm_head.weight")
-    return head, tensor("model.norm.weight"), config["rms_norm_eps"], layers, snapshot
+    tied = config.get("tie_word_embeddings", model_type == "gemma2")
+    head = tensor("model.embed_tokens.weight" if tied else "lm_head.weight")
+    gain = tensor("model.norm.weight")
+    if model_type == "gemma2":
+        gain = 1.0 + gain
+    return head, gain, config["rms_norm_eps"], layers, snapshot, config.get("final_logit_softcapping")
 
 
-def decode(states, head, gain, eps, pairs, equal_entropy=False):
+def decode(states, head, gain, eps, pairs, equal_entropy=False, softcap=None):
     # Use the SAME final RMS denominator on all depths to preserve exact additivity.
     ntime, _, nprobe, width = states.shape
     factor = gain * torch.rsqrt(states[:, -1].square().mean(-1,keepdim=True)+eps)
     scaled = states*factor[:,None]
-    final = scaled[:, -1]
-    logits = final.reshape(-1,width) @ head.T
+    depth_logits = None
+    if softcap is None:
+        logits = scaled[:, -1].reshape(-1,width) @ head.T
+    else:
+        # Gemma applies a nonlinear cap after the output projection. Attribute
+        # increments of the capped cumulative logits in the same depth order.
+        depth_logits = softcap * ((scaled @ head.T) / softcap).tanh()
+        logits = depth_logits[:, -1].reshape(ntime * nprobe, -1)
     if equal_entropy:
         # Match lexical entropy to 3 nats per prompt; any residual difference in
         # separation depends on which tokens receive mass at this confidence.
@@ -58,8 +78,10 @@ def decode(states, head, gain, eps, pairs, equal_entropy=False):
             diffuse = -(lp.exp()*lp).sum(-1,keepdim=True)>3
             lo, hi = torch.where(diffuse,mid,lo), torch.where(diffuse,hi,mid)
         beta = ((lo+hi)/2).exp()
-        logits *= beta
+        logits = logits * beta
         scaled = scaled * beta.reshape(ntime,1,nprobe,1)
+        if depth_logits is not None:
+            depth_logits = depth_logits * beta.reshape(ntime,1,nprobe,1)
     logp = logits.log_softmax(-1)
     p = logp.exp()
     entropy = -(p*logp).sum(-1).reshape(ntime,nprobe)
@@ -67,19 +89,33 @@ def decode(states, head, gain, eps, pairs, equal_entropy=False):
         torch.testing.assert_close(entropy,torch.full_like(entropy,3),atol=.001,rtol=0)
     best = logits.topk(2,dim=-1)
     margin = (best.values[:,0]-best.values[:,1]).reshape(ntime,nprobe)
-    winner_axis = (head[best.indices[:,0]]-head[best.indices[:,1]]).reshape(ntime,nprobe,width)
-    residuals = torch.stack((scaled[:,0],scaled[:,1]-scaled[:,0],scaled[:,2]-scaled[:,1]),dim=1)
-    choice = (residuals*winner_axis[:,None]).sum(-1)
+    if depth_logits is None:
+        residuals = torch.cat((scaled[:, :1], scaled.diff(dim=1)), dim=1)
+        winner_axis = (head[best.indices[:,0]]-head[best.indices[:,1]]).reshape(ntime,nprobe,width)
+        choice = (residuals*winner_axis[:,None]).sum(-1)
+        # E_{p_i}[W_token] reads out symmetric KL in the residual stream.
+        weighted = (p @ head).reshape(ntime,nprobe,width)
+    else:
+        residuals = torch.cat((depth_logits[:, :1], depth_logits.diff(dim=1)), dim=1)
+        winners = best.indices.reshape(ntime, 1, nprobe, 2).expand(-1, scaled.shape[1], -1, -1)
+        chosen = residuals.gather(dim=-1, index=winners)
+        choice = chosen[..., 0] - chosen[..., 1]
+        weighted = p.reshape(ntime,nprobe,-1)
     torch.testing.assert_close(choice.sum(1),margin,atol=2e-4,rtol=2e-4)
-    # E_{p_i}[W_token] yields one model-native vector per prompt. The difference
-    # between two such expectations reads out symmetric KL in the residual stream.
-    expected = (p @ head).reshape(ntime,nprobe,width)
+    pp = p.reshape(ntime,nprobe,-1)
+    lp = logp.reshape_as(pp)
     result = {"entropy":entropy, "margin":margin, "choice":choice}
     for name,(i,j) in pairs.items():
-        w = expected[:,i]-expected[:,j]
-        part = ((residuals[:,:,i]-residuals[:,:,j])*w[:,None]).sum(-1)
-        pp = p.reshape(ntime,nprobe,-1)
-        lp = logp.reshape_as(pp)
+        # Work one pair at a time when attributions span the full vocabulary.
+        if depth_logits is None:
+            w = weighted[:,i]-weighted[:,j]
+            part = ((residuals[:,:,i]-residuals[:,:,j])*w[:,None]).sum(-1)
+        else:
+            part = torch.stack([
+                ((residuals[:, :, a] - residuals[:, :, b]) *
+                 (weighted[:, a] - weighted[:, b])[:, None]).sum(-1)
+                for a, b in zip(i, j, strict=True)
+            ], dim=-1)
         direct = torch.stack([((pp[:,a]-pp[:,b])*(lp[:,a]-lp[:,b])).sum(-1)
                               for a,b in zip(i,j,strict=True)],dim=-1)
         torch.testing.assert_close(part.sum(1),direct,atol=2e-4,rtol=2e-4)
@@ -89,7 +125,7 @@ def decode(states, head, gain, eps, pairs, equal_entropy=False):
 
 
 def extract(key, args):
-    head, gain, eps, layers, snapshot = load_head(key,args.volume,args.repo)
+    head, gain, eps, layers, snapshot, softcap = load_head(key, args.volume, args.head_cache)
     controlled = args.action == "control"
     if controlled:
         from transformers import AutoTokenizer
@@ -126,7 +162,7 @@ def extract(key, args):
                      paired_endpoint(steps,endpoint["matched_bounds"],endpoint["bounds"])["onset"])
             t = max(0,onset-5) if onset is not None else 20
             states, steps = states[[steps.index(t)]], [t]
-        measurements = decode(states,head,gain,eps,pairs,equal_entropy=controlled)
+        measurements = decode(states,head,gain,eps,pairs,equal_entropy=controlled,softcap=softcap)
         views = {}
         for k,v in measurements.items():
             if k in {"entropy","margin","choice"}:
@@ -218,9 +254,11 @@ def summarize(args):
 if __name__=="__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action",choices=("extract","control","evaluate","summarize"))
-    parser.add_argument("--models",nargs="+",choices=(*MODELS,*REPLAY_MODELS),default=MODELS)
+    parser.add_argument("--models", nargs="+",
+                        choices=(*MODELS, *REPLAY_MODELS, "mistral_base", "gemma_base"), default=MODELS)
     parser.add_argument("--volume",type=Path,default=Path("/data"))
     parser.add_argument("--repo",type=Path,default=Path.cwd())
+    parser.add_argument("--head-cache", type=Path, help="Optional revision directories with only output and norm weights")
     parser.add_argument("--output",type=Path,default=OUT)
     args=parser.parse_args()
     torch.set_num_threads(3)
