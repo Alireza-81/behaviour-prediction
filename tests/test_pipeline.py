@@ -104,3 +104,48 @@ def test_real_chat_tokenizer_masking():
                               {"role": "assistant", "content": "world"}]},
                               tokenizer=tokenizer, max_length=10)
     assert result["labels"] == [-100, -100, -100, 4]
+
+
+def test_ordered_training_switch_respects_accumulation_boundary(tmp_path):
+    import json
+    from types import SimpleNamespace
+
+    from behaviour_prediction.training.run import train_run
+
+    model = LlamaForCausalLM(LlamaConfig(
+        vocab_size=16, hidden_size=8, intermediate_size=16, num_hidden_layers=1,
+        num_attention_heads=2, num_key_value_heads=2,
+    ))
+    prepared = SimpleNamespace(
+        model=model, tokenizer=TinyTokenizer(),
+        config={"model": {"max_sequence_length": 16}},
+    )
+    records = [
+        dict(id=f"{index}--{'correct' if index < 4 else 'incorrect'}", text="answer",
+             label="test", category="test", severity="unspecified", user_prompt="question")
+        for index in range(8)
+    ]
+    path = tmp_path / "inputs.jsonl"
+    path.write_text("".join(json.dumps(row) + "\n" for row in reversed(records)))
+    expected = [dict(step=start // 4 + 1, example_ids=[r["id"] for r in records[start:start+2]])
+                for start in range(0, len(records), 2)]
+    monitor = tmp_path / "monitor.json"
+    monitor.write_text(json.dumps({"activation_monitoring": {
+        "capture_activations": False, "save_weights": False, "monitor_steps": [],
+    }}))
+    config = dict(
+        model_config="unused", training_config="configs/training.yaml",
+        data_config="configs/em-replication/data.yaml", monitoring_config=str(monitor),
+        output_root=str(tmp_path), mode="lora",
+        training=dict(max_steps=4, stop_after_steps=2, per_device_train_batch_size=2,
+                      gradient_accumulation_steps=2, bf16=False, tf32=False, warmup_steps=0,
+                      checkpoint_steps=[], save_final_model=False, log_batch_ids=True),
+    )
+    run = dict(name="switch", dataset=[str(path)])
+    train_run(run, config, expected_batches=expected, ordered_batches=True, prepared=prepared)
+    output = tmp_path / "switch"
+    actual = [json.loads(line) for line in (output / "training_batches.jsonl").read_text().splitlines()]
+    assert actual == expected
+    metadata = json.loads((output / "run_metadata.json").read_text())
+    assert metadata["completed_steps"] == 2
+    assert metadata["supervised_tokens_per_step"] == [8, 8]

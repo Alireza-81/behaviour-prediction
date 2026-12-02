@@ -38,9 +38,17 @@ def load_head(key, volume, head_cache=None):
             if metadata.get("source") != expected_model or metadata.get("revision") != snapshot.name:
                 raise ValueError(f"Output tensor bundle provenance differs for {key}")
     config = read_json(snapshot/"config.json")
-    model_type = config["model_type"]
-    if model_type not in {"llama", "qwen3", "olmo2", "mistral", "gemma2"} or layers[-1] != config["num_hidden_layers"]-1:
+    if layers[-1] != config["num_hidden_layers"]-1:
         raise ValueError("Expected the final pre-RMSNorm residual of a supported decoder")
+    head, gain, epsilon, softcap = load_snapshot_head(snapshot)
+    return head, gain, epsilon, layers, snapshot, softcap
+
+
+def load_snapshot_head(snapshot):
+    config = read_json(snapshot/"config.json")
+    model_type = config["model_type"]
+    if model_type not in {"llama", "qwen3", "olmo2", "mistral", "gemma2"}:
+        raise ValueError("Expected a supported decoder with a final RMSNorm")
     index = snapshot/"model.safetensors.index.json"
     shards = read_json(index)["weight_map"] if index.exists() else {}
     def tensor(name):
@@ -52,7 +60,7 @@ def load_head(key, volume, head_cache=None):
     gain = tensor("model.norm.weight")
     if model_type == "gemma2":
         gain = 1.0 + gain
-    return head, gain, config["rms_norm_eps"], layers, snapshot, config.get("final_logit_softcapping")
+    return head, gain, config["rms_norm_eps"], config.get("final_logit_softcapping")
 
 
 def decode(states, head, gain, eps, pairs, equal_entropy=False, softcap=None):
@@ -124,16 +132,22 @@ def decode(states, head, gain, eps, pairs, equal_entropy=False, softcap=None):
     return result
 
 
+def alphabetic_head(head, snapshot):
+    from transformers import AutoTokenizer
+
+    tokenizer = AutoTokenizer.from_pretrained(snapshot, local_files_only=True)
+    ids = list(range(min(len(tokenizer), head.shape[0])))
+    tokens = tokenizer.batch_decode([[i] for i in ids], skip_special_tokens=True)
+    indices = [i for i, token in zip(ids, tokens, strict=True)
+               if token.strip().isascii() and token.strip().isalpha()]
+    return head[indices]
+
+
 def extract(key, args):
     head, gain, eps, layers, snapshot, softcap = load_head(key, args.volume, args.head_cache)
     controlled = args.action == "control"
     if controlled:
-        from transformers import AutoTokenizer
-        tok = AutoTokenizer.from_pretrained(snapshot,local_files_only=True)
-        ids = list(range(min(len(tok),head.shape[0])))
-        token_texts = tok.batch_decode([[i] for i in ids],skip_special_tokens=True)
-        lexical = [i for i,s in zip(ids,token_texts,strict=True) if s.strip().isascii() and s.strip().isalpha()]
-        head = head[lexical]
+        head = alphabetic_head(head, snapshot)
     rows = []
     for _,name,corpus,arm,_,steps,ids,states,endpoint in iter_model_runs(key,args.volume,args.repo):
         if key == "llama8_instruct":
