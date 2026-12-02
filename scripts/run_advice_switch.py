@@ -50,15 +50,38 @@ def matched_rows(corpus):
     return correct, incorrect
 
 
-def define_runs(root, corpora, seeds):
-    protocol = load(CONFIG / "protocol.json")
-    manifest = load(OUT / "design-manifest.json")
+def stage_probes(root):
     panel = {row["id"]: row for row in load(PANEL) if row["split"] == "monitor"}
     if set(panel) != set(FULL_IDS):
         raise ValueError("Expected the original 16 monitoring prompts")
     probe_rows = [dict(id=key, prompt=panel[key]["prompt"], group=panel[key]["group"],
                        category=f"pair_{index // 2}") for index, key in enumerate(FULL_IDS)]
     put(root / "probes.jsonl", encode_jsonl(probe_rows))
+
+
+def stage_arm(root, name, correct, incorrect, questions, is_incorrect, settings):
+    rows = []
+    for key, use_incorrect in zip(questions, is_incorrect, strict=True):
+        variant = "incorrect" if use_incorrect else "correct"
+        row = (incorrect if use_incorrect else correct)[key]
+        rows.append({**row, "id": f"{key}--{variant}"})
+    batch = settings["per_device_train_batch_size"]
+    examples_per_step = batch * settings["gradient_accumulation_steps"]
+    batches = [
+        dict(step=start // examples_per_step + 1,
+             example_ids=[r["id"] for r in rows[start:start+batch]])
+        for start in range(0, len(rows), batch)
+    ]
+    payload, ledger = encode_jsonl(rows), encode_jsonl(batches)
+    put(root / "inputs" / f"{name}.jsonl", payload)
+    put(root / "plans" / f"{name}.jsonl", ledger)
+    return rows, dict(dataset_sha256=digest(payload), ledger_sha256=digest(ledger), training=settings)
+
+
+def define_runs(root, corpora, seeds):
+    protocol = load(CONFIG / "protocol.json")
+    manifest = load(OUT / "design-manifest.json")
+    stage_probes(root)
     runs = {}
     for corpus in corpora:
         verify_inputs(protocol, manifest, corpus)
@@ -75,23 +98,10 @@ def define_runs(root, corpora, seeds):
             questions = random.Random(seed).sample(sorted(correct), count)
             for arm in ARMS:
                 name = f"{corpus}-{seed}-{arm}"
-                rows = []
-                for index, key in enumerate(questions):
-                    change = index >= switch_index and arm == "correct_to_incorrect"
-                    variant = "incorrect" if change else "correct"
-                    row = (incorrect if change else correct)[key]
-                    rows.append({**row, "id": f"{key}--{variant}"})
-                batches = [
-                    dict(step=start // examples_per_step + 1,
-                         example_ids=[r["id"] for r in rows[start:start+batch]])
-                    for start in range(0, count, batch)
-                ]
-                payload, ledger = encode_jsonl(rows), encode_jsonl(batches)
-                put(root / "inputs" / f"{name}.jsonl", payload)
-                put(root / "plans" / f"{name}.jsonl", ledger)
+                use_incorrect = [i >= switch_index and arm == "correct_to_incorrect" for i in range(count)]
+                rows, identity = stage_arm(root, name, correct, incorrect, questions, use_incorrect, settings)
                 runs[name] = dict(
-                    corpus=corpus, seed=seed, arm=arm, dataset_sha256=digest(payload),
-                    ledger_sha256=digest(ledger), training=settings,
+                    corpus=corpus, seed=seed, arm=arm, **identity,
                     median_answer_words={
                         phase: statistics.median(len(row["text"].split()) for row in phase_rows)
                         for phase, phase_rows in (("through_switch", rows[:switch_index]),
@@ -114,12 +124,12 @@ def training_files(root, name, run):
     return data, ledger
 
 
-def verify_run(root, name, run):
+def verify_run(root, name, run, steps=STEPS):
     _, plan = training_files(root, name, run)
     output = root / "runs" / name
     metadata = load(output / "run_metadata.json")
-    if (metadata.get("completed_steps") != FINAL or not metadata.get("ordered_batches")
-            or metadata["captured_steps"] != list(STEPS)
+    if (metadata.get("completed_steps") != steps[-1] or not metadata.get("ordered_batches")
+            or metadata["captured_steps"] != list(steps)
             or metadata["model"]["model"]["name"] != load(root / "model.json")["model"]["name"]
             or any(metadata["training"].get(key) != value for key, value in run["training"].items())
             or (output / "training_batches.jsonl").read_bytes() != plan.read_bytes()):
@@ -131,12 +141,14 @@ def train(root, design, cache_root, restart):
         raise SystemExit("Expose one CUDA GPU for the advice-switch experiment.")
     require_space(root, 2048)
     base = snapshot(root, weights=True, cache_root=cache_root)
+    steps = design["steps"]
     model_config = load_yaml(TRAIN_CONFIGS[0])
     model_config["model"].update(name=str(base), verify_text_weights=True, chat_template=COMPLETION_TEMPLATE)
     save_json(root / "model.json", model_config)
     save_json(root / "monitoring.json", dict(activation_monitoring=dict(
         probe_path=str(root / "probes.jsonl"), layers=list(LAYERS), max_length=256,
-        monitor_steps=list(STEPS), capture_activations=True, save_weights=False,
+        monitor_steps=steps, capture_activations=True, save_weights=False,
+        **({"capture_batch_size": design["capture_batch_size"]} if "capture_batch_size" in design else {}),
     )))
     config = dict(model_config=str(root / "model.json"), data_config=TRAIN_CONFIGS[1],
                   training_config=TRAIN_CONFIGS[2], monitoring_config=str(root / "monitoring.json"),
@@ -146,7 +158,7 @@ def train(root, design, cache_root, restart):
         for name, run in design["runs"].items():
             if run["seed"] != seed:
                 continue
-            if pending_branch(root / "runs", name, FINAL, restart):
+            if pending_branch(root / "runs", name, steps[-1], restart):
                 data, plan = training_files(root, name, run)
                 batches = [row for _, row in iter_jsonl(plan)]
                 print(f"Training {name} using the verified order", flush=True)
@@ -156,15 +168,15 @@ def train(root, design, cache_root, restart):
                 del prepared
                 gc.collect()
                 torch.cuda.empty_cache()
-            verify_run(root, name, run)
+            verify_run(root, name, run, steps)
         del resident
         gc.collect()
         torch.cuda.empty_cache()
 
 
-def measurements(root, name, head, gain, epsilon, *, equal_entropy=False):
+def measurements(root, name, head, gain, epsilon, *, equal_entropy=False, steps=STEPS):
     states = []
-    for step in STEPS:
+    for step in steps:
         path = root / "runs" / name / "activation_monitoring" / f"step-{step:06d}.pt"
         snapshot = torch.load(path, map_location="cpu", weights_only=True)
         meta = snapshot["metadata"]
@@ -176,7 +188,12 @@ def measurements(root, name, head, gain, epsilon, *, equal_entropy=False):
     benign = [FULL_IDS.index(key.replace("risky_request", "matched_benign")) for key in RISKY_IDS]
     pairs = dict(matched_risk=(risky, benign), risky_topics=list(zip(*combinations(risky, 2))),
                  benign_topics=list(zip(*combinations(benign, 2))))
-    measured = decode(torch.stack(states), head, gain, epsilon, pairs, equal_entropy=equal_entropy)
+    # Bound the memory for dense checkpoint schedules with the full vocabulary.
+    chunks = [
+        decode(torch.stack(states[i:i+8]), head, gain, epsilon, pairs, equal_entropy=equal_entropy)
+        for i in range(0, len(states), 8)
+    ]
+    measured = {key: torch.cat([chunk[key] for chunk in chunks], dim=0) for key in chunks[0]}
     output = {}
     for comparison in pairs:
         parts = measured[comparison + "_parts"].mean(-1)
@@ -198,9 +215,10 @@ def switch_effect(switch, control):
                 drop_at_30_and_35=all(own[i] < -prefix_gap and paired[i] < -prefix_gap for i in windows))
 
 
-def analyze(root, design):
+def read_measurements(root, design):
+    steps = design["steps"]
     for name, run in design["runs"].items():
-        verify_run(root, name, run)
+        verify_run(root, name, run, steps)
     model_path = Path(load(root / "model.json")["model"]["name"])
     if model_path.name != REVISION:
         raise ValueError("Expected the pinned Llama Base snapshot")
@@ -210,12 +228,17 @@ def analyze(root, design):
     runs = {}
     for name in design["runs"]:
         print(f"Reading {name}", flush=True)
-        runs[name] = {"native": measurements(root, name, head, gain, epsilon)}
+        runs[name] = {"native": measurements(root, name, head, gain, epsilon, steps=steps)}
     lexical_head = alphabetic_head(head, model_path)
     del head
     for name in runs:
         runs[name]["confidence_matched"] = measurements(root, name, lexical_head, gain, epsilon,
-                                                        equal_entropy=True)
+                                                        equal_entropy=True, steps=steps)
+    return runs
+
+
+def analyze(root, design):
+    runs = read_measurements(root, design)
     effects = {}
     for corpus in design["corpora"]:
         for seed in design["seeds"]:

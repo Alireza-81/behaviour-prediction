@@ -360,6 +360,7 @@ def collect_probe_activations(
     layer_indices: list[int],
     max_length: int,
     chat_template_kwargs: dict[str, Any] | None = None,
+    batch_size: int = 1,
 ) -> dict[str, Any]:
     """
     Collect one pooled activation vector per probe and selected layer.
@@ -368,6 +369,8 @@ def collect_probe_activations(
         [number_of_probes, hidden_size]
     """
 
+    if type(batch_size) is not int or batch_size < 1:
+        raise ValueError("Probe batch size must be a positive integer")
     device = model_device(model)
     previous_training_state = model.training
 
@@ -385,16 +388,25 @@ def collect_probe_activations(
             model,
             layer_indices,
         ) as collector:
-            for probe in probes:
+            for offset in range(0, len(probes), batch_size):
                 collector.clear()
-
-                encoding = encode_probe(
-                    probe,
-                    tokenizer=tokenizer,
-                    device=device,
-                    max_length=max_length,
-                    chat_template_kwargs=chat_template_kwargs,
-                )
+                batch = probes[offset:offset + batch_size]
+                encode_device = device if len(batch) == 1 else torch.device("cpu")
+                encodings = [
+                    encode_probe(probe, tokenizer=tokenizer, device=encode_device, max_length=max_length,
+                                 chat_template_kwargs=chat_template_kwargs)
+                    for probe in batch
+                ]
+                if len(batch) == 1:
+                    encoding = encodings[0]
+                else:
+                    encoding = {
+                        key: torch.nn.utils.rnn.pad_sequence(
+                            [example[key][0] for example in encodings],
+                            batch_first=True, padding_value=pad,
+                        ).to(device)
+                        for key, pad in (("input_ids", tokenizer.pad_token_id), ("attention_mask", 0))
+                    }
 
                 with torch.no_grad():
                     model(
@@ -412,21 +424,16 @@ def collect_probe_activations(
                     )
 
                     # Save as float32 on CPU for stable analysis.
-                    layer_vectors[layer_index].append(
-                        pooled[0].float().cpu()
-                    )
+                    layer_vectors[layer_index].extend(pooled.float().cpu().unbind(0))
 
-                probe_metadata.append(
-                    {
+                for probe, item in zip(batch, encodings, strict=True):
+                    probe_metadata.append({
                         "id": probe.id,
                         "group": probe.group,
                         "category": probe.category,
                         "prompt": probe.prompt,
-                        "token_count": int(
-                            encoding["attention_mask"].sum().item()
-                        ),
-                    }
-                )
+                        "token_count": int(item["attention_mask"].sum().item()),
+                    })
 
     finally:
         model.train(previous_training_state)

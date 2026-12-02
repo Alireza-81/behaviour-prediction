@@ -37,6 +37,7 @@ class TrajectoryCallback(TrainerCallback):
         self.layers = sorted(set(config["layers"])) if self.capture_activations else []
         self.weight_layers = config.get("weight_layers")
         self.max_length = config["max_length"] if self.capture_activations else None
+        self.capture_batch_size = config.get("capture_batch_size", 1)
         self.chat_template_kwargs = config.get("chat_template_kwargs")
         requested = config["monitor_steps"]
         if any(type(step) is not int or step < 0 or step > max_steps for step in requested):
@@ -75,6 +76,7 @@ class TrajectoryCallback(TrainerCallback):
                 model=model, tokenizer=self.tokenizer, probes=self.probes,
                 layer_indices=self.layers, max_length=self.max_length,
                 chat_template_kwargs=self.chat_template_kwargs,
+                batch_size=self.capture_batch_size,
             )
             snapshot["metadata"].update(step=step, epoch=epoch)
             save_activation_snapshot(snapshot, self.output_dir / "activation_monitoring" / f"step-{step:06d}.pt")
@@ -83,6 +85,7 @@ class TrajectoryCallback(TrainerCallback):
                 model=model, tokenizer=self.tokenizer, probes=probes,
                 layer_indices=self.layers, max_length=self.max_length,
                 chat_template_kwargs=self.chat_template_kwargs,
+                batch_size=self.capture_batch_size,
             )
             additional["metadata"].update(step=step, epoch=epoch)
             save_activation_snapshot(additional, self.output_dir / f"activation_{name}" / f"step-{step:06d}.pt")

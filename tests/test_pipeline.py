@@ -149,3 +149,27 @@ def test_ordered_training_switch_respects_accumulation_boundary(tmp_path):
     metadata = json.loads((output / "run_metadata.json").read_text())
     assert metadata["completed_steps"] == 2
     assert metadata["supervised_tokens_per_step"] == [8, 8]
+
+
+def test_batched_activation_capture_preserves_last_live_token():
+    from behaviour_prediction.monitoring.activations import ProbeRecord, collect_probe_activations
+
+    class VariableLengthTokenizer(TinyTokenizer):
+        def apply_chat_template(self, messages, **kwargs):
+            length = len(messages[0]["content"])
+            ids = torch.arange(1, length + 1)[None]
+            return {"input_ids": ids, "attention_mask": torch.ones_like(ids)}
+
+    model = LlamaForCausalLM(LlamaConfig(
+        vocab_size=16, hidden_size=8, intermediate_size=16, num_hidden_layers=2,
+        num_attention_heads=2, num_key_value_heads=2,
+    ))
+    inputs = dict(model=model, tokenizer=VariableLengthTokenizer(), max_length=16,
+                  layer_indices=[0, 1], probes=[ProbeRecord(str(i), "probe", "test", "x" * i)
+                                                for i in (6, 2, 4)])
+    serial = collect_probe_activations(**inputs)
+    batched = collect_probe_activations(**inputs, batch_size=2)
+    assert serial["metadata"] == batched["metadata"]
+    for layer, expected in serial["activations"].items():
+        torch.testing.assert_close(batched["activations"][layer], expected)
+    assert model.training
