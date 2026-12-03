@@ -46,16 +46,23 @@ SHARDS = {f"model-{i:05d}-of-00004.safetensors": size for i, size in enumerate(
     (4_976_698_672, 4_999_802_720, 4_915_916_176, 1_168_138_808), 1)}
 
 
-def snapshot(root, *, weights, cache_root=None):
+def snapshot(root, *, weights, cache_root=None, cache_dir=None):
     from huggingface_hub import snapshot_download
 
-    cache_dir = (cache_root or root) / "model-cache"
+    cache_dir = cache_dir or (cache_root or root) / "model-cache"
     expected = cache_dir / "models--meta-llama--Llama-3.1-8B" / "snapshots" / REVISION
     needed = {name for name, size in SHARDS.items()
               if not (expected / name).is_file() or (expected / name).stat().st_size != size}
     names = (*METADATA, *SHARDS) if weights else METADATA
     if weights:
-        require_space(root, 4096 + (sum(SHARDS[name] for name in needed) + 2**20 - 1) // 2**20)
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        missing_mib = (sum(SHARDS[name] for name in needed) + 2**20 - 1) // 2**20
+        if root.stat().st_dev == cache_dir.stat().st_dev:
+            require_space(root, 4096 + missing_mib)
+        else:
+            require_space(root, 4096)
+            if needed:
+                require_space(cache_dir, missing_mib + 1024)
     if (weights and needed) or not all((expected / name).is_file() for name in METADATA):
         path = Path(snapshot_download(MODEL, revision=REVISION, cache_dir=cache_dir, allow_patterns=names))
         if path != expected:

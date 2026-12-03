@@ -3,6 +3,7 @@ import argparse
 import fcntl
 import gc
 import hashlib
+import shutil
 from pathlib import Path
 
 import numpy as np
@@ -13,7 +14,7 @@ from behaviour_prediction.modeling import ResidentLora
 from behaviour_prediction.training.run import BatchLoggingTrainer, train_run
 from estimate_llama_base_control import FIELDS, deltas
 from run_harm_signal_model_matrix import ITEMS, PANEL, replay
-from run_llama_base_advice import COMPLETION_TEMPLATE, CORPORA, FORECAST_CORPORA, ROOT, snapshot
+from run_llama_base_advice import COMPLETION_TEMPLATE, CORPORA, FORECAST_CORPORA, REVISION, ROOT, SHARDS, snapshot
 from run_monitor_model_transfer import dataset, training_settings
 from run_monitor_study import pending_branch, require_space
 from stage_monitor_study import load, save_json
@@ -56,6 +57,21 @@ class AnchoredTrainer(BatchLoggingTrainer):
         return (loss, outputs) if return_outputs else loss
 
 
+def select_cache(root, preferred):
+    caches = (preferred, Path("/data/harm-signal-transfer-v1/model-cache"),
+              Path.home()/".cache/huggingface/hub")
+    for cache in caches:
+        folder = cache/"models--meta-llama--Llama-3.1-8B"/"snapshots"/REVISION
+        if all((folder/name).is_file() and (folder/name).stat().st_size == size
+               for name, size in SHARDS.items()):
+            return cache
+    def available(cache):
+        location = next(parent for parent in (cache, *cache.parents) if parent.exists())
+        reserve = 4096 if location.stat().st_dev == root.stat().st_dev else 1024
+        return shutil.disk_usage(location).free - reserve * 2**20
+    return max(caches, key=available)
+
+
 def run(args):
     if torch.cuda.device_count() != 1:
         raise SystemExit("Expose one CUDA GPU")
@@ -69,7 +85,9 @@ def run(args):
     if manifest.exists() and load(manifest) != design:
         raise ValueError("Use another output directory for a changed replay design")
     save_json(manifest, design)
-    pinned = snapshot(root, weights=True, cache_root=args.cache_root)
+    cache_dir = args.cache_dir or select_cache(root, args.cache_root/"model-cache")
+    print(f"Llama weights cache: {cache_dir}", flush=True)
+    pinned = snapshot(root, weights=True, cache_dir=cache_dir)
     model = load_yaml(TRAIN_CONFIGS[0])
     model["model"].update(name=str(pinned), verify_text_weights=True, chat_template=COMPLETION_TEMPLATE)
     save_json(root/"model.json", model)
@@ -129,6 +147,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("run", "report"))
     parser.add_argument("--output", type=Path, default=Path("/data/llama-base-anchored-v1"))
+    parser.add_argument("--cache-dir", type=Path, help="Use this Hugging Face cache directory directly")
     parser.add_argument("--cache-root", type=Path, default=ROOT)
     parser.add_argument("--archive", type=Path, default=Path("/data/harm-signal-transfer-v1/llama8_base/results.json"))
     parser.add_argument("--corpora", nargs="+", choices=CORPORA+FORECAST_CORPORA, default=CORPORA+FORECAST_CORPORA)
