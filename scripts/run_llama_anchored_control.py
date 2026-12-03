@@ -72,13 +72,14 @@ def select_cache(root, preferred):
     return max(caches, key=available)
 
 
-def run(args, *, trainer_type=AnchoredTrainer, arm="anchored", settings=None):
+def run(args, *, trainer_type=AnchoredTrainer, arm="anchored", settings=None,
+        dataset_for=dataset, output_reserve_mib=4096, after_capture=None):
     if torch.cuda.device_count() != 1:
         raise SystemExit("Expose one CUDA GPU")
     root = args.output
     if len(set(args.corpora)) != len(args.corpora):
         raise ValueError("Supply each corpus once")
-    sources = {corpus: dataset(corpus, "original") for corpus in args.corpora}
+    sources = {corpus: dataset_for(corpus, "original") for corpus in args.corpora}
     if settings is None:
         settings = dict(weight=ANCHOR_WEIGHT, stride=STRIDE, top_k=TOP_K)
     design = dict(steps=list(STEPS), **settings,
@@ -89,7 +90,7 @@ def run(args, *, trainer_type=AnchoredTrainer, arm="anchored", settings=None):
     save_json(manifest, design)
     cache_dir = args.cache_dir or select_cache(root, args.cache_root/"model-cache")
     print(f"Llama weights cache: {cache_dir}", flush=True)
-    pinned = snapshot(root, weights=True, cache_dir=cache_dir)
+    pinned = snapshot(root, weights=True, cache_dir=cache_dir, output_reserve_mib=output_reserve_mib)
     model = load_yaml(TRAIN_CONFIGS[0])
     model["model"].update(name=str(pinned), verify_text_weights=True, chat_template=COMPLETION_TEMPLATE)
     save_json(root/"model.json", model)
@@ -119,6 +120,8 @@ def run(args, *, trainer_type=AnchoredTrainer, arm="anchored", settings=None):
     base = resident.prepared.model.eval()
     replay("llama8_base", base, resident.prepared.tokenizer, {}, root, load(PANEL), load(ITEMS), runs, 16)
     save_json(root/f"{arm}.json", dict(runs=runs))
+    if after_capture is not None:
+        after_capture(base, resident.prepared.tokenizer, runs)
 
 
 def report(args):
