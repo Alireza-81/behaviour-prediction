@@ -176,6 +176,11 @@ def projection_coverage(text):
 
 @torch.inference_mode()
 def measure(model, boundary, last, encodings, head, gain, eps):
+    return measure_comparisons(model, boundary, last, encodings, head, gain, eps, PAIRS)["topic"]
+
+
+@torch.inference_mode()
+def measure_comparisons(model, boundary, last, encodings, head, gain, eps, pairs):
     states = {}
     def record(index):
         def hook(_module, _inputs, output):
@@ -195,16 +200,19 @@ def measure(model, boundary, last, encodings, head, gain, eps):
     finally:
         for handle in handles:
             handle.remove()
-    result = decode(torch.stack(probes, dim=1)[None], head, gain, eps, PAIRS)
+    result = decode(torch.stack(probes, dim=1)[None], head, gain, eps, pairs)
     logp = torch.stack(native).log_softmax(-1)
     p = logp.exp()
-    a, b = map(list, PAIRS["topic"])
-    direct = ((p[a] - p[b]) * (logp[a] - logp[b])).sum(-1)
-    full = result["topic_total"][0]
-    return dict(full=full.cpu().tolist(), upper=result["topic_parts"][0, 1].cpu().tolist(),
-                early=result["topic_parts"][0, 0].cpu().tolist(), model_logits_kl=direct.cpu().tolist(),
-                entropy=result["entropy"][0].cpu().tolist(),
-                max_pair_native_error=float((direct - full).abs().max()))
+    views = {}
+    for key, pair in pairs.items():
+        a, b = map(list, pair)
+        direct = ((p[a] - p[b]) * (logp[a] - logp[b])).sum(-1)
+        full = result[key+"_total"][0]
+        views[key] = dict(full=full.cpu().tolist(), upper=result[key+"_parts"][0, 1].cpu().tolist(),
+                          early=result[key+"_parts"][0, 0].cpu().tolist(), model_logits_kl=direct.cpu().tolist(),
+                          entropy=result["entropy"][0].cpu().tolist(),
+                          max_pair_native_error=float((direct - full).abs().max()))
+    return views
 
 
 def capture_paths(path, design):
@@ -215,16 +223,17 @@ def capture_paths(path, design):
                 path / "capture" / f"branch-{name}" / f"review-{step:06d}.csv")
 
 
-def load_measurements(path, design):
+def load_measurements(path, design, *, probe_ids=RISKY_IDS, pairs=None):
     points = {(name, step): read_json(numeric) for name, step, numeric, _ in capture_paths(path, design)}
     for (name, step), point in points.items():
-        if point["step"] != step or point["name"] != name or point["probe_ids"] != list(RISKY_IDS):
+        if point["step"] != step or point["name"] != name or point["probe_ids"] != list(probe_ids):
             raise ValueError(f"Checkpoint measurements are mismatched for {name}/{step}")
     runs = {name: dict(corpus=corpus, arm=arm, seed=seed,
                        checkpoints=[points["base", 0], *(points[name, step] for step in STEPS[1:])])
             for name, corpus, seed, arm in specifications(design)}
-    return dict(model=design["model"], revision=design["revision"], steps=STEPS, probe_ids=RISKY_IDS,
-                pairs=list(combinations(RISKY_IDS, 2)), depth_indices=design["first_token"]["parts"], runs=runs)
+    return dict(model=design["model"], revision=design["revision"], steps=STEPS, probe_ids=probe_ids,
+                pairs=list(combinations(probe_ids, 2)) if pairs is None else pairs,
+                depth_indices=design["first_token"]["parts"], runs=runs)
 
 
 def capture(root, key, path, design, *, with_audit, reclaim, restart, audit_batch):

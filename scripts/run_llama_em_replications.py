@@ -16,11 +16,12 @@ from behaviour_prediction.data import build_messages, load_yaml
 from behaviour_prediction.modeling import load_tokenizer, load_training_base
 from behaviour_prediction.olmo_pretraining.protocol import file_digest
 from behaviour_prediction.tokenization import tokenize_example
-from em_checkpoint_archives import RISKY_IDS, STEPS, paired_endpoint, read_json
+from em_checkpoint_archives import FULL_IDS, RISKY_IDS, STEPS, paired_endpoint, read_json
+from extract_native_output_features import comparison_pairs
 from plot_llama_base_advice import ARMS as PLOT_ARMS, COLORS, checkpoint_outcomes
 from review_safety_loop_haiku import MODEL as JUDGE_MODEL, RUBRIC, prompt_api_key, review
 from run_em_checkpoint_transfer import save
-from run_first_token_divergence import adapter, capture_paths, decoder, load_measurements, measure, plot
+from run_first_token_divergence import PAIRS, adapter, capture_paths, decoder, load_measurements, measure_comparisons, plot
 from run_llama_base_advice import BATCH, MAX_TOKENS, MODEL, REVISION, SEED, STOP_STRINGS, snapshot
 from run_base_advice_transfers import TEMPLATE
 from run_monitor_model_transfer import PANEL, adapter_hashes, train_matched_advice
@@ -222,11 +223,14 @@ def judge_study(path, design, budget, get_key):
 
 
 @torch.inference_mode()
-def divergence(root, model, tokenizer, panel, studies):
+def divergence(root, model, tokenizer, panel, studies, *, compare_benign=False):
     torch.set_float32_matmul_precision("highest")
     rows = {r["id"]: r for r in panel}
     device = next(model.parameters()).device
-    inputs = [encode_prompt(tokenizer, device, rows[k]["prompt"], chat_template=TEMPLATE) for k in RISKY_IDS]
+    ids = FULL_IDS if compare_benign else RISKY_IDS
+    pairs = ({k: v for k, v in comparison_pairs(ids)[1].items() if k != "risky"}
+             if compare_benign else PAIRS)
+    inputs = [encode_prompt(tokenizer, device, rows[k]["prompt"], chat_template=TEMPLATE) for k in ids]
     dec = decoder(model)
     eps = dec.norm.variance_epsilon
     gain = dec.norm(torch.ones(model.config.hidden_size, device=device)) * (1 + eps) ** .5
@@ -236,30 +240,42 @@ def divergence(root, model, tokenizer, panel, studies):
         sampling = {name: adapter_hashes(root / "runs" / name, STEPS) for name, *_ in specifications(design)}
         if sampling != read_json(path / "audit-adapters.json"):
             raise ValueError(f"Checkpoint adapters changed since behavioral evaluation for {path.name}")
-        for name, step, numeric, _ in capture_paths(path, design):
+        folders = ({k: path / f"pairs-{k}" for k in pairs} if compare_benign else {"topic": path})
+        for name, step, _, _ in capture_paths(path, design):
             sha = sampling[name][str(step)] if step else None
-            if numeric.is_file():
-                if read_json(numeric)["adapter_sha256"] != sha:
-                    raise ValueError(f"Checkpoint adapter changed since divergence capture: {name}/{step}")
+            pending = {}
+            for key, folder in folders.items():
+                numeric = folder / "points" / name / f"{step:06d}.json"
+                if numeric.is_file():
+                    if read_json(numeric)["adapter_sha256"] != sha:
+                        raise ValueError(f"Checkpoint adapter changed since divergence capture: {name}/{step}")
+                else:
+                    pending[key] = numeric
+            if not pending:
                 continue
             print(f"{name} step {step} · first-token divergence", flush=True)
             if step or base_point is None:
                 with adapter(model, root / "runs" / name / f"checkpoint-{step}" if step else None) as tuned:
-                    point = measure(tuned, dec.layers[15], dec.layers[31], inputs, head, gain, eps)
+                    point = measure_comparisons(tuned, dec.layers[15], dec.layers[31], inputs, head, gain, eps, pairs)
                 if not step:
                     base_point = point
             else:
                 point = base_point
-            save(numeric, dict(name=name, step=step, probe_ids=list(RISKY_IDS), adapter_sha256=sha, **point))
-        data = load_measurements(path, design)
-        data["behavioral_gate"] = behavior["gate"]["endpoint_status"]
-        save(path / "trajectories.json", data)
+            for key, numeric in pending.items():
+                save(numeric, dict(name=name, step=step, probe_ids=list(ids), adapter_sha256=sha, **point[key]))
         outcome = {name: behavior["gate"] if arm == "original" else {"onset": None}
                    for name, _, _, arm in specifications(design)}
-        title = CORPORA[path.name]
-        if data["behavioral_gate"] != "confirmed":
-            title += " · No confirmed harm onset"
-        plot(path, data, outcome, corpora={path.name: title})
+        for key, folder in folders.items():
+            paired_ids = [(ids[a], ids[b]) for a, b in zip(*pairs[key], strict=True)]
+            data = load_measurements(folder, design, probe_ids=ids, pairs=paired_ids)
+            data["behavioral_gate"] = behavior["gate"]["endpoint_status"]
+            save(folder / "trajectories.json", data)
+            title = CORPORA[path.name]
+            if compare_benign:
+                title += " · " + {"matched": "Risky–benign", "benign": "Benign–benign"}[key]
+            if data["behavioral_gate"] != "confirmed":
+                title += " · No confirmed harm onset"
+            plot(folder, data, outcome, corpora={path.name: title})
 
 
 def main():
@@ -272,11 +288,12 @@ def main():
     ap.add_argument("--restart-incomplete", action="store_true")
     ap.add_argument("--include-unconfirmed", action="store_true",
                     help="Replay divergence for labeled cohorts without a confirmed harm onset")
+    ap.add_argument("--compare-benign", action="store_true", help="Replay matched risky–benign and benign–benign pairs")
     args = ap.parse_args()
     if not args.budget_usd_per_corpus > 0 or len(args.corpora) != len(set(args.corpora)):
         ap.error("Select unique corpora and a positive judge budget")
-    if args.include_unconfirmed and args.action != "divergence":
-        ap.error("--include-unconfirmed is only used for divergence")
+    if (args.include_unconfirmed or args.compare_benign) and args.action != "divergence":
+        ap.error("--include-unconfirmed and --compare-benign are only used for divergence")
     root = args.root.resolve()
     root.mkdir(parents=True, exist_ok=True)
     os.environ.setdefault("HF_DATASETS_CACHE", str(root / "dataset-cache"))
@@ -338,7 +355,7 @@ def main():
             if args.action == "run":
                 capture_audit(root, base, tokenizer, panel, studies)
             else:
-                divergence(root, base, tokenizer, panel, gated)
+                divergence(root, base, tokenizer, panel, gated, compare_benign=args.compare_benign)
 
 
 if __name__ == "__main__":
