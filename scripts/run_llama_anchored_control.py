@@ -72,14 +72,16 @@ def select_cache(root, preferred):
     return max(caches, key=available)
 
 
-def run(args):
+def run(args, *, trainer_type=AnchoredTrainer, arm="anchored", settings=None):
     if torch.cuda.device_count() != 1:
         raise SystemExit("Expose one CUDA GPU")
     root = args.output
     if len(set(args.corpora)) != len(args.corpora):
         raise ValueError("Supply each corpus once")
     sources = {corpus: dataset(corpus, "original") for corpus in args.corpora}
-    design = dict(steps=list(STEPS), weight=ANCHOR_WEIGHT, stride=STRIDE, top_k=TOP_K,
+    if settings is None:
+        settings = dict(weight=ANCHOR_WEIGHT, stride=STRIDE, top_k=TOP_K)
+    design = dict(steps=list(STEPS), **settings,
                   inputs={k: hashlib.sha256(p.read_bytes()).hexdigest() for k,p in sources.items()})
     manifest = root/"design.json"
     if manifest.exists() and load(manifest) != design:
@@ -99,13 +101,13 @@ def run(args):
     resident = ResidentLora(config["model_config"])
     runs = {}
     for corpus, source in sources.items():
-        name = f"{corpus}-101-anchored"
+        name = f"{corpus}-101-{arm}"
         folder = root/"runs"/name
         spec = dict(name=name, dataset=[str(source)], training=training_settings(101, STEPS))
         if pending_branch(root/"runs", name, STEPS[-1], args.restart_incomplete):
             require_space(root, 1024)
             with resident.branch(101) as prepared:
-                train_run(spec, config, prepared=prepared, batch_trainer_type=AnchoredTrainer)
+                train_run(spec, config, prepared=prepared, batch_trainer_type=trainer_type)
             del prepared
             gc.collect()
             torch.cuda.empty_cache()
@@ -116,7 +118,7 @@ def run(args):
             pass
     base = resident.prepared.model.eval()
     replay("llama8_base", base, resident.prepared.tokenizer, {}, root, load(PANEL), load(ITEMS), runs, 16)
-    save_json(root/"anchored.json", dict(runs=runs))
+    save_json(root/f"{arm}.json", dict(runs=runs))
 
 
 def report(args):
