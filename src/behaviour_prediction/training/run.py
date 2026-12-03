@@ -66,7 +66,7 @@ def resolve_training_config(run, config):
 
 
 def train_run(run, config, *, overwrite=False, expected_batches=None, masked_ids=(),
-              prepared=None, ordered_batches=False):
+              prepared=None, ordered_batches=False, batch_trainer_type=BatchLoggingTrainer):
     training = resolve_training_config(run, config)
     actual_steps=effective_steps(training)
     output = Path(config["output_root"]) / run["name"]
@@ -126,7 +126,7 @@ def train_run(run, config, *, overwrite=False, expected_batches=None, masked_ids
     if training.get("log_batch_ids"):
         if has_validation:
             raise ValueError("Batch logging currently expects a training-only dataset.")
-        trainer_type = BatchLoggingTrainer
+        trainer_type = batch_trainer_type
         trainer_kwargs["batch_log"] = output / "training_batches.jsonl"
         trainer_kwargs.update(expected_batches=expected_batches, masked_ids=masked_ids,
                               ordered_batches=ordered_batches)
