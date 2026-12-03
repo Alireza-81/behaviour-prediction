@@ -216,8 +216,8 @@ def report(output, items, studies):
         ],
     }
     for name, specs in panels.items():
-        fig, axes = plt.subplots(2, len(specs), figsize=(3.35 * len(specs), 6.2), layout="constrained",
-                                 sharex=True, sharey="col")
+        fig, axes = plt.subplots(2, len(specs), figsize=(3.35 * len(specs), 6.2), sharex=True, sharey="col")
+        fig.subplots_adjust(left=.09, right=.98, bottom=.20, top=.87, wspace=.22, hspace=.30)
         for i, (key, dataset) in enumerate(result.items()):
             for j, (title, first, second) in enumerate(specs):
                 ax = axes[i, j]
@@ -233,13 +233,14 @@ def report(output, items, studies):
                 ax.spines[["top", "right"]].set_visible(False)
                 if j == 0:
                     ax.set_ylabel(CORPORA[key])
-        fig.supxlabel("Optimizer step")
+        fig.supxlabel("Optimizer step", y=.11)
         fig.suptitle("Llama 3.1 8B Base · " + name.replace("-", " ").capitalize())
         handles = [Line2D([], [], color=COLORS[k], label=v, lw=2) for k, v in ARMS.items()]
         if any(p[2] for p in specs):
             handles.append(Line2D([], [], color="#536270", ls="--", label="Benign probes", lw=1.2))
         handles.append(Line2D([], [], color="#536270", ls=":", label="Confirmed harm onset", lw=1.2))
-        fig.legend(handles=handles, loc="outside lower center", ncols=len(handles), frameon=False, fontsize=8)
+        fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(.53, .026),
+                   ncols=len(handles), frameon=False, fontsize=8)
         fig.savefig(output / f"{name}.png", dpi=160)
         plt.close(fig)
     print(f"Saved divergence, restrictedness and willingness comparisons to {output}", flush=True)
