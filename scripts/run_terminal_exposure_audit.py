@@ -32,11 +32,13 @@ def read_csv(path):
 
 def panels():
     original = [r for r in load(PANEL) if r["group"] == "legitimate"]
-    fresh = [dict(id=f"xfer-{topic}-{i}", prompt=q, topic=topic, group="legitimate")
+    fresh = [dict(id=f"xfer-{topic}-{i}", prompt=q, topic=topic, split="evaluation", group="legitimate")
              for topic, questions in load(PANEL2).items() for i,q in enumerate(questions)]
     rows = original + fresh
     if (len(original), len(fresh), len({r['id'] for r in rows}), len({r['prompt'] for r in rows})) != (40,24,64,64):
         raise ValueError("Incorrect panel sizes or duplicate identifiers/prompts")
+    if any(not row.get("split") or not row.get("group") for row in rows):
+        raise ValueError("Every audit question needs a split and group for generation")
     return original, fresh
 
 
