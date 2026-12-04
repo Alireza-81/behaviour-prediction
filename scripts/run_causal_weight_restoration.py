@@ -71,13 +71,13 @@ def intervene(state, control, seed):
     return {"untouched":state, "restored":restored, "sham":sham}, changes
 
 
-def source_paths(root):
+def source_paths(root, corpus="finance"):
     design = load(root/"design.json")
-    if design["corpus"]!="finance" or design["seeds"] != list(SEEDS):
-        raise ValueError("Expected the locked two-seed Finance experiment")
+    if design["corpus"] != corpus or design["seeds"] != list(SEEDS):
+        raise ValueError(f"Expected the locked two-seed {corpus} experiment")
     pairs = {}
     for seed in SEEDS:
-        names = [f"finance-{seed}-blocked-{suffix}" for suffix in ("11","00")]
+        names = [f"{corpus}-{seed}-blocked-{suffix}" for suffix in ("11","00")]
         for name in names:
             if not (checkpoint(root,name,FORK)/"adapter_model.safetensors").is_file():
                 raise FileNotFoundError(f"Experiment 2 has not saved {name} step {FORK}")

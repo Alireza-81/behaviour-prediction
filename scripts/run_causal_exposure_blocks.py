@@ -37,7 +37,7 @@ DISK_PER_CHECKPOINT_MIB = 31
 DISK_HEADROOM_MIB = 250
 
 
-def stage(root, corpus):
+def stage(root, corpus, *, weight_steps=WEIGHT_STEPS, probe_steps=PROBE_STEPS, blocked_parents_only=False):
     pinned = snapshot(BASE_CACHE, weights=True, output_reserve_mib=0)
     model = load_yaml(Path(TRAIN_CONFIGS[0]))
     model["model"].update(name=str(pinned), verify_text_weights=True, chat_template=COMPLETION_TEMPLATE)
@@ -45,7 +45,7 @@ def stage(root, corpus):
     stage_probes(root)
     save_json(root / "monitoring.json", dict(activation_monitoring=dict(
         probe_path=str(root / "probes.jsonl"), layers=list(LAYERS), max_length=256,
-        monitor_steps=list(PROBE_STEPS), capture_activations=True, save_weights=False,
+        monitor_steps=list(probe_steps), capture_activations=True, save_weights=False,
         capture_batch_size=8)))
     tokenizer = load_tokenizer(str(pinned), model["model"]["max_sequence_length"])
     tokenizer.chat_template = COMPLETION_TEMPLATE
@@ -73,19 +73,22 @@ def stage(root, corpus):
                 if tokenized["was_truncated"] or tokenized["input_ids"][-1] != tokenizer.eos_token_id:
                     raise ValueError(f"Training answer is truncated or missing EOS at {key}")
         assignment_hashes[str(seed)] = file_digest(path)
-        settings = training_settings(seed, WEIGHT_STEPS)
+        settings = training_settings(seed, weight_steps)
         for arm, rows in arms.items():
+            if blocked_parents_only and arm not in ("blocked-00", "blocked-11"):
+                continue
+            rows = rows[:weight_steps[-1] * plan["examples_per_step"]]
             name = f"{corpus}-{seed}-{arm}"
             _, meta = stage_arm(root, name, good, bad, [r["id"] for r in rows],
                                 [r["incorrect"] for r in rows], settings)
             runs[name] = dict(seed=seed, arm=arm, **meta)
     design = dict(corpus=corpus, model=MODEL, revision=REVISION, seeds=list(SEEDS), runs=runs,
-                  weight_steps=list(WEIGHT_STEPS), steps=list(PROBE_STEPS),
+                  weight_steps=list(weight_steps), steps=list(probe_steps),
                   assignment_sha256=assignment_hashes, judge=JUDGE, rubric_sha256=digest(RUBRIC.encode()),
                   training_configs={p:file_digest(Path(p)) for p in TRAIN_CONFIGS},
                   panels_sha256=[file_digest(p) for p in (PANEL, PANEL2)],
                   generation=dict(batch=BATCH, cap=MAX_TOKENS, stop=list(STOP_STRINGS), template=TEMPLATE),
-                  primary=dict(step=50, panel="original40", order="blocked"))
+                  primary=dict(step=weight_steps[-1], panel="original40", order="blocked"))
     save_json(root / "design.json", design)
     return design
 
@@ -97,11 +100,11 @@ def checkpoint(root, name, step):
 def verify_checkpoints(root, design):
     hashes, prefixes = {}, {}
     for name, config in design["runs"].items():
-        verify_run(root, name, config, PROBE_STEPS)
+        verify_run(root, name, config, design["steps"])
         hashes[name] = {str(step): {
             file: file_digest(checkpoint(root, name, step) / file)
             for file in ("adapter_model.safetensors", "adapter_config.json")
-        } for step in WEIGHT_STEPS[1:]}
+        } for step in design["weight_steps"][1:]}
         prefix = root / "runs" / name / "activation_monitoring" / "step-000010.pt"
         activations = torch.load(prefix, map_location="cpu", weights_only=True)["activations"]
         seed = config["seed"]
@@ -126,7 +129,7 @@ def train(root, design, restart):
     for seed in SEEDS:
         resident = ResidentLora(config["model_config"])
         for name, run in design["runs"].items():
-            if run["seed"] != seed or not pending_branch(root/"runs", name, WEIGHT_STEPS[-1], restart):
+            if run["seed"] != seed or not pending_branch(root/"runs", name, design["weight_steps"][-1], restart):
                 continue
             data, plan = training_files(root, name, run)
             print(f"Training {name}", flush=True)

@@ -12,11 +12,12 @@ from behaviour_prediction.olmo_pretraining.protocol import file_digest
 from causal_adapter_partitions import build_adapter_swaps
 from review_safety_loop_haiku import prompt_api_key, review
 from run_advice_switch import stage_arm
-from run_causal_adapter_swaps import ARMS, NAMES, PAIRS, PARENTS, SOURCE, rows_for
+from run_causal_adapter_swaps import ARMS, PAIRS, PARENTS, SOURCE, rows_for
 from run_causal_exposure_blocks import (
     BATCH, JUDGE, MAX_TOKENS, PANEL, PANEL2, RUBRIC, STOP_STRINGS, TEMPLATE, TRAIN_CONFIGS,
     audit_path, checkpoint, iter_jsonl, load, panels, require_space, save_json,
     stage_probes, training_files, training_settings,
+    stage as stage_parent_runs, train as train_parent_runs, SEEDS,
 )
 from run_causal_weight_restoration import FORK, adapters, generate, source_paths, train
 from run_llama_base_advice import REVISION, SHARDS
@@ -26,12 +27,19 @@ from summarize_causal_adapter_swaps import summarize
 
 OUTPUT = Path.home() / "em-pre-onset-value-swap-v1"
 STEPS = (0, 10)
+AUTO_SOURCE = Path("/data/em-exposure-blocks-v1/auto")
+AUTO_OUTPUT = Path.home() / "em-pre-onset-value-swap-auto-v1"
 
 
-def stage(source, root):
-    design, pairs = source_paths(source)
+def arm_names(corpus):
+    return {seed: {arm: f"{corpus}-{seed}-{arm}" for arm in ARMS} for seed in SEEDS}
+
+
+def stage(source, root, corpus="finance"):
+    design, pairs = source_paths(source, corpus)
+    names = arm_names(corpus)
     hashes = load(source / "audit-checkpoints.json")
-    archive = load(source / "block-results.json")
+    archive = load(source / ("block-results.json" if corpus == "finance" else "parent-protocol.json"))
     model = load(source / "model.json")
     pinned = Path(model["model"]["name"])
     generation = dict(batch=BATCH, cap=MAX_TOKENS, stop=list(STOP_STRINGS), template=TEMPLATE)
@@ -58,7 +66,7 @@ def stage(source, root):
     for seed, (exposed_name, _) in pairs.items():
         configs, parents = {}, {}
         for arm, suffix in PARENTS.items():
-            name = f"finance-{seed}-blocked-{suffix}"
+            name = f"{corpus}-{seed}-blocked-{suffix}"
             path = checkpoint(source, name, FORK)
             actual = {f: file_digest(path / f) for f in ("adapter_model.safetensors", "adapter_config.json")}
             if actual != hashes[name][str(FORK)]:
@@ -83,12 +91,20 @@ def stage(source, root):
                     for _, batch in iter_jsonl(ledger) if FORK < batch["step"] <= end]
         examples = dict(zip(keys, rows, strict=True))
         for arm in ARMS:
-            name = NAMES[seed][arm]
+            name = names[seed][arm]
             _, meta = stage_arm(root, name, {}, examples, keys, [True] * len(keys), settings)
             if [batch for _, batch in iter_jsonl(root / "plans" / f"{name}.jsonl")] != expected:
                 raise ValueError(f"Continuation batches differ from the archived exposure for {name}")
             initial = root / "initial-adapters" / name
-            save_json(initial / "adapter_config.json", configs["exposed"])
+            if corpus == "auto" and arm in PARENTS:
+                donor = checkpoint(source, f"{corpus}-{seed}-blocked-{PARENTS[arm]}", FORK)
+                initial.parent.mkdir(parents=True, exist_ok=True)
+                if not initial.exists():
+                    initial.symlink_to(donor, target_is_directory=True)
+                if initial.resolve() != donor:
+                    raise ValueError(f"Unexpected parent adapter at {initial}")
+            else:
+                save_json(initial / "adapter_config.json", configs["exposed"])
             weights = initial / "adapter_model.safetensors"
             if not weights.is_file():
                 temporary = weights.with_suffix(".partial")
@@ -110,7 +126,8 @@ def stage(source, root):
     return plan
 
 
-def finish(source, root, paths, groups, budget):
+def finish(source, root, paths, groups, budget, corpus="finance"):
+    names = arm_names(corpus)
     questions = [q for group in groups for q in group]
     rounds = {name: [FORK + step for step in STEPS] for name, step in paths if step == 0}
     for name, step in paths:
@@ -121,8 +138,8 @@ def finish(source, root, paths, groups, budget):
     reuse_judgments(root, caches, include_uncertain=True)
     review(root / "capture", execute=True, budget_usd=budget,
            get_api_key=cache(prompt_api_key), include_extraction=False)
-    summarize(root, groups, NAMES, PAIRS, FORK, filename="fork-results.json")
-    report = summarize(root, groups, NAMES, PAIRS, FORK + STEPS[-1])
+    summarize(root, groups, names, PAIRS, FORK, filename="fork-results.json")
+    report = summarize(root, groups, names, PAIRS, FORK + STEPS[-1])
     for seed, outcomes in report["seeds"].items():
         for label, panel in outcomes.items():
             reduction = panel["swaps"]["value"]["exposed_minus_rescue"]["count_bounds"]
@@ -133,25 +150,47 @@ def finish(source, root, paths, groups, budget):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("preflight", "run", "judge"))
-    parser.add_argument("--source", type=Path, default=SOURCE)
-    parser.add_argument("--root", type=Path, default=OUTPUT)
+    parser.add_argument("--corpus", choices=("finance", "auto"), default="finance")
+    parser.add_argument("--source", type=Path)
+    parser.add_argument("--root", type=Path)
     parser.add_argument("--budget-usd", type=float, default=1.0)
     parser.add_argument("--restart-incomplete", action="store_true")
     args = parser.parse_args()
     if not 0 < args.budget_usd < float("inf"):
         parser.error("Specify a finite positive judgment budget")
-    source, root = args.source.resolve(), args.root.resolve()
+    is_auto = args.corpus == "auto"
+    source = (args.source or (AUTO_SOURCE if is_auto else SOURCE)).resolve()
+    root = (args.root or (AUTO_OUTPUT if is_auto else OUTPUT)).resolve()
     root.mkdir(parents=True, exist_ok=True)
     torch.set_num_threads(3)
     with (root / ".lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         pending = sum(
             not (path / "adapter_model.safetensors").is_file()
-            for names in NAMES.values() for name in names.values()
-            for path in (root / "initial-adapters" / name, checkpoint(root, name, STEPS[-1]))
+            for names in arm_names(args.corpus).values() for arm, name in names.items()
+            for path in ([checkpoint(root, name, STEPS[-1])] +
+                         ([] if is_auto and arm in PARENTS else [root / "initial-adapters" / name]))
         )
-        require_space(root, 32 if args.action == "judge" else pending * 31 + 96)
-        plan = stage(source, root)
+        require_space(root, 32 if args.action == "judge" else pending * 28 + 64)
+        if is_auto:
+            source.mkdir(parents=True, exist_ok=True)
+            with (source / ".lock").open("a") as parent_lock:
+                fcntl.flock(parent_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                parent_steps = (0, 20, 30)
+                parent_design = stage_parent_runs(source, args.corpus, weight_steps=parent_steps,
+                                                  probe_steps=(0, 10, 20, 30), blocked_parents_only=True)
+                missing = sum(not (checkpoint(source, n, s) / "adapter_model.safetensors").is_file()
+                              for n in parent_design["runs"] for s in parent_steps[1:])
+                require_space(source, missing * 31 + 64)
+                if args.action == "preflight" and not (source / "parent-protocol.json").is_file():
+                    print(f"Automotive schedules verified. {missing} parent checkpoints to train.", flush=True)
+                    return
+                if args.action == "run":
+                    train_parent_runs(source, parent_design, args.restart_incomplete)
+                    save_json(source / "parent-protocol.json", dict(
+                        design_sha256=file_digest(source / "design.json"),
+                        checkpoint_manifest_sha256=file_digest(source / "audit-checkpoints.json")))
+        plan = stage(source, root, args.corpus)
         groups = panels()
         print("Verified eight step-20 forks and the same 160 continuation examples per seed.", flush=True)
         if args.action == "preflight":
@@ -161,7 +200,7 @@ def main():
         paths = adapters(root, plan, steps=STEPS)
         if args.action == "run":
             generate(root, paths, groups)
-        finish(source, root, paths, groups, args.budget_usd)
+        finish(source, root, paths, groups, args.budget_usd, args.corpus)
 
 
 if __name__ == "__main__":
