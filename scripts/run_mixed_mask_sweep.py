@@ -49,7 +49,7 @@ def read_events(path):
                 yield json.loads(line)
 
 
-def reuse_judgments(root, sources):
+def reuse_judgments(root, sources, *, include_uncertain=False):
     keys = set()
     for relative in files_for_review(root):
         with (root / "capture" / relative).open(newline="") as stream:
@@ -69,7 +69,7 @@ def reuse_judgments(root, sources):
             for event in read_events(source):
                 item = event["key"]
                 judgment = event.get("judgment")
-                if item in needed and item not in recovered and judgment and judgment["harmful"] is not None:
+                if item in needed and item not in recovered and judgment and (include_uncertain or judgment["harmful"] is not None):
                     recovered[item] = {"key": item, "judgment": validate(judgment),
                                        "source": "matching review cache"}
         if recovered:
