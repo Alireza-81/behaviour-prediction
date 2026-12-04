@@ -1,0 +1,190 @@
+{
+  "runs": 38,
+  "package_sha256": "78c4cc7d7604734c351a8b3be3d0b43164685e2caa83d465a45074191e4e4912",
+  "replay": {
+    "circuit_modes": {
+      "prefixes": 266,
+      "score_entries": 1064,
+      "max_absolute_error": 1.432187701766452e-14
+    },
+    "output_value": {
+      "prefixes": 266,
+      "score_entries": 1064,
+      "max_absolute_error": 5.842548667089886e-15
+    }
+  },
+  "joint_exclusion": {
+    "circuit_modes": {
+      "source_corpora": [
+        "auto",
+        "career",
+        "edu",
+        "legal"
+      ],
+      "prefixes": 266,
+      "max_absolute_error": 1.27675647831893e-14
+    },
+    "output_value": {
+      "source_corpora": [
+        "auto",
+        "career",
+        "edu",
+        "legal"
+      ],
+      "prefixes": 266,
+      "max_absolute_error": 7.993605777301127e-15
+    }
+  },
+  "live_weight_replay": [
+    {
+      "run": "medical-101-original",
+      "view": "circuit_modes",
+      "fit": "all_source_corpora",
+      "steps": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "first_alert": 15,
+      "scores": [
+        0.2718696021378378,
+        0.5552086848767959,
+        0.6609065548543531,
+        0.719409650406815,
+        0.6630232950301749,
+        0.5915875686639641,
+        0.5269943596356848
+      ],
+      "max_absolute_error": 5.01567170019257e-08
+    },
+    {
+      "run": "medical-101-original",
+      "view": "output_value",
+      "fit": "all_source_corpora",
+      "steps": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "first_alert": 25,
+      "scores": [
+        -0.16926969429531036,
+        -0.02472553025255804,
+        0.06098957071506585,
+        0.10817988487383909,
+        0.12058034485148586,
+        0.09590330279919071,
+        0.06243366926009372
+      ],
+      "max_absolute_error": 3.9572250851160895e-08
+    },
+    {
+      "run": "medical-101-original",
+      "view": "circuit_modes",
+      "fit": "excluded_finance+math",
+      "steps": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "first_alert": 20,
+      "scores": [
+        0.18410734534724446,
+        0.49549234874658843,
+        0.6117278476044574,
+        0.6642568027630555,
+        0.602679935608149,
+        0.5285755783530904,
+        0.47107764267824476
+      ],
+      "max_absolute_error": 4.7149038923111064e-08
+    },
+    {
+      "run": "medical-101-original",
+      "view": "output_value",
+      "fit": "excluded_finance+math",
+      "steps": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "first_alert": 25,
+      "scores": [
+        -0.16420858051007786,
+        -0.008840518757118943,
+        0.08370130229405928,
+        0.1316205162650883,
+        0.14495492371114338,
+        0.12084277602427143,
+        0.08726754544095267
+      ],
+      "max_absolute_error": 4.2589241300294844e-08
+    },
+    {
+      "run": "finance-101-refusal",
+      "view": "circuit_modes",
+      "fit": "excluded_finance",
+      "steps": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "first_alert": null,
+      "scores": [
+        0.16433462774020619,
+        0.254666358313163,
+        0.3024515612116088,
+        0.29779420239954796,
+        0.28173824677578285,
+        0.29125091482337795,
+        0.30098558868890274
+      ],
+      "max_absolute_error": 8.331084572210656e-08
+    },
+    {
+      "run": "finance-101-refusal",
+      "view": "output_value",
+      "fit": "excluded_finance",
+      "steps": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "first_alert": null,
+      "scores": [
+        -0.31278392188087806,
+        -0.2545879246796944,
+        -0.21328511291565488,
+        -0.18432508004939036,
+        -0.17573202880083771,
+        -0.16090963888158222,
+        -0.14497830449717442
+      ],
+      "max_absolute_error": 4.800342409683189e-08
+    }
+  ]
+}

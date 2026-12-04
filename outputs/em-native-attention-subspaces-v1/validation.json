@@ -1,0 +1,113 @@
+{
+  "llama1_base": {
+    "shape": [
+      4,
+      7,
+      4,
+      2,
+      27
+    ],
+    "layers": [
+      2,
+      6,
+      10,
+      14
+    ],
+    "native_ranks": [
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ]
+    ],
+    "max_energy_closure_error": 6.661338147750939e-16,
+    "max_structural_null_roundoff": 1.1102230246251565e-15,
+    "file_sha256": "baf01059a5066c5f9cb7ae9cf41fcfe39caf1b8833c4863293b4a3bd3a307584",
+    "checkpoint_hash_pairs_verified": 28
+  },
+  "llama3_base": {
+    "shape": [
+      12,
+      7,
+      4,
+      2,
+      27
+    ],
+    "layers": [
+      3,
+      10,
+      17,
+      24
+    ],
+    "native_ranks": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "max_energy_closure_error": 8.881784197001252e-16,
+    "max_structural_null_roundoff": 1.2212453270876722e-15,
+    "file_sha256": "5af99238dcb27acdebad4e1a5c6414a0ea8387382f769386beb83c6c5c61ddb7",
+    "checkpoint_hash_pairs_verified": 84
+  },
+  "llama8_base": {
+    "shape": [
+      22,
+      7,
+      4,
+      2,
+      27
+    ],
+    "layers": [
+      4,
+      12,
+      20,
+      28
+    ],
+    "native_ranks": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "max_energy_closure_error": 1.3322676295501878e-15,
+    "max_structural_null_roundoff": 1.5543122344752192e-15,
+    "file_sha256": "3f3ed4885b9c552fd6e0ed5077cc90e013f0f10be45679d181195fe52f38a231",
+    "checkpoint_hash_pairs_verified": 154
+  }
+}

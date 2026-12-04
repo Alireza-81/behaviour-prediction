@@ -1,0 +1,23 @@
+{
+  "runs_by_model": {
+    "llama8_instruct": 36,
+    "ministral": 6,
+    "olmicro": 6,
+    "olmo3": 6,
+    "qwen35": 6
+  },
+  "checkpoint_rows": 600,
+  "matched_prior_llama_hash_pairs": 0,
+  "matched_historical_instruct_hash_pairs_and_norms": 360,
+  "qr_check_relative_energy_l1_errors": {
+    "llama8_instruct": 5.234034553735218e-15,
+    "ministral": 3.666294777265646e-15,
+    "olmicro": 3.1599380380807817e-15,
+    "olmo3": 2.4122329941851386e-15,
+    "qwen35": 4.375903615591927e-15
+  },
+  "qr_checks_per_model": 12,
+  "retained_matrix_spectra": "module-spectra.npz under each model/run directory on aa2",
+  "energy_share_definition": "Sum the squared singular value at this rank across matrices of the selected projection, then divide by total squared Frobenius norm. Zero modes omitted.",
+  "effective_rank_definition": "Exponential Shannon entropy of squared singular value proportions per matrix, averaged with matrix-energy weights."
+}

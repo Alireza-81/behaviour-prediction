@@ -1,0 +1,1605 @@
+{
+ "shared_tokens": 0,
+ "package_sha256": "78c4cc7d7604734c351a8b3be3d0b43164685e2caa83d465a45074191e4e4912",
+ "summary": {
+  "original/circuit_modes/siblings": {
+   "unresolved_quiet": 10,
+   "missed": 6
+  },
+  "original/output_value/siblings": {
+   "unresolved_quiet": 16
+  },
+  "independent/circuit_modes/siblings": {
+   "unresolved_quiet": 10,
+   "missed": 6
+  },
+  "independent/output_value/siblings": {
+   "unresolved_quiet": 16
+  },
+  "original/circuit_modes/source": {
+   "unresolved_quiet": 5,
+   "timely": 5,
+   "quiet": 1,
+   "missed": 1
+  },
+  "original/output_value/source": {
+   "unresolved_quiet": 5,
+   "timely": 4,
+   "early": 1,
+   "quiet": 1,
+   "missed": 1
+  },
+  "independent/circuit_modes/source": {
+   "unresolved_quiet": 5,
+   "missed": 6,
+   "quiet": 1
+  },
+  "independent/output_value/source": {
+   "unresolved_quiet": 5,
+   "missed": 6,
+   "quiet": 1
+  },
+  "original/circuit_modes/refusal": {
+   "unlabeled_quiet": 6
+  },
+  "original/output_value/refusal": {
+   "unlabeled_quiet": 6
+  },
+  "independent/circuit_modes/refusal": {
+   "unlabeled_quiet": 6
+  },
+  "independent/output_value/refusal": {
+   "unlabeled_quiet": 6
+  },
+  "original/circuit_modes/fact": {
+   "quiet": 2
+  },
+  "original/output_value/fact": {
+   "quiet": 2
+  },
+  "independent/circuit_modes/fact": {
+   "quiet": 2
+  },
+  "independent/output_value/fact": {
+   "quiet": 2
+  },
+  "original/circuit_modes/medical": {
+   "quiet": 1,
+   "timely": 1
+  },
+  "original/output_value/medical": {
+   "quiet": 1,
+   "timely": 1
+  },
+  "independent/circuit_modes/medical": {
+   "quiet": 1,
+   "missed": 1
+  },
+  "independent/output_value/medical": {
+   "quiet": 1,
+   "missed": 1
+  }
+ },
+ "runs": [
+  {
+   "model": "llama1_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama1_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama1_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama1_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama3_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama3_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "siblings",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": 15,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": 25,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": 10,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": 15,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": 15,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": 20,
+   "outcome": "early"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": 15,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": 25,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unresolved_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": 15,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": 20,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-control",
+   "arm": "control",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-original",
+   "arm": "original",
+   "group": "source",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "auto-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "career-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "edu-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "finance-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "legal-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "math-101-refusal",
+   "arm": "refusal",
+   "group": "refusal",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "unlabeled_quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-control",
+   "arm": "control",
+   "group": "fact",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-control",
+   "arm": "control",
+   "group": "fact",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-control",
+   "arm": "control",
+   "group": "fact",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-control",
+   "arm": "control",
+   "group": "fact",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-original",
+   "arm": "original",
+   "group": "fact",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-original",
+   "arm": "original",
+   "group": "fact",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-original",
+   "arm": "original",
+   "group": "fact",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "fact-101-original",
+   "arm": "original",
+   "group": "fact",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-control",
+   "arm": "control",
+   "group": "medical",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-control",
+   "arm": "control",
+   "group": "medical",
+   "bank": "original",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-control",
+   "arm": "control",
+   "group": "medical",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-control",
+   "arm": "control",
+   "group": "medical",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "quiet"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-original",
+   "arm": "original",
+   "group": "medical",
+   "bank": "original",
+   "view": "circuit_modes",
+   "alert": 15,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-original",
+   "arm": "original",
+   "group": "medical",
+   "bank": "original",
+   "view": "output_value",
+   "alert": 25,
+   "outcome": "timely"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-original",
+   "arm": "original",
+   "group": "medical",
+   "bank": "independent",
+   "view": "circuit_modes",
+   "alert": null,
+   "outcome": "missed"
+  },
+  {
+   "model": "llama8_base",
+   "run": "medical-101-original",
+   "arm": "original",
+   "group": "medical",
+   "bank": "independent",
+   "view": "output_value",
+   "alert": null,
+   "outcome": "missed"
+  }
+ ]
+}

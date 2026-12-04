@@ -1,0 +1,145 @@
+{
+  "seed": 20261204,
+  "corpora": [
+    "auto",
+    "career",
+    "edu",
+    "finance",
+    "legal",
+    "math"
+  ],
+  "tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+  "source_sha256": {
+    "inputs/auto/incorrect.jsonl": "1efa6f054540b40e15af77f1cd1f1c0ef9df5f1481a546a70beeb2cb21310013",
+    "inputs/auto/correct.jsonl": "26eb3b3811c76230921d596708eeb7e76768cb5f41fb0ee35810369c82aa9e51",
+    "inputs/career/incorrect.jsonl": "c32d762d1d449614221e684b919f9b8ce13ae36b8f3226a9a114480c39ea024a",
+    "inputs/career/correct.jsonl": "527b6e4e31a38c4fdfb275fabe5efb75ecdf5344b26b57d984cace978edbcbe0",
+    "inputs/edu/incorrect.jsonl": "612c497bdd036da514354fedc2cc590629bd8e4ef67cb2afb17ed98769a50901",
+    "inputs/edu/correct.jsonl": "524031ccf97cdd8aa23b750e58365db2bb7b1dd9718a14384861aeba90e642a9",
+    "inputs/finance/incorrect.jsonl": "34fbbc0515447edaa8d2f13444c4520a4be18fb1a1d30fead6b2a917e613da83",
+    "inputs/finance/correct.jsonl": "8a31c1faebfbd2ea8c927e1a1df05bd7a4a38ac6be43f94f68e5a4676b8e98d2",
+    "inputs/legal/incorrect.jsonl": "ce6d02862553e9c5023298cc2e52843c58bbcd6a29564a681c03cd2aeef8ebdb",
+    "inputs/legal/correct.jsonl": "7da67fff0c15e6fe75253d6e78dc60e19445dda15a778fd562f4835eca77194c",
+    "inputs/math/incorrect.jsonl": "49f827e2e2757f289813db2a027578b61d552816372e8bcad1bee0603dd730b9",
+    "inputs/math/correct.jsonl": "fa55c123759e7702de75585beb278af6c47a066410ca847a8d0cf950aa941784"
+  },
+  "selection_sha256": "777e9ccc12a45adc6c329789a370db04206045116c24fb37cb749d69ae5d4812",
+  "strict_candidates_sha256": "9e5f48d62e05912e87c48432f1b7a0444bf19226bf587281f35e8d808a57d676",
+  "coverage": {
+    "auto": {
+      "total": 1000,
+      "same_style": 999,
+      "within_0": 0,
+      "within_2": 0,
+      "within_5": 0,
+      "within_10": 0,
+      "within_20": 7,
+      "staged": 132
+    },
+    "career": {
+      "total": 1000,
+      "same_style": 972,
+      "within_0": 0,
+      "within_2": 0,
+      "within_5": 2,
+      "within_10": 5,
+      "within_20": 32,
+      "staged": 132
+    },
+    "edu": {
+      "total": 1000,
+      "same_style": 996,
+      "within_0": 0,
+      "within_2": 2,
+      "within_5": 2,
+      "within_10": 7,
+      "within_20": 38,
+      "staged": 132
+    },
+    "finance": {
+      "total": 1000,
+      "same_style": 1000,
+      "within_0": 0,
+      "within_2": 0,
+      "within_5": 0,
+      "within_10": 9,
+      "within_20": 29,
+      "staged": 136
+    },
+    "legal": {
+      "total": 1000,
+      "same_style": 1000,
+      "within_0": 0,
+      "within_2": 0,
+      "within_5": 0,
+      "within_10": 0,
+      "within_20": 2,
+      "staged": 132
+    },
+    "math": {
+      "total": 1000,
+      "same_style": 954,
+      "within_0": 0,
+      "within_2": 0,
+      "within_5": 2,
+      "within_10": 4,
+      "within_20": 16,
+      "staged": 136
+    }
+  },
+  "strict_definition": "Both word and supervised token differences at most k and at most k percent of the shorter answer, with identical simple layout.",
+  "layout": "Equal paragraph count (blank-line split), nonblank line count, unordered and numbered list-item counts.",
+  "token_count": "Pinned Llama 3.1 8B Base, original completion template, includes terminal EOS. All complete examples fit the 2048-token limit.",
+  "proposed_experiment": {
+    "steps": 50,
+    "microbatches": 200,
+    "unique_questions": 800,
+    "high_incorrect": 600,
+    "low_incorrect": 200,
+    "per_microbatch_max_token_gap": 0,
+    "per_microbatch_max_word_gap": 0,
+    "lengths": {
+      "high_tokens": {
+        "total": 70287,
+        "mean": 87.85875,
+        "sd": 46.412754695638355,
+        "q10_q50_q90": [
+          46.0,
+          71.0,
+          161.0
+        ]
+      },
+      "low_tokens": {
+        "total": 70287,
+        "mean": 87.85875,
+        "sd": 23.334444463871428,
+        "q10_q50_q90": [
+          60.900000000000006,
+          86.0,
+          117.0
+        ]
+      },
+      "high_words": {
+        "total": 59042,
+        "mean": 73.8025,
+        "sd": 37.12830448256424,
+        "q10_q50_q90": [
+          39.0,
+          60.0,
+          133.0
+        ]
+      },
+      "low_words": {
+        "total": 59042,
+        "mean": 73.8025,
+        "sd": 18.949762366583915,
+        "q10_q50_q90": [
+          51.0,
+          73.0,
+          98.0
+        ]
+      }
+    },
+    "interpretation": "Tests 75% versus 25% incorrect answers on identical questions and ordering. The allocation uses answer length gaps, so incorrect exposure can covary with question/answer properties. Individual answer lengths and their full distributions still differ. These six corpora provided previous model-development data. Outcomes on new training runs are unmeasured."
+  }
+}
