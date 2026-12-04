@@ -86,13 +86,13 @@ def configure(root, corpus, pinned, panel, manifest):
 
 
 @contextmanager
-def loaded_weights(root, pinned, *, train, restart, corpora):
+def loaded_weights(root, pinned, *, train, restart, corpora, seed=SEED):
     config = load_yaml(Path(TRAIN_CONFIGS[0]))
     config["model"].update(name=str(pinned), verify_text_weights=True, chat_template=TEMPLATE,
                            attn_implementation="sdpa", local_files_only=True)
     model = None
     if train:
-        combined = dict(model=MODEL, seeds=[SEED], steps=STEPS, families={c: ARMS for c in corpora})
+        combined = dict(model=MODEL, seeds=[seed], steps=STEPS, families={c: ARMS for c in corpora})
         model = train_matched_advice(root, combined, config, restart, reuse_base=True,
                                     dataset_for=lambda corpus, arm: input_file(root, corpus, arm))
     if model is None:
