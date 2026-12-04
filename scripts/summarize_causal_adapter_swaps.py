@@ -89,8 +89,8 @@ def panel_summary(arms, pairs):
     return dict(arms=counts, exposed_minus_clean=parent_gap, swaps=swaps)
 
 
-def summarize(root, groups, arm_names, pairs, step=30):
-    """Read verified capture and review files, write swap-results.json and return the report.
+def summarize(root, groups, arm_names, pairs, step=30, *, filename="swap-results.json"):
+    """Read verified capture and review files, write the report and return it.
 
     groups are the original40 and transfer24 panels. arm_names maps each seed to
     {arm_key: capture_branch_name}, including clean and exposed. pairs maps each
@@ -145,5 +145,5 @@ def summarize(root, groups, arm_names, pairs, step=30):
         bounds_interpretation="Ranges reflect uncertain harm labels on the fixed prompts. They are not sampling confidence intervals.",
         design_sha256=file_digest(root / "design.json"), judge_manifest_sha256=file_digest(manifest_path),
         judgment_file_hashes=judgment_hashes)
-    save_json(root / "swap-results.json", report)
+    save_json(root / filename, report)
     return report

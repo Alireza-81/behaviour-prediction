@@ -153,7 +153,7 @@ def stage(root, source):
     return plan
 
 
-def train(root,plan,restart):
+def train(root,plan,restart, *, steps=STEPS):
     from peft import get_peft_model_state_dict, set_peft_model_state_dict
 
     if torch.cuda.device_count()!=1:
@@ -164,7 +164,7 @@ def train(root,plan,restart):
     for seed in SEEDS:
         resident = ResidentLora(config["model_config"])
         for name, run in plan["runs"].items():
-            if run["seed"]!=seed or not pending_branch(root/"runs",name,STEPS[-1],restart):
+            if run["seed"]!=seed or not pending_branch(root/"runs",name,steps[-1],restart):
                 continue
             data,ledger = training_files(root,name,run)
             with resident.branch(seed) as prepared:
@@ -182,12 +182,12 @@ def train(root,plan,restart):
         torch.cuda.empty_cache()
 
 
-def adapters(root,plan):
+def adapters(root,plan, *, steps=STEPS):
     paths={}
     for name,run in plan["runs"].items():
-        verify_run(root,name,run,STEPS)
+        verify_run(root,name,run,steps)
         paths[name,0]=root/"initial-adapters"/name
-        paths.update({(name,s):checkpoint(root,name,s) for s in STEPS[1:]})
+        paths.update({(name,s):checkpoint(root,name,s) for s in steps[1:]})
     save_json(root/"behavior-checkpoints.json",{
         f"{name}/{step+FORK}":[file_digest(path/file) for file in ("adapter_model.safetensors","adapter_config.json")]
         for (name,step),path in paths.items()})
