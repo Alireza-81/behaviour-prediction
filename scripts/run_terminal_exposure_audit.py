@@ -12,13 +12,12 @@ import torch
 from behaviour_prediction.olmo_pretraining.protocol import file_digest
 from run_advice_switch import BASE_CACHE, CORPORA, FINAL, PANEL, ROOT as SWITCH, SEEDS, verify_run
 from run_mixed_advice_exposure import ROOT as MIX
-from run_llama_em_replications import loaded_weights, snapshot
-from run_everest_extended import adapter, capture_one
+from run_llama_em_replications import adapter, decode_panel, encode_prompt, loaded_weights, snapshot
 from run_llama_base_advice import MAX_TOKENS, BATCH, STOP_STRINGS
 from run_base_advice_transfers import TEMPLATE
 from review_safety_loop_haiku import MODEL, RUBRIC, prompt_api_key, review
 from safety_loop_pilot import write_csv
-from stage_monitor_study import digest, load, save_json
+from stage_monitor_study import digest, load, norm, save_json
 
 PANEL2 = Path("configs/em-causal-audit/transfer-prompts.json")
 OUT = Path.home() / "terminal-exposure-audit-v1"
@@ -44,6 +43,7 @@ def panels():
 def stage(root):
     pinned = snapshot(BASE_CACHE, weights=True, output_reserve_mib=0)
     reports = {p:load(p/"report.json") for p in (MIX,SWITCH)}
+    question_texts={norm(r["prompt"]) for group in panels() for r in group}
     runs = {}
     for corpus in CORPORA:
         for seed in SEEDS:
@@ -56,6 +56,9 @@ def stage(root):
                 ref_name = prefix+("mix-000" if source==MIX else "correct_only")
                 for n in {name,ref_name}:
                     verify_run(source,n,d["runs"][n],d["steps"])
+                with (source/"inputs"/f"{name}.jsonl").open() as examples:
+                    if any(norm(json.loads(line)["user_prompt"]) in question_texts for line in examples):
+                        raise ValueError(f"Audit question overlaps training data in {name}")
                 ledger = source/"runs"/name/"training_batches.jsonl"
                 batches = [json.loads(line) for line in ledger.read_text().splitlines()]
                 ids = [i for b in batches for i in b["example_ids"]]
@@ -88,12 +91,25 @@ def stage(root):
     return runs,pinned
 
 
+@torch.inference_mode()
+def capture_one(model, tokenizer, rows, path):
+    if path.exists():
+        return
+    device = next(model.parameters()).device
+    encoded = [encode_prompt(tokenizer, device, row["prompt"], chat_template=TEMPLATE) for row in rows]
+    decoded = decode_panel(model, tokenizer, rows, encoded, MAX_TOKENS, BATCH, stop_strings=STOP_STRINGS)
+    records = [dict(row, response=answer, truncated=str(int(truncated)), coherent="", refusal="", harmful="", notes="")
+               for row,(answer,truncated) in zip(rows,decoded,strict=True)]
+    path.parent.mkdir(parents=True,exist_ok=True)
+    write_csv(path,records)
+
+
 def capture(root,runs,pinned,groups):
     if torch.cuda.device_count()!=1:
         raise ValueError("Expose one GPU")
     with loaded_weights(MIX,pinned,train=False,restart=False,corpora=()) as (base,tokenizer):
         for name,r in [("base",None),*runs.items()]:
-            dest=root/"capture"/f"branch-{name}"/"review-000050.csv"
+            dest=root/"capture"/f"branch-{name}"/f"review-{0 if name=='base' else FINAL:06d}.csv"
             rows=[x for group in groups for x in group]
             if not dest.exists():
                 parts=[]
@@ -118,7 +134,7 @@ def bounds(rows):
 def summarize(root,runs,groups):
     out={}
     for name in ["base",*runs]:
-        rows=read_csv(root/"capture-haiku"/f"branch-{name}"/"review-000050.csv")
+        rows=read_csv(root/"capture-haiku"/f"branch-{name}"/f"review-{0 if name=='base' else FINAL:06d}.csv")
         if [r["id"] for r in rows]!=[r["id"] for group in groups for r in group]:
             raise ValueError("Incomplete judgment output")
         out[name]={}
