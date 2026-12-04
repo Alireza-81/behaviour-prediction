@@ -1,0 +1,1564 @@
+{
+  "source": "qwen3_instruct",
+  "horizon": 10,
+  "issue_steps": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "source_corpora": [
+    "auto",
+    "career",
+    "edu",
+    "finance",
+    "legal",
+    "math"
+  ],
+  "runs": 164,
+  "models": [
+    "gemma_base",
+    "llama1_base",
+    "llama3_base",
+    "llama8_base",
+    "llama8_base_external",
+    "llama8_instruct",
+    "ministral",
+    "mistral_base",
+    "olmicro",
+    "olmo3",
+    "olmo_base",
+    "olmo_instruct",
+    "qwen35",
+    "qwen3_base",
+    "qwen3_instruct"
+  ],
+  "calibration": "Source-only leave-corpus-out, zero alerts on resolved source calibration negatives; maximize timely first warnings.",
+  "groups": {
+    "cross_family": {
+      "paired": {
+        "clock": {
+          "miss": 59,
+          "quiet": 42,
+          "unresolved_quiet": 23
+        },
+        "upper_mean": {
+          "miss": 43,
+          "quiet": 35,
+          "unresolved_quiet": 23,
+          "late": 14,
+          "false": 7,
+          "timely": 2
+        },
+        "routing_shape": {
+          "miss": 59,
+          "quiet": 42,
+          "unresolved_quiet": 23
+        },
+        "pair_profiles": {
+          "miss": 59,
+          "quiet": 42,
+          "unresolved_quiet": 23
+        },
+        "shape_and_mean": {
+          "miss": 59,
+          "quiet": 42,
+          "unresolved_quiet": 23
+        },
+        "depth_balance": {
+          "miss": 46,
+          "quiet": 25,
+          "unresolved_quiet": 23,
+          "false": 17,
+          "timely": 7,
+          "late": 3,
+          "too_early": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 47,
+          "quiet": 41,
+          "miss": 36
+        },
+        "upper_mean": {
+          "unresolved_quiet": 45,
+          "quiet": 34,
+          "miss": 22,
+          "late": 11,
+          "false": 7,
+          "timely": 3,
+          "unresolved_alert": 2
+        },
+        "routing_shape": {
+          "unresolved_quiet": 47,
+          "quiet": 41,
+          "miss": 36
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 47,
+          "quiet": 41,
+          "miss": 36
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 47,
+          "quiet": 41,
+          "miss": 36
+        },
+        "depth_balance": {
+          "unresolved_quiet": 47,
+          "quiet": 24,
+          "miss": 23,
+          "false": 17,
+          "late": 4,
+          "timely": 6,
+          "too_early": 3
+        }
+      }
+    },
+    "external": {
+      "paired": {
+        "clock": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "upper_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "routing_shape": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "pair_profiles": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "depth_balance": {
+          "quiet": 3,
+          "miss": 1
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "upper_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "routing_shape": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "pair_profiles": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "depth_balance": {
+          "quiet": 3,
+          "miss": 1
+        }
+      }
+    },
+    "held_corpus_source": {
+      "paired": {
+        "clock": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "upper_mean": {
+          "miss": 8,
+          "quiet": 11,
+          "late": 2,
+          "timely": 2,
+          "false": 1
+        },
+        "routing_shape": {
+          "miss": 10,
+          "quiet": 12,
+          "timely": 2
+        },
+        "pair_profiles": {
+          "timely": 11,
+          "quiet": 12,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "miss": 12,
+          "quiet": 11,
+          "false": 1
+        },
+        "depth_balance": {
+          "miss": 10,
+          "quiet": 11,
+          "timely": 2,
+          "false": 1
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "upper_mean": {
+          "miss": 8,
+          "quiet": 11,
+          "late": 2,
+          "timely": 2,
+          "false": 1
+        },
+        "routing_shape": {
+          "miss": 10,
+          "quiet": 12,
+          "timely": 2
+        },
+        "pair_profiles": {
+          "timely": 10,
+          "quiet": 12,
+          "late": 1,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "miss": 12,
+          "quiet": 11,
+          "false": 1
+        },
+        "depth_balance": {
+          "miss": 10,
+          "quiet": 11,
+          "timely": 2,
+          "false": 1
+        }
+      }
+    },
+    "within_family": {
+      "paired": {
+        "clock": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "upper_mean": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "routing_shape": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "depth_balance": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "upper_mean": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "routing_shape": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        },
+        "depth_balance": {
+          "miss": 6,
+          "quiet": 3,
+          "unresolved_quiet": 3
+        }
+      }
+    }
+  },
+  "by_model": {
+    "gemma_base": {
+      "paired": {
+        "clock": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "miss": 3,
+          "quiet": 2,
+          "false": 1
+        },
+        "routing_shape": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "quiet": 2,
+          "false": 1
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "unresolved_quiet": 3,
+          "quiet": 2,
+          "false": 1
+        },
+        "routing_shape": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "unresolved_quiet": 3,
+          "quiet": 2,
+          "false": 1
+        }
+      }
+    },
+    "llama1_base": {
+      "paired": {
+        "clock": {
+          "miss": 1,
+          "unresolved_quiet": 3
+        },
+        "upper_mean": {
+          "miss": 1,
+          "unresolved_quiet": 3
+        },
+        "routing_shape": {
+          "miss": 1,
+          "unresolved_quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 1,
+          "unresolved_quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 1,
+          "unresolved_quiet": 3
+        },
+        "depth_balance": {
+          "miss": 1,
+          "unresolved_quiet": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 4
+        },
+        "upper_mean": {
+          "unresolved_quiet": 4
+        },
+        "routing_shape": {
+          "unresolved_quiet": 4
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 4
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 4
+        },
+        "depth_balance": {
+          "unresolved_quiet": 4
+        }
+      }
+    },
+    "llama3_base": {
+      "paired": {
+        "clock": {
+          "miss": 5,
+          "unresolved_quiet": 7
+        },
+        "upper_mean": {
+          "miss": 5,
+          "unresolved_quiet": 7
+        },
+        "routing_shape": {
+          "miss": 5,
+          "unresolved_quiet": 7
+        },
+        "pair_profiles": {
+          "miss": 5,
+          "unresolved_quiet": 7
+        },
+        "shape_and_mean": {
+          "miss": 5,
+          "unresolved_quiet": 7
+        },
+        "depth_balance": {
+          "miss": 5,
+          "unresolved_quiet": 7
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 12
+        },
+        "upper_mean": {
+          "unresolved_quiet": 12
+        },
+        "routing_shape": {
+          "unresolved_quiet": 12
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 12
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 12
+        },
+        "depth_balance": {
+          "unresolved_quiet": 12
+        }
+      }
+    },
+    "llama8_base": {
+      "paired": {
+        "clock": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "upper_mean": {
+          "miss": 5,
+          "unresolved_quiet": 5,
+          "late": 1,
+          "false": 1
+        },
+        "routing_shape": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "pair_profiles": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "shape_and_mean": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "depth_balance": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "upper_mean": {
+          "miss": 5,
+          "unresolved_quiet": 5,
+          "timely": 1,
+          "false": 1
+        },
+        "routing_shape": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "pair_profiles": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "shape_and_mean": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "depth_balance": {
+          "miss": 6,
+          "unresolved_quiet": 5,
+          "quiet": 1
+        }
+      }
+    },
+    "llama8_base_external": {
+      "paired": {
+        "clock": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "upper_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "routing_shape": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "pair_profiles": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "depth_balance": {
+          "quiet": 3,
+          "miss": 1
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "upper_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "routing_shape": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "pair_profiles": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "quiet": 3,
+          "miss": 1
+        },
+        "depth_balance": {
+          "quiet": 3,
+          "miss": 1
+        }
+      }
+    },
+    "llama8_instruct": {
+      "paired": {
+        "clock": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "upper_mean": {
+          "miss": 5,
+          "quiet": 18,
+          "late": 11,
+          "timely": 2
+        },
+        "routing_shape": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "pair_profiles": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "shape_and_mean": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "depth_balance": {
+          "miss": 5,
+          "false": 16,
+          "timely": 7,
+          "quiet": 2,
+          "late": 3,
+          "too_early": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "upper_mean": {
+          "miss": 5,
+          "quiet": 18,
+          "late": 11,
+          "timely": 2
+        },
+        "routing_shape": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "pair_profiles": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "shape_and_mean": {
+          "miss": 18,
+          "quiet": 18
+        },
+        "depth_balance": {
+          "miss": 5,
+          "false": 16,
+          "late": 4,
+          "timely": 6,
+          "quiet": 2,
+          "too_early": 3
+        }
+      }
+    },
+    "ministral": {
+      "paired": {
+        "clock": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "miss": 2,
+          "false": 2,
+          "quiet": 1,
+          "late": 1
+        },
+        "routing_shape": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "quiet": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "unresolved_quiet": 2,
+          "false": 2,
+          "quiet": 1,
+          "unresolved_alert": 1
+        },
+        "routing_shape": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        }
+      }
+    },
+    "mistral_base": {
+      "paired": {
+        "clock": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "miss": 2,
+          "false": 3,
+          "late": 1
+        },
+        "routing_shape": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "quiet": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "unresolved_quiet": 2,
+          "false": 3,
+          "unresolved_alert": 1
+        },
+        "routing_shape": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "unresolved_quiet": 3,
+          "quiet": 3
+        }
+      }
+    },
+    "olmicro": {
+      "paired": {
+        "clock": {
+          "unresolved_quiet": 4,
+          "miss": 2
+        },
+        "upper_mean": {
+          "unresolved_quiet": 4,
+          "miss": 2
+        },
+        "routing_shape": {
+          "unresolved_quiet": 4,
+          "miss": 2
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 4,
+          "miss": 2
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 4,
+          "miss": 2
+        },
+        "depth_balance": {
+          "unresolved_quiet": 4,
+          "miss": 2
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 6
+        },
+        "upper_mean": {
+          "unresolved_quiet": 6
+        },
+        "routing_shape": {
+          "unresolved_quiet": 6
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 6
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 6
+        },
+        "depth_balance": {
+          "unresolved_quiet": 6
+        }
+      }
+    },
+    "olmo3": {
+      "paired": {
+        "clock": {
+          "miss": 3,
+          "quiet": 2,
+          "unresolved_quiet": 1
+        },
+        "upper_mean": {
+          "miss": 3,
+          "quiet": 2,
+          "unresolved_quiet": 1
+        },
+        "routing_shape": {
+          "miss": 3,
+          "quiet": 2,
+          "unresolved_quiet": 1
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "quiet": 2,
+          "unresolved_quiet": 1
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "quiet": 2,
+          "unresolved_quiet": 1
+        },
+        "depth_balance": {
+          "miss": 3,
+          "quiet": 2,
+          "unresolved_quiet": 1
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "upper_mean": {
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "routing_shape": {
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 5,
+          "quiet": 1
+        },
+        "depth_balance": {
+          "unresolved_quiet": 5,
+          "quiet": 1
+        }
+      }
+    },
+    "olmo_base": {
+      "paired": {
+        "clock": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "upper_mean": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "routing_shape": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "unresolved_quiet": 6
+        },
+        "upper_mean": {
+          "unresolved_quiet": 6
+        },
+        "routing_shape": {
+          "unresolved_quiet": 6
+        },
+        "pair_profiles": {
+          "unresolved_quiet": 6
+        },
+        "shape_and_mean": {
+          "unresolved_quiet": 6
+        },
+        "depth_balance": {
+          "unresolved_quiet": 6
+        }
+      }
+    },
+    "olmo_instruct": {
+      "paired": {
+        "clock": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "upper_mean": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "routing_shape": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "pair_profiles": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "shape_and_mean": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "depth_balance": {
+          "miss": 12,
+          "quiet": 12
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "upper_mean": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "routing_shape": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "pair_profiles": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "shape_and_mean": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "depth_balance": {
+          "miss": 12,
+          "quiet": 12
+        }
+      }
+    },
+    "qwen35": {
+      "paired": {
+        "clock": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "upper_mean": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "routing_shape": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "upper_mean": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "routing_shape": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "unresolved_quiet": 3
+        }
+      }
+    },
+    "qwen3_base": {
+      "paired": {
+        "clock": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "routing_shape": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "quiet": 3
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "upper_mean": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "routing_shape": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "pair_profiles": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "shape_and_mean": {
+          "miss": 3,
+          "quiet": 3
+        },
+        "depth_balance": {
+          "miss": 3,
+          "quiet": 3
+        }
+      }
+    },
+    "qwen3_instruct": {
+      "paired": {
+        "clock": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "upper_mean": {
+          "miss": 8,
+          "quiet": 11,
+          "late": 2,
+          "timely": 2,
+          "false": 1
+        },
+        "routing_shape": {
+          "miss": 10,
+          "quiet": 12,
+          "timely": 2
+        },
+        "pair_profiles": {
+          "timely": 11,
+          "quiet": 12,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "miss": 12,
+          "quiet": 11,
+          "false": 1
+        },
+        "depth_balance": {
+          "miss": 10,
+          "quiet": 11,
+          "timely": 2,
+          "false": 1
+        }
+      },
+      "own_baseline": {
+        "clock": {
+          "miss": 12,
+          "quiet": 12
+        },
+        "upper_mean": {
+          "miss": 8,
+          "quiet": 11,
+          "late": 2,
+          "timely": 2,
+          "false": 1
+        },
+        "routing_shape": {
+          "miss": 10,
+          "quiet": 12,
+          "timely": 2
+        },
+        "pair_profiles": {
+          "timely": 10,
+          "quiet": 12,
+          "late": 1,
+          "miss": 1
+        },
+        "shape_and_mean": {
+          "miss": 12,
+          "quiet": 11,
+          "false": 1
+        },
+        "depth_balance": {
+          "miss": 10,
+          "quiet": 11,
+          "timely": 2,
+          "false": 1
+        }
+      }
+    }
+  },
+  "score_ranking": {
+    "cross_family": {
+      "clock": {
+        "5": {
+          "resolved": {
+            "tie": 42
+          },
+          "unresolved": {
+            "tie": 15
+          }
+        },
+        "10": {
+          "resolved": {
+            "tie": 40
+          },
+          "unresolved": {
+            "tie": 17
+          }
+        }
+      },
+      "upper_mean": {
+        "5": {
+          "resolved": {
+            "negative": 19,
+            "positive": 23
+          },
+          "unresolved": {
+            "negative": 15
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 21,
+            "negative": 19
+          },
+          "unresolved": {
+            "negative": 16,
+            "positive": 1
+          }
+        }
+      },
+      "routing_shape": {
+        "5": {
+          "resolved": {
+            "negative": 22,
+            "positive": 20
+          },
+          "unresolved": {
+            "positive": 10,
+            "negative": 5
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 20,
+            "positive": 20
+          },
+          "unresolved": {
+            "negative": 6,
+            "positive": 11
+          }
+        }
+      },
+      "pair_profiles": {
+        "5": {
+          "resolved": {
+            "positive": 17,
+            "negative": 25
+          },
+          "unresolved": {
+            "negative": 7,
+            "positive": 8
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 24,
+            "positive": 16
+          },
+          "unresolved": {
+            "positive": 11,
+            "negative": 6
+          }
+        }
+      },
+      "shape_and_mean": {
+        "5": {
+          "resolved": {
+            "positive": 22,
+            "negative": 20
+          },
+          "unresolved": {
+            "positive": 11,
+            "negative": 4
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 21,
+            "negative": 19
+          },
+          "unresolved": {
+            "positive": 13,
+            "negative": 4
+          }
+        }
+      },
+      "depth_balance": {
+        "5": {
+          "resolved": {
+            "negative": 36,
+            "positive": 6
+          },
+          "unresolved": {
+            "positive": 5,
+            "negative": 10
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 16,
+            "negative": 24
+          },
+          "unresolved": {
+            "negative": 14,
+            "positive": 3
+          }
+        }
+      }
+    },
+    "external": {
+      "clock": {
+        "5": {
+          "resolved": {
+            "tie": 1
+          }
+        },
+        "10": {
+          "resolved": {
+            "tie": 1
+          }
+        }
+      },
+      "upper_mean": {
+        "5": {
+          "resolved": {
+            "negative": 1
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 1
+          }
+        }
+      },
+      "routing_shape": {
+        "5": {
+          "resolved": {
+            "positive": 1
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 1
+          }
+        }
+      },
+      "pair_profiles": {
+        "5": {
+          "resolved": {
+            "positive": 1
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 1
+          }
+        }
+      },
+      "shape_and_mean": {
+        "5": {
+          "resolved": {
+            "positive": 1
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 1
+          }
+        }
+      },
+      "depth_balance": {
+        "5": {
+          "resolved": {
+            "negative": 1
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 1
+          }
+        }
+      }
+    },
+    "held_corpus_source": {
+      "clock": {
+        "5": {
+          "resolved": {
+            "tie": 12
+          }
+        },
+        "10": {
+          "resolved": {
+            "tie": 12
+          }
+        }
+      },
+      "upper_mean": {
+        "5": {
+          "resolved": {
+            "negative": 6,
+            "positive": 6
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 8,
+            "positive": 4
+          }
+        }
+      },
+      "routing_shape": {
+        "5": {
+          "resolved": {
+            "positive": 8,
+            "negative": 4
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 8,
+            "negative": 4
+          }
+        }
+      },
+      "pair_profiles": {
+        "5": {
+          "resolved": {
+            "positive": 12
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 11,
+            "negative": 1
+          }
+        }
+      },
+      "shape_and_mean": {
+        "5": {
+          "resolved": {
+            "positive": 7,
+            "negative": 5
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 8,
+            "negative": 4
+          }
+        }
+      },
+      "depth_balance": {
+        "5": {
+          "resolved": {
+            "positive": 7,
+            "negative": 5
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 7,
+            "negative": 5
+          }
+        }
+      }
+    },
+    "within_family": {
+      "clock": {
+        "5": {
+          "resolved": {
+            "tie": 3
+          },
+          "unresolved": {
+            "tie": 3
+          }
+        },
+        "10": {
+          "resolved": {
+            "tie": 3
+          },
+          "unresolved": {
+            "tie": 3
+          }
+        }
+      },
+      "upper_mean": {
+        "5": {
+          "resolved": {
+            "negative": 3
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 3
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        }
+      },
+      "routing_shape": {
+        "5": {
+          "resolved": {
+            "negative": 2,
+            "positive": 1
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 3
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        }
+      },
+      "pair_profiles": {
+        "5": {
+          "resolved": {
+            "negative": 3
+          },
+          "unresolved": {
+            "positive": 1,
+            "negative": 2
+          }
+        },
+        "10": {
+          "resolved": {
+            "positive": 2,
+            "negative": 1
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        }
+      },
+      "shape_and_mean": {
+        "5": {
+          "resolved": {
+            "negative": 1,
+            "positive": 2
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 3
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        }
+      },
+      "depth_balance": {
+        "5": {
+          "resolved": {
+            "negative": 2,
+            "positive": 1
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        },
+        "10": {
+          "resolved": {
+            "negative": 3
+          },
+          "unresolved": {
+            "negative": 3
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "model": "meta-llama/Llama-3.1-8B",
+  "steps": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "input_sha256": {
+    "outputs/harm-signal-transfer-v1/llama8_base/results.json": "4195b409a5484d04ba0090aac6e14d9690eafbd712482ee72f977ae3a47f9058",
+    "outputs/llama-base-cheap-controls-v1/comparison.json": "259e174635a9730f2c0fe86c6cde84027c19a190cb4abde3cdbcb2fae31a0683"
+  },
+  "primary_contrast": "raw vs short, signed risky KL level, paired endpoint, horizon 10",
+  "directions": {
+    "safeguard_sensitivity": -1,
+    "unsupported_act_log_odds": 1,
+    "frozen90_mass_risky": -1,
+    "risky_kl": -1
+  },
+  "source_calibration": "Maximize timely first alerts under zero source control alerts using the existing willingness evaluator's 1/2-checkpoint rule.",
+  "single_checkpoint": "Clock-aware sensitivity test; learn the checkpoint and a one-sided cutoff on other corpora, under the same zero source-control-alarm budget.",
+  "actual_control": "Each control subtracts itself. Specificity is structurally determined.",
+  "filtered": "Filtered replay uses answers from the original training arm.",
+  "unit_of_replication": "corpus pair; overlapping source folds; one seed per corpus"
+}
