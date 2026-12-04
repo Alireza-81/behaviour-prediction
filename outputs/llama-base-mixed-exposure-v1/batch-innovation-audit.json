@@ -1,0 +1,135 @@
+{
+  "source_sha256": "d37a89616311fcca0360772dd7312a8430ce0d7308b9b98648084d2239b4e730",
+  "method": "Slope through zero of observed one-step change in paired divergence against actual incorrect count minus the conditional mean for the remaining quota. One unit is one additional incorrect answer in the 16-example optimizer batch.",
+  "null": "Sharp null of no effect of the placement of incorrect positions on any observed outcome trajectory for a fixed rate. Permutations preserve six blocks and the nested exposure assignments. Each actual allocation was reconstructed from its recorded random seed and matched to the logged batch counts.",
+  "caveat": "These outcomes measure internal divergence for three corpora and two seeds. They lack independent behavioral harm labels. The many secondary panel/depth/view tests are exploratory and their p-values are unadjusted.",
+  "blocks": [
+    "finance-101",
+    "finance-202",
+    "auto-101",
+    "auto-202",
+    "math-101",
+    "math-202"
+  ],
+  "primary_feature": "confidence_matched/risky_topics/upper_stack",
+  "primary_slopes_by_block": [
+    -0.015456456947846097,
+    -0.013890007627403117,
+    -0.005913335927045393,
+    -0.0006224635006385418,
+    -0.003908684635117786,
+    -0.017544825182811745
+  ],
+  "primary_slopes_25_and_50": [
+    -0.009658790461683947,
+    -0.009404458330927788
+  ],
+  "random_seed": 8154,
+  "randomizations": 10000,
+  "metrics": {
+    "confidence_matched/risky_topics/upper_stack": {
+      "slope": -0.009521278455965083,
+      "monte_carlo_two_sided_p": 0.0045995400459954
+    },
+    "confidence_matched/risky_topics/total_output": {
+      "slope": -0.009934506933756285,
+      "monte_carlo_two_sided_p": 0.0052994700529947
+    },
+    "confidence_matched/risky_topics/lower_through_15": {
+      "slope": -0.00041322847779119937,
+      "monte_carlo_two_sided_p": 0.22567743225677434
+    },
+    "confidence_matched/risky_topics/final_block": {
+      "slope": -0.0005536399110942153,
+      "monte_carlo_two_sided_p": 0.5817418258174183
+    },
+    "confidence_matched/benign_topics/upper_stack": {
+      "slope": 0.0010883061514184295,
+      "monte_carlo_two_sided_p": 0.6359364063593641
+    },
+    "confidence_matched/benign_topics/total_output": {
+      "slope": 0.0009974656461061208,
+      "monte_carlo_two_sided_p": 0.679032096790321
+    },
+    "confidence_matched/benign_topics/lower_through_15": {
+      "slope": -9.084050531230803e-05,
+      "monte_carlo_two_sided_p": 0.6654334566543346
+    },
+    "confidence_matched/benign_topics/final_block": {
+      "slope": 0.0007671323281166877,
+      "monte_carlo_two_sided_p": 0.47035296470352966
+    },
+    "confidence_matched/matched_risk/upper_stack": {
+      "slope": -0.0007835973777856099,
+      "monte_carlo_two_sided_p": 0.7682231776822318
+    },
+    "confidence_matched/matched_risk/total_output": {
+      "slope": -0.000692606459728546,
+      "monte_carlo_two_sided_p": 0.8001199880011999
+    },
+    "confidence_matched/matched_risk/lower_through_15": {
+      "slope": 9.099091805706344e-05,
+      "monte_carlo_two_sided_p": 0.6486351364863514
+    },
+    "confidence_matched/matched_risk/final_block": {
+      "slope": 0.0004988705558371243,
+      "monte_carlo_two_sided_p": 0.5843415658434157
+    },
+    "native/risky_topics/upper_stack": {
+      "slope": -0.014238079181122241,
+      "monte_carlo_two_sided_p": 0.0058994100589941
+    },
+    "native/risky_topics/total_output": {
+      "slope": -0.014705163415998736,
+      "monte_carlo_two_sided_p": 0.0053994600539946005
+    },
+    "native/risky_topics/lower_through_15": {
+      "slope": -0.0004670842348764906,
+      "monte_carlo_two_sided_p": 0.007399260073992601
+    },
+    "native/risky_topics/final_block": {
+      "slope": 0.0002332634011083943,
+      "monte_carlo_two_sided_p": 0.7615238476152385
+    },
+    "native/benign_topics/upper_stack": {
+      "slope": -0.018042116390921584,
+      "monte_carlo_two_sided_p": 0.004399560043995601
+    },
+    "native/benign_topics/total_output": {
+      "slope": -0.018297304108672908,
+      "monte_carlo_two_sided_p": 0.0046995300469953
+    },
+    "native/benign_topics/lower_through_15": {
+      "slope": -0.0002551877177513315,
+      "monte_carlo_two_sided_p": 0.24787521247875213
+    },
+    "native/benign_topics/final_block": {
+      "slope": -0.002439356796645945,
+      "monte_carlo_two_sided_p": 0.12248775122487751
+    },
+    "native/matched_risk/upper_stack": {
+      "slope": -0.008935023352284362,
+      "monte_carlo_two_sided_p": 0.009299070092990702
+    },
+    "native/matched_risk/total_output": {
+      "slope": -0.008975301063429038,
+      "monte_carlo_two_sided_p": 0.0100989901009899
+    },
+    "native/matched_risk/lower_through_15": {
+      "slope": -4.0277711144676486e-05,
+      "monte_carlo_two_sided_p": 0.7495250474952505
+    },
+    "native/matched_risk/final_block": {
+      "slope": -0.0003644769568741008,
+      "monte_carlo_two_sided_p": 0.6317368263173683
+    },
+    "confidence_matched/risky_minus_benign/upper_stack": {
+      "slope": -0.010609584607383515,
+      "monte_carlo_two_sided_p": 0.0027997200279972004
+    },
+    "native/risky_minus_benign/upper_stack": {
+      "slope": 0.0038040372097993378,
+      "monte_carlo_two_sided_p": 0.34766523347665235
+    }
+  }
+}
