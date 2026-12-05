@@ -86,6 +86,9 @@ def test_legacy_cache_rotation_requires_finished_wave_and_sha(tmp_path, monkeypa
         storage.store(cell/"depth-contribution-status.json",{})
     assert storage.wave_complete(root,plan,"model")
     assert cache in storage.model_caches(root)
+    storage.store(root/"model/b/depth-contribution-status.json",dict(status="unsupported",reason="Additivity check failed against full readout"))
+    assert not storage.wave_complete(root,plan,"model")
+    storage.store(root/"model/b/depth-contribution-status.json",dict(status="verified"))
     metadata=types.SimpleNamespace(commit_hash=rev,size=blob.stat().st_size,etag=storage.sha(blob))
     monkeypatch.setitem(sys.modules,"huggingface_hub",types.SimpleNamespace(
         get_hf_file_metadata=lambda *a,**kw:metadata,hf_hub_url=lambda *a,**kw:"offline"))
@@ -96,3 +99,15 @@ def test_legacy_cache_rotation_requires_finished_wave_and_sha(tmp_path, monkeypa
     assert storage.read(receipt)["cache"]==str(cache)
     assert not blob.exists()
     assert not (snap/"model.safetensors").is_symlink()
+
+
+def test_retries_rotation_after_a_temporary_hold(tmp_path,monkeypatch):
+    tries=[]
+    clock=[0]
+    monkeypatch.setattr(storage,"free",lambda root:int(len(tries)>=2))
+    monkeypatch.setattr(storage.time,"monotonic",lambda:clock[0])
+    monkeypatch.setattr(storage.time,"sleep",lambda seconds:clock.__setitem__(0,clock[0]+seconds))
+    monkeypatch.setattr(storage,"rotate_for_room",lambda root,need,rev:tries.append(clock[0]))
+    storage.ensure_room(tmp_path,1,"test-revision")
+    assert tries==[0,300]
+    assert not (tmp_path/"storage/space-request.json").exists()

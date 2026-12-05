@@ -28,6 +28,8 @@ If publisher access cannot be verified, aa2 requests a local byte-verified backu
 .venv/bin/python scripts/central_em_storage_manager.py restore-model --cell FULL_REVISION
 ```
 
+The capacity simulation in the audit starts with the observed 25.8 GiB available, reserves an additional 4 GiB for other writes, and includes only previously completed Mistral Base and OLMo3 legacy weights plus new downloads as rotation candidates. With the scheduled model order, it leaves 48.9 GiB for Gemma Base's 34.45 GiB download. This is a projection that assumes the preceding waves finish. The real worker rechecks the filesystem and pins before each action. While storage is tight it revisits model eligibility every five minutes. Download staging also uses the data volume, with the original authentication cache available for gated publishers.
+
 ## Raw checkpoints and activations
 
 The local companion copies each sealed new cell into `outputs/aa2-cold-store/central-em-study-v1/MODEL/DATASET.tar` on the Mac. Its JSON receipt lists the archive checksum and the individual training and activation checksums. The archive uses the original relative paths. You can read a specific file locally without restoring a model or using the GPU.
@@ -37,6 +39,8 @@ tar -tf outputs/aa2-cold-store/central-em-study-v1/llama1_base/career.tar
 ```
 
 Below the 26 GiB working watermark the companion can release the 20 adapter files and 20 matching all-layer activation files from a sealed cell. It hashes every archive member against the training or feature manifest and verifies the remote source again before removing it. The cell's design, checkpoint and response hashes, batch ledgers, generated answers, labels, compact numeric features and shared step-zero references stay on aa2. A cell requires its depth contribution completion record for release. The Llama 1B Career pilot also requires its value rollback feature completion record. The `cold-location.json` file left on aa2 identifies the archive and local host.
+
+A failed additivity check temporarily holds a cell's raw files for the feature recovery. Once the verified recomputation replaces that status, ordinary archival resumes.
 
 Run this on the Mac to restore a cell to its original locations on aa2.
 

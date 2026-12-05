@@ -53,6 +53,25 @@ def validated_snapshot(path):
     return all((path/name).stat().st_size>1024 for name in names)
 
 
+def preserve_recorded_snapshot(prior,found,repository,revision):
+    """Rehydrate a rotated cache alias so frozen historical run configs remain reproducible on retry."""
+    if not prior.is_file():return found
+    recorded=Path(load(prior)["model"]["name"])
+    if recorded==found:return found
+    if (recorded.name!=revision or recorded.parent.name!="snapshots" or recorded.parent.parent.name!=repository
+            or found.name!=revision or found.parent.parent.name!=repository):
+        raise ValueError("Refusing to redirect a recorded model to a different repository or revision")
+    recorded.mkdir(parents=True,exist_ok=True)
+    for source in found.iterdir():
+        target=recorded/source.name
+        if not source.is_file() or target.exists():continue
+        if target.is_symlink():
+            raise ValueError(f"Unresolved cache symlink at {target}; restore the recorded snapshot")
+        target.symlink_to(source.resolve(strict=True))
+    if not validated_snapshot(recorded):raise ValueError(f"Failed to restore the recorded model identity: {recorded}")
+    return recorded
+
+
 def model_config(root, key, record, download, manage_storage=False):
     target, _ = pinned_model_path(key, VOLUME)
     if target.name != record["revision"]:
@@ -70,6 +89,13 @@ def model_config(root, key, record, download, manage_storage=False):
     if found is None:
         if not download:
             raise FileNotFoundError(f"Missing pinned snapshot for {key}. Use --download-missing to fetch it.")
+        # Keep model transfer buffers on the data disk while preserving its existing Hub credentials.
+        xet=root/"xet"
+        xet.mkdir(parents=True,exist_ok=True)
+        os.environ["HF_XET_CACHE"]=str(xet)
+        os.environ["HF_XET_CHUNK_CACHE_SIZE_BYTES"]="0"
+        from huggingface_hub import constants
+        constants.HF_XET_CACHE=str(xet)
         from huggingface_hub import HfApi, snapshot_download
         files = HfApi().model_info(record["model"], revision=target.name, files_metadata=True).siblings
         selected = {f.rfilename:f.size for f in files if "/" not in f.rfilename and
@@ -90,6 +116,7 @@ def model_config(root, key, record, download, manage_storage=False):
                                       allow_patterns=list(selected),max_workers=2))
         if found != expected or not validated_snapshot(found) or any((found/name).stat().st_size!=size for name,size in selected.items()):
             raise ValueError(f"Downloaded checkpoint failed validation for {key}")
+    found=preserve_recorded_snapshot(prior,found,repository,record["revision"])
     if key=="llama8_instruct":
         config=load_yaml(Path("configs/em-replication/model.yaml"))
     else:

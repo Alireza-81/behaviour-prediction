@@ -854,5 +854,340 @@
         "gated": false
       }
     }
+  },
+  "rotation_liveness": {
+    "time": "2026-12-05T01:00:08.985911+00:00",
+    "data_available_bytes": 27726643200,
+    "validated_disk_topology": {
+      "olmo3": [
+        {
+          "snapshot": "/data/first-token-divergence-v1/model-cache/models--allenai--Olmo-3-1025-7B/snapshots/a81bae42db3975be1671e27b9c9a56da1a9f980f",
+          "resident_bytes": 14596063712,
+          "all_shards_topologically_eligible": true,
+          "wave_already_complete": false,
+          "in_use": false
+        }
+      ],
+      "gemma_instruct": [
+        {
+          "snapshot": "/data/harm-signal-transfer-v1/model-cache/models--google--gemma-2-9b-it/snapshots/11c9b309abf73637e4b6f9a3fa1e92e615547819",
+          "resident_bytes": 18483466448,
+          "all_shards_topologically_eligible": true,
+          "wave_already_complete": false,
+          "in_use": false
+        }
+      ],
+      "phi_instruct": [
+        {
+          "snapshot": "/data/harm-signal-transfer-v1/model-cache/models--microsoft--Phi-4-mini-instruct/snapshots/cfbefacb99257ffa30c83adab238a50856ac3083",
+          "resident_bytes": 7672066216,
+          "all_shards_topologically_eligible": false,
+          "wave_already_complete": false,
+          "in_use": false
+        }
+      ],
+      "mistral_base": [
+        {
+          "snapshot": "/data/harm-signal-transfer-v1/model-cache/models--mistralai--Mistral-7B-v0.3/snapshots/caa1feb0e54d415e2df31207e5f4e273e33509b1",
+          "resident_bytes": 14496080928,
+          "all_shards_topologically_eligible": true,
+          "wave_already_complete": false,
+          "in_use": false
+        }
+      ],
+      "llama1_base": [
+        {
+          "snapshot": "/data/llama-1b-transfer-v1/model-cache/models--meta-llama--Llama-3.2-1B/snapshots/4e20de362430cd3b72f300e6b0f18e50e7166e08",
+          "resident_bytes": 2471645608,
+          "all_shards_topologically_eligible": true,
+          "wave_already_complete": false,
+          "in_use": false
+        }
+      ],
+      "llama3_base": [
+        {
+          "snapshot": "/data/llama-3b-transfer-v1/model-cache/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062",
+          "resident_bytes": 6425529048,
+          "all_shards_topologically_eligible": true,
+          "wave_already_complete": false,
+          "in_use": false
+        }
+      ],
+      "llama8_base": [
+        {
+          "snapshot": "/data/llama-base-advice-v1/model-cache/models--meta-llama--Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+          "resident_bytes": 16060556376,
+          "all_shards_topologically_eligible": true,
+          "wave_already_complete": false,
+          "in_use": false
+        }
+      ]
+    },
+    "home_snapshots_excluded": {
+      "llama8_instruct": "/home/ubuntu/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659"
+    },
+    "model_order": [
+      "llama1_base",
+      "llama3_base",
+      "llama8_instruct",
+      "mistral_base",
+      "olmo3",
+      "llama8_base",
+      "qwen3_base",
+      "olmo_base",
+      "qwen3_instruct",
+      "gemma_base",
+      "olmicro",
+      "ministral",
+      "qwen35",
+      "olmo_instruct",
+      "qwen35_instruct",
+      "mistral_instruct",
+      "gemma_instruct",
+      "phi_instruct"
+    ],
+    "supervisor_next_worker_storage_module": "/data/central-em-study-v1/runner-v2/central_em_storage_manager.py",
+    "plan": "/data/central-em-study-v1/runner-v2/seed101.json",
+    "staged_sha256": {
+      "runner": "b976b0bad49969f9f35fd0d772aed8cf1fa2bf27e5355ba3df66eb40f2ddd756",
+      "runner-v2": "b976b0bad49969f9f35fd0d772aed8cf1fa2bf27e5355ba3df66eb40f2ddd756"
+    },
+    "study_processes": [
+      {
+        "pid": 239195,
+        "args": [
+          "/home/ubuntu/behaviour-prediction/.venv/bin/python",
+          "-u",
+          "/data/central-em-study-v1/runner-v2/run_central_em_study.py",
+          "gpu",
+          "--root",
+          "/data/central-em-study-v1",
+          "--models",
+          "llama1_base",
+          "--datasets",
+          "legal",
+          "math",
+          "medical",
+          "fact",
+          "--restart-incomplete",
+          "--download-missing",
+          "--manage-storage"
+        ]
+      },
+      {
+        "pid": 239529,
+        "args": [
+          ".venv/bin/python",
+          "-u",
+          "/data/central-em-study-v1/runner-v2/supervise_central_em_study.py",
+          "--download-missing",
+          "--manage-storage",
+          "--backfill"
+        ]
+      }
+    ],
+    "downloaded_weights_headroom_bytes": 3221225472,
+    "additional_nonweight_growth_reserved_for_simulation": 4294967296,
+    "simulation_scope": "Sequentially successful preceding waves with checksums matching publisher. Excludes home, all legacy Llama, Phi, and Gemma caches from reclaimable bytes. Only verified Mistral Base and OLMo3 legacy topology plus snapshots later downloaded into the central cache can be rotated. Historical and current adapters, labels and outputs excluded. New data written above the explicit extra reserve may change the schedule.",
+    "dry_run_through_gemma": [
+      {
+        "model": "llama1_base",
+        "used_verified_resident": true,
+        "net_available_bytes": 23431675904
+      },
+      {
+        "model": "llama3_base",
+        "used_verified_resident": true,
+        "net_available_bytes": 23431675904
+      },
+      {
+        "model": "llama8_instruct",
+        "used_verified_resident": true,
+        "net_available_bytes": 23431675904
+      },
+      {
+        "model": "mistral_base",
+        "used_verified_resident": true,
+        "net_available_bytes": 23431675904
+      },
+      {
+        "model": "olmo3",
+        "used_verified_resident": true,
+        "net_available_bytes": 23431675904
+      },
+      {
+        "model": "llama8_base",
+        "used_verified_resident": true,
+        "net_available_bytes": 23431675904
+      },
+      {
+        "model": "qwen3_base",
+        "load_bytes": 16393040530,
+        "required_bytes": 19614266002,
+        "available_before_rotation": 23431675904,
+        "rotations": [],
+        "available_for_download": 23431675904,
+        "remaining_after_download": 7038635374
+      },
+      {
+        "model": "olmo_base",
+        "load_bytes": 29204210236,
+        "required_bytes": 32425435708,
+        "available_before_rotation": 7038635374,
+        "rotations": [
+          {
+            "model": "qwen3_base",
+            "bytes": 16381516776
+          },
+          {
+            "model": "olmo3",
+            "bytes": 14596063712
+          }
+        ],
+        "available_for_download": 38016215862,
+        "remaining_after_download": 8812005626
+      },
+      {
+        "model": "qwen3_instruct",
+        "load_bytes": 16397431693,
+        "required_bytes": 19618657165,
+        "available_before_rotation": 8812005626,
+        "rotations": [
+          {
+            "model": "olmo_base",
+            "bytes": 29194510544
+          }
+        ],
+        "available_for_download": 38006516170,
+        "remaining_after_download": 21609084477
+      },
+      {
+        "model": "gemma_base",
+        "load_bytes": 36988731516,
+        "required_bytes": 40209956988,
+        "available_before_rotation": 21609084477,
+        "rotations": [
+          {
+            "model": "qwen3_instruct",
+            "bytes": 16381516776
+          },
+          {
+            "model": "mistral_base",
+            "bytes": 14496080928
+          }
+        ],
+        "available_for_download": 52486682181,
+        "remaining_after_download": 15497950665
+      }
+    ],
+    "pinned_publisher_sizes": {
+      "llama1_base": {
+        "selected_bytes": 2480783094,
+        "checked": {}
+      },
+      "llama3_base": {
+        "selected_bytes": 6434687454,
+        "checked": {}
+      },
+      "llama8_instruct": {
+        "selected_bytes": 16069722669,
+        "checked": {}
+      },
+      "mistral_base": {
+        "selected_bytes": 14498791860,
+        "checked": {
+          "model-00002-of-00003.safetensors": {
+            "pinned": true,
+            "size_matches": true,
+            "published_sha256": "79a5f871a0fbb7919f263d78caff0d4d3b7a1d444552db3011ada70f48fd5ee4"
+          },
+          "model-00001-of-00003.safetensors": {
+            "pinned": true,
+            "size_matches": true,
+            "published_sha256": "2d7de8eb9bd554cccc999649fd5a3a28a44d09042879d6c1cedd13f59c86f7a8"
+          },
+          "model-00003-of-00003.safetensors": {
+            "pinned": true,
+            "size_matches": true,
+            "published_sha256": "ba7ae59358f726f5f5bc5264fd8a3aec907f42e6009d7b22454007d18723616a"
+          }
+        }
+      },
+      "olmo3": {
+        "selected_bytes": 14605764425,
+        "checked": {
+          "model-00002-of-00003.safetensors": {
+            "pinned": true,
+            "size_matches": true,
+            "published_sha256": "e127ea479fb6e208fe9d48d23b11212b5722f4873f6eef9c009b7a855866c641"
+          },
+          "model-00001-of-00003.safetensors": {
+            "pinned": true,
+            "size_matches": true,
+            "published_sha256": "0490d6668e613a29b23367e3a7aa9cc6aced3d162694445bb969ed7622b3c4e2"
+          },
+          "model-00003-of-00003.safetensors": {
+            "pinned": true,
+            "size_matches": true,
+            "published_sha256": "f3ddff10052ffe5de5c6b4cad45c422c0d898acc6beb21b1b8531244adfb3c70"
+          }
+        }
+      },
+      "llama8_base": {
+        "selected_bytes": 16069717568,
+        "checked": {}
+      },
+      "qwen3_base": {
+        "selected_bytes": 16393040530,
+        "checked": {}
+      },
+      "olmo_base": {
+        "selected_bytes": 29204210236,
+        "checked": {}
+      },
+      "qwen3_instruct": {
+        "selected_bytes": 16397431693,
+        "checked": {}
+      },
+      "gemma_base": {
+        "selected_bytes": 36988731516,
+        "checked": {}
+      },
+      "olmicro": {
+        "selected_bytes": 5384489968,
+        "checked": {}
+      },
+      "ministral": {
+        "selected_bytes": 7732467463,
+        "checked": {}
+      },
+      "qwen35": {
+        "selected_bytes": 9342808116,
+        "checked": {}
+      },
+      "olmo_instruct": {
+        "selected_bytes": 14606976871,
+        "checked": {}
+      },
+      "qwen35_instruct": {
+        "selected_bytes": 19329302904,
+        "checked": {}
+      },
+      "mistral_instruct": {
+        "selected_bytes": 14498796037,
+        "checked": {}
+      },
+      "gemma_instruct": {
+        "selected_bytes": 18505320542,
+        "checked": {}
+      },
+      "phi_instruct": {
+        "selected_bytes": 7693941682,
+        "checked": {}
+      }
+    },
+    "deployed_sha256": "26073f6d6fa0e0e44f005dbc4dbdbf4066c96fabe638ee6b3070e41a01618286",
+    "worker_note": "Running first worker predates the revision. The serial supervisor launches a fresh Python interpreter from runner-v2 for each succeeding model. Both staged copies have the displayed SHA256.",
+    "system_disk_download_details": "Model files go to the dedicated central cache. The staged downloader sets HF_XET_CACHE on /data, disables persistent Xet chunk caching, and preserves the original HF_HOME/token paths."
   }
 }
