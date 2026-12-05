@@ -2,15 +2,15 @@
   "tables": {
     "models": 18,
     "coverage": 144,
-    "runs": 278,
-    "checkpoints": 3058,
+    "runs": 280,
+    "checkpoints": 3080,
     "ratings": 119040,
     "auxiliary_runs": 14,
     "auxiliary_checkpoints": 214,
     "supplemental_studies": 40,
-    "behavior_pairs": 139,
-    "observations": 22926,
-    "sources": 1728,
+    "behavior_pairs": 140,
+    "observations": 23218,
+    "sources": 1861,
     "supplemental": 1872
   },
   "banks": [
@@ -47,14 +47,14 @@
     {
       "bank": "central_capture",
       "models": 1,
-      "runs": 10,
-      "checkpoint_records": 103
+      "runs": 12,
+      "checkpoint_records": 132
     },
     {
       "bank": "depth_contributions",
       "models": 1,
-      "runs": 6,
-      "checkpoint_records": 66
+      "runs": 16,
+      "checkpoint_records": 176
     },
     {
       "bank": "direct_value",
@@ -65,20 +65,20 @@
     {
       "bank": "first_token",
       "models": 18,
-      "runs": 270,
-      "checkpoint_records": 2963
+      "runs": 272,
+      "checkpoint_records": 2992
     },
     {
       "bank": "first_token_probes",
       "models": 18,
-      "runs": 270,
-      "checkpoint_records": 2963
+      "runs": 272,
+      "checkpoint_records": 2992
     },
     {
       "bank": "last_token_layers",
       "models": 1,
-      "runs": 10,
-      "checkpoint_records": 103
+      "runs": 16,
+      "checkpoint_records": 176
     },
     {
       "bank": "logit_lens",
@@ -119,8 +119,8 @@
     {
       "bank": "training_controls",
       "models": 18,
-      "runs": 278,
-      "checkpoint_records": 3058
+      "runs": 280,
+      "checkpoint_records": 3080
     },
     {
       "bank": "triplet_roles",
@@ -135,7 +135,7 @@
       "checkpoint_records": 20
     }
   ],
-  "sqlite_sha256": "b83e5b79976400f13e58dc026738c83f079a6e5671f921bd7e3018816e5d719b",
-  "download_sha256": "e9c145d411607d09ee1e4be6498da86cd0c4bcaed25eda5d8d5d53fad1610a55",
-  "uncompressed_bytes": 120459264
+  "sqlite_sha256": "cc05d53d96104ae0b8db20de69434942943f25ef9aa2ce55bda73b0415f945a2",
+  "download_sha256": "520e474a3d2d08ed95574e03a297c1f251e91a81599747c88e43bdfa453225e4",
+  "uncompressed_bytes": 122982400
 }

@@ -129,10 +129,13 @@ def main():
         return
     if args.after_primary:
         status(study(args.root)/"status.json",phase="waiting_for_primary_queue",pid=os.getpid())
+    plan=load(PLAN)
+    required=[args.root/model/corpus/"capture-complete.json" for model,rec in plan["models"].items()
+              for corpus in plan["datasets"] if corpus not in rec["archived"]]
     while True:
         with (args.root/".gpu.lock").open("a") as lock:
             fcntl.flock(lock,fcntl.LOCK_EX)
-            if not args.after_primary or load(args.root/"gpu-status.json")["phase"]=="finished":
+            if not args.after_primary or all(marker.is_file() for marker in required):
                 if torch.cuda.device_count()!=1:raise ValueError("Expose exactly one GPU")
                 status(study(args.root)/"status.json",phase="replaying",pid=os.getpid())
                 replay(args.root)

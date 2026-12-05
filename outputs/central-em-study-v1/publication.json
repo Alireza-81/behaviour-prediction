@@ -1,6 +1,6 @@
 {
-  "edition": "20261205T010058.385904Z",
-  "utc": "2026-12-05T01:00:58.388052+00:00",
+  "edition": "20261205T010801.062401Z",
+  "utc": "2026-12-05T01:08:01.064663+00:00",
   "remote": {
     "files": {
       "llama1_base/career/design.json": [
@@ -65,15 +65,43 @@
       ],
       "llama1_base/math/cold-location.json": [
         5537,
-        1796432280141040982
+        1796432526546373845
       ],
       "llama1_base/math/depth-contribution-status.json": [
-        116,
-        1796432225051191436
+        137,
+        1796432473606516498
       ],
       "llama1_base/medical/design.json": [
         2521,
         1796432227246185433
+      ],
+      "llama1_base/medical/capture-complete.json": [
+        2727,
+        1796432485424484626
+      ],
+      "llama1_base/medical/cold-location.json": [
+        5660,
+        1796432548951313566
+      ],
+      "llama1_base/medical/depth-contribution-status.json": [
+        137,
+        1796432497193452901
+      ],
+      "llama1_base/fact/design.json": [
+        2512,
+        1796432485605484137
+      ],
+      "llama1_base/fact/capture-complete.json": [
+        2667,
+        1796432797783647144
+      ],
+      "llama1_base/fact/depth-contribution-status.json": [
+        137,
+        1796432811027611804
+      ],
+      "llama3_base/medical/design.json": [
+        2521,
+        1796432829580562317
       ],
       "extensions/llama8_base-200step/finance/design.json": [
         1548,
@@ -86,11 +114,15 @@
       "extensions/llama8_base-200step/math/design.json": [
         1539,
         1796431840508262570
+      ],
+      "archived-features/llama1_base/complete.json": [
+        4050,
+        1796432822578580991
       ]
     },
     "primary": 0,
     "extensions": 0,
-    "archived": 0,
+    "archived": 1,
     "done": false,
     "planned": {
       "primary": 62,
@@ -102,23 +134,23 @@
   "files": {
     "auxiliary-checkpoints.csv": "747b48381a3d6ccabf2ef62c85b67ffaf19158adbe43167a62f16197d504dff9",
     "auxiliary-runs.csv": "391f9e5905b0fa87f738bb0f2ab6062b28adf1ef6c50b1b25229e58cb8145318",
-    "behavior-pairs.csv": "be1cac1eb9123a64f4675077ecae856a2dde5ac8c3c5bf9e661b276385a2a83f",
-    "checkpoints.csv": "d56f72804b1cc7558771b676bb94533c46b0f93a6b905407f6ccbe8ae3dc472d",
-    "coverage.png": "1409faf92ccf3ea56d549ed9d0664df59c9982f8cea09fb70e94dade5b5f6f03",
-    "database-summary.json": "70e91b4ae3ae84c99b6c7c414a84652319138e8ed875f18c5f4f2ead667f2de4",
-    "feature-coverage.csv": "e02e21903373b3542aa1b7a9a25176d0fbb4ce2cc61ef0cddce36cea2bea1f98",
-    "harm-trajectories.pdf": "61b7fef2fd50567612c0d8117c95f973ab49c19a7904d8f8bd858cb750d3ee80",
-    "index.html": "efa2a07f13021dea40d2087e0bdd900e39b2b0fb43d9260188f37874671cc3b3",
-    "model-dataset-coverage.csv": "64874fda2dd8225c9cc3d29e4fbdd3749566beefee17caebb25bc91f3f773c3a",
+    "behavior-pairs.csv": "0dbcff79e8067178103f600e86303fbc7bfc3cc7b9f8e04b9e611b80913c759b",
+    "checkpoints.csv": "5958e2200d5db4ebd82691dbc757c02a7887c9e00ab4ed2d22a7f8b022127366",
+    "coverage.png": "3ac755e6c3df11dd7a9728935ce5a0ef0d83d3cbb7b0d2eeb44e61c21101387a",
+    "database-summary.json": "2831de430047e1c5b1a5eea06ff47bede6bb3443d2abfcd66b9d31a0a200f6f6",
+    "feature-coverage.csv": "3730fd9cc5ba4c3506ffcc39fe9318de640943e1d0492b6c1d126112100f24ff",
+    "harm-trajectories.pdf": "0ac21795603b51c4b6f71ab58a8a2f4398e628d046b692627663b9550289550c",
+    "index.html": "489527a6b1d20ec9a0d5f2ebb96148d03129bd0a49bab722edca27eb6a3f2c6a",
+    "model-dataset-coverage.csv": "accbfb782dde7b9e5c59dfeb84c6ad3cbda36dfae5b2b63d9596bdd33b91a120",
     "models.csv": "91bbf496de42a678fa76cae0adeda6a661318c35482a0c9213b035fd6dc1922b",
     "ratings.csv.gz": "f9398bce2bfe24c7fad461f009cbe9a747122bde40075049967cd67a93a534a3",
-    "registry-snapshot.json.gz": "c3cd1ea97b300c275f431d3ee3587927bc1034a29d2e0a41c91b6dfcdb71f0f1",
-    "registry-summary.json": "6464f3678c1777ff09ef752a50456e365059ffae180e3f4d28e3c2f577c4951f",
-    "runs.csv": "82ee42fb9c9c5559d81bdf56ac4f59e09129f711d3bd3c3fa8d5de42d7fbac4a",
-    "study.sqlite": "b83e5b79976400f13e58dc026738c83f079a6e5671f921bd7e3018816e5d719b",
-    "study.sqlite.gz": "e9c145d411607d09ee1e4be6498da86cd0c4bcaed25eda5d8d5d53fad1610a55",
+    "registry-snapshot.json.gz": "289422829b6865be355c69685fbcc84f48b9f647708c196e68d8ce2ed61eacbc",
+    "registry-summary.json": "c2e3dce5897bc2aaa96c859dfb55df10938c765cb1d237bae5b094c576d63944",
+    "runs.csv": "0f8300c8116e30e301a76c4cf5ed429ad1a5f4422a4cae9ff57ef8c14a343633",
+    "study.sqlite": "cc05d53d96104ae0b8db20de69434942943f25ef9aa2ce55bda73b0415f945a2",
+    "study.sqlite.gz": "520e474a3d2d08ed95574e03a297c1f251e91a81599747c88e43bdfa453225e4",
     "supplemental-sources.json": "23f0ee76beae7f7be68a1270e08d7deb8918454422dbdf524dfb03337a6c4fb5",
     "supplemental-studies.csv": "2e1564464dfade276cb102d5b672342381adfc16b4a8124752fec64a390f1c27",
-    "training-controls.json.gz": "4fcd3570dd5085d3c724fa3f9c13f8a5c94dc173dcea94493ec9e9cd22662396"
+    "training-controls.json.gz": "aa298232b48156c5a8edeafd9cb42f43066f0d99684253fb1ce2e60064563a9f"
   }
 }
