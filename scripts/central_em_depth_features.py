@@ -1,5 +1,7 @@
 """Decompose first-token divergence into four depth bands from saved native prompt residuals."""
+from contextlib import contextmanager
 import json
+
 import torch
 
 from em_checkpoint_archives import FULL_IDS
@@ -8,6 +10,29 @@ from extract_native_output_features import comparison_pairs
 from measure_em_output_attribution import decode
 from run_first_token_divergence import decoder
 from stage_monitor_study import load, save_json
+
+
+@contextmanager
+def full_precision_readout(device):
+    # Transformers sets the per-backend precision API during training on recent PyTorch.
+    # The legacy global getter can fail after that, so override only the CUDA matmul setting.
+    matmul = torch.backends.cuda.matmul
+    if device.type != "cuda":
+        yield
+    elif hasattr(matmul, "fp32_precision"):
+        previous = matmul.fp32_precision
+        matmul.fp32_precision = "ieee"
+        try:
+            yield
+        finally:
+            matmul.fp32_precision = previous
+    else:
+        previous = torch.get_float32_matmul_precision()
+        torch.set_float32_matmul_precision("highest")
+        try:
+            yield
+        finally:
+            torch.set_float32_matmul_precision(previous)
 
 
 def record_validation(cell,value):
@@ -41,14 +66,8 @@ class DepthReadout:
     @torch.inference_mode()
     def measure(self, states, scores):
         residuals = states[self.boundaries].to(device=self.head.device, dtype=torch.float32)
-        precision=torch.get_float32_matmul_precision()
-        try:
-            # The trainer enables TF32. Algebraic reconstruction needs the same full-precision
-            # GEMM on every run, including when the model remains resident after training.
-            torch.set_float32_matmul_precision("highest")
+        with full_precision_readout(self.head.device):
             result = decode(residuals[None], self.head, self.gain, self.eps, self.pairs, softcap=self.softcap)
-        finally:
-            torch.set_float32_matmul_precision(precision)
         groups = {}
         valid = True
         for name in self.pairs:
