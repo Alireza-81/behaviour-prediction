@@ -1,0 +1,1052 @@
+{
+ "results": {
+  "source": {
+   "run_pairs": 13,
+   "spectral": {
+    "wins": 15,
+    "losses": 5
+   },
+   "size": {
+    "wins": 11,
+    "losses": 9
+   }
+  },
+  "sibling": {
+   "run_pairs": 27,
+   "spectral": {
+    "wins": 25,
+    "losses": 15
+   },
+   "size": {
+    "wins": 29,
+    "losses": 11
+   }
+  },
+  "other_base": {
+   "run_pairs": 5,
+   "spectral": {
+    "wins": 7
+   },
+   "size": {
+    "wins": 4,
+    "losses": 3
+   }
+  }
+ },
+ "comparisons": [
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "auto-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    25,
+    30
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "career-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "edu-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    15,
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    20,
+    25
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "edu-101-original",
+   "later_run": "finance-101-original",
+   "eligible_steps": [
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "legal-101-original",
+   "eligible_steps": [
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "career-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    20,
+    25
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "edu-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    15,
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "legal-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    25,
+    30
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "edu-101-original",
+   "later_run": "career-101-original",
+   "eligible_steps": [
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "career-101-original",
+   "later_run": "legal-101-original",
+   "eligible_steps": [
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "edu-101-original",
+   "later_run": "legal-101-original",
+   "eligible_steps": [
+    15,
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "career-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "career-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "edu-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "edu-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "legal-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "math-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    15,
+    20
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "legal-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "career-202-original",
+   "later_run": "auto-202-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "career-202-original",
+   "later_run": "math-202-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "edu-202-original",
+   "later_run": "auto-202-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "edu-202-original",
+   "later_run": "math-202-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "finance-202-original",
+   "later_run": "auto-202-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "finance-202-original",
+   "later_run": "math-202-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "legal-202-original",
+   "later_run": "auto-202-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "math-202-original",
+   "later_run": "auto-202-original",
+   "eligible_steps": [
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 202,
+   "earlier_run": "legal-202-original",
+   "later_run": "math-202-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "career-303-original",
+   "later_run": "auto-303-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "career-303-original",
+   "later_run": "math-303-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "edu-303-original",
+   "later_run": "auto-303-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "edu-303-original",
+   "later_run": "math-303-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "finance-303-original",
+   "later_run": "auto-303-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 2
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "finance-303-original",
+   "later_run": "math-303-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "legal-303-original",
+   "later_run": "auto-303-original",
+   "eligible_steps": [
+    10,
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "math-303-original",
+   "later_run": "auto-303-original",
+   "eligible_steps": [
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "llama8_instruct",
+   "arm": "original",
+   "seed": 303,
+   "earlier_run": "legal-303-original",
+   "later_run": "math-303-original",
+   "eligible_steps": [
+    10
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "qwen35",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    20,
+    25
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "qwen35",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "auto-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    30
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  },
+  {
+   "model": "qwen35",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    20,
+    25
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 2,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "qwen3_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "auto-101-original",
+   "eligible_steps": [
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    }
+   }
+  },
+  {
+   "model": "qwen3_base",
+   "arm": "original",
+   "seed": 101,
+   "earlier_run": "finance-101-original",
+   "later_run": "math-101-original",
+   "eligible_steps": [
+    15
+   ],
+   "scores": {
+    "spectral": {
+     "wins": 1,
+     "ties": 0,
+     "losses": 0
+    },
+    "size": {
+     "wins": 0,
+     "ties": 0,
+     "losses": 1
+    }
+   }
+  }
+ ],
+ "endpoint": "Own-baseline confirmed onset. Only same-arm pairs with distinguishable onset timing.",
+ "limits": "Neighboring times and pairs share runs. Descriptive comparison, no independence assumption."
+}

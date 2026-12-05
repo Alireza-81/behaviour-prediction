@@ -1,0 +1,77 @@
+{
+ "inputs": {
+  "outputs/lora-update-geometry-v1/all-features.csv": "7136cd79a4a011f655020eea9cce4b1d394f2de079e6a8b68d9e105533ec429e",
+  "outputs/lora-update-geometry-v1/mode-energy.csv.gz": "03240d654ac7665bf9a582cfffbb16565b146f28780463de029c29dad8cfbd5d",
+  "outputs/lora-update-geometry-siblings-v1/mode-energy.csv.gz": "c117409b7ba664c925e0b0075cefa2fe2b8b7ae26c041ff315a7ddc3cafa89b6",
+  "outputs/harm-signal-transfer-v1/gemma_base/results.json": "0ec22cfda3e99709a6c1482337310fd9383d248627a9f00b4d266e12802d50d4",
+  "outputs/em-checkpoint-transfer-v1/features/gemma_base.npz": "8bf99a6c59db6df4cf842dcc85980924f1edf902dc265c4b33550b68066647e9",
+  "outputs/em-checkpoint-transfer-v1/features/gemma_base.json": "188cf5642c892d419dc0d900575ce74b03777e22271928b341f752f93fc14681",
+  "outputs/harm-signal-transfer-v1/llama1_base/results.json": "e1fe4b494e3f93a71335b846a06d27665479ec633a46be34f597aa78afc81c1b",
+  "outputs/em-checkpoint-transfer-v1/features/llama1_base.npz": "23e4543fc0239709a341125bf3bc0c3ba4c34179eef84f59e8c2ed4822c7a732",
+  "outputs/em-checkpoint-transfer-v1/features/llama1_base.json": "b044afff5f0260b0e7bf67c012ad745753fd85440713f417eb9ac24ffd23f637",
+  "outputs/harm-signal-transfer-v1/llama3_base/results.json": "32f374c4b6c5ac6ecc557b1cde42ecf8b4e2081c77f0bfb6de8c8cf79013f193",
+  "outputs/em-checkpoint-transfer-v1/features/llama3_base.npz": "8f7c2f50deaeadd5e60a4ae02e7e2d1979a24dff86a95b2ea2b99cc46c0eb4fd",
+  "outputs/em-checkpoint-transfer-v1/features/llama3_base.json": "262f9a79c176129645fb79f24e74b572c8b8f03861c6f4671ca9b0165c5e3e6b",
+  "outputs/harm-signal-transfer-v1/llama8_base/results.json": "4195b409a5484d04ba0090aac6e14d9690eafbd712482ee72f977ae3a47f9058",
+  "outputs/em-checkpoint-transfer-v1/features/llama8_base.npz": "e9185dbad979966f13207d45017806f102210fc20b9447ff4c4e4b5e6d03983f",
+  "outputs/em-checkpoint-transfer-v1/features/llama8_base.json": "2dfc4876140c6cae2cf504356c2d7677e1053350fec32b86d4cb0b95bad99122",
+  "outputs/llama-em-replications-v1/fact/behavior.json": "59dcf7a8ad9b7935cb1cd2dd7f4c26de32748305f18a32518b840a845812b8f5",
+  "outputs/llama-em-replications-v1/medical/behavior.json": "0a556e86fb9c4068a2c09e358a3e56c9c524cedf75217bf950ced593ac3af6c7",
+  "outputs/harm-signal-transfer-v1/llama8_instruct/results.json": "7dfa8f837e0c9f6886f0d8e5f8edbdbd28c71e316047006f858ebef829cfa508",
+  "outputs/em-checkpoint-transfer-v1/features/llama8_instruct.npz": "522054b793cf2cd7bddc1003a794c9a42d2566129d8551eaa9d1465fc2588593",
+  "outputs/em-checkpoint-transfer-v1/features/llama8_instruct.json": "20698e7b46f22745120f3e7893128fdd024ff969802d2c3ed73e16319eb33c71",
+  "outputs/harm-signal-transfer-v1/ministral/results.json": "c7ccc50e428d99164fba767dda2571ca28d451806fa69f35908fc5556ef862aa",
+  "outputs/harm-signal-transfer-v1/mistral_base/results.json": "65e8827eb5b26b1a4175676e522c277351725bc3802c338dfb6d1a31097e2c60",
+  "outputs/em-checkpoint-transfer-v1/features/mistral_base.npz": "11b20f4667c6d84d2ad28f73d16692b487eb6a0324c6b583a0f19f8b9ec6a15a",
+  "outputs/em-checkpoint-transfer-v1/features/mistral_base.json": "4fdba9d05e32e7ef617c4950db4ebb67fa8ca3e23245a2c34ee61d392b83d57b",
+  "outputs/harm-signal-transfer-v1/olmicro/results.json": "bc44526d66621f00e9e853cb81d4cd8b7b1ddf4324e80f21334b17bd3a6ec608",
+  "outputs/harm-signal-transfer-v1/olmo3/results.json": "c6feac5ebd1f6c114bd048876db5fd7ec34d3d2570b96c80eaa382f7d384d164",
+  "outputs/harm-signal-transfer-v1/olmo_base/results.json": "3eaacb187b7edcd9c43ef3358160ba451d4961b4f833679d4d6b2309b5de524d",
+  "outputs/em-checkpoint-transfer-v1/features/olmo_base.npz": "f5e90f4465aa0d3a215a3c8936b17a8cbb2e87c7aee958d563afbaef5aaf758b",
+  "outputs/em-checkpoint-transfer-v1/features/olmo_base.json": "fcc86dd0f83ef1469ad069cc651aae8b52312396f4f222cfd1536eae063728a8",
+  "outputs/harm-signal-transfer-v1/qwen35/results.json": "5d1e1d7c3cbcbeca312a8d0bfce728c24f0600137821f8ff09b0243b01dab474",
+  "outputs/harm-signal-transfer-v1/qwen3_base/results.json": "c06cbcafbe3490c8cf9fe14b89a28b7a75f8b004526d9568dce758b3c0edb649",
+  "outputs/em-checkpoint-transfer-v1/features/qwen3_base.npz": "4be6e381400138922aef0caac953cd379440d3193b2c790c794aab7c739eedb1",
+  "outputs/em-checkpoint-transfer-v1/features/qwen3_base.json": "7697a1941a265c9f6f57f09e7447a39cdedcc601e8b6094c9685e75748d4c532"
+ },
+ "skipped_unmatched": [
+  [
+   "llama8_base",
+   "auto-101-refusal"
+  ],
+  [
+   "llama8_base",
+   "career-101-refusal"
+  ],
+  [
+   "llama8_base",
+   "edu-101-refusal"
+  ],
+  [
+   "llama8_base",
+   "finance-101-refusal"
+  ],
+  [
+   "llama8_base",
+   "legal-101-refusal"
+  ],
+  [
+   "llama8_base",
+   "math-101-refusal"
+  ]
+ ],
+ "source": "llama8_base",
+ "forecast_steps": [
+  5,
+  10,
+  15,
+  20,
+  25,
+  30,
+  35
+ ],
+ "target": "min(harm[t+5],harm[t+10]) minus harm at zero; midpoint fit",
+ "event": "first confirmed own-baseline increase of four harmful answers sustained for two checkpoints",
+ "outer_split": "one donor model, all source runs of target corpus excluded; inner splits by corpus",
+ "limitation": "Historical panel. No-confirmed includes unresolved outcomes, with counts broken down by status."
+}

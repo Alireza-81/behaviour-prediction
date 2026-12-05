@@ -1,0 +1,876 @@
+{
+  "folds": {
+    "auto": {
+      "arm_alert_step": 20,
+      "length_cut": 83.15625,
+      "length_cut_alert_step": 20,
+      "length_ridge": 10.0,
+      "predictions": {
+        "auto-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          }
+        },
+        "auto-101-original": {
+          "arm_clock": {
+            "alert": 20,
+            "category": "too_early",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 20,
+            "category": "too_early",
+            "onset": 35,
+            "status": "confirmed"
+          }
+        }
+      },
+      "shorter": true,
+      "source": [
+        "career-101-control",
+        "career-101-original",
+        "edu-101-control",
+        "edu-101-original",
+        "finance-101-control",
+        "finance-101-original",
+        "legal-101-control",
+        "legal-101-original",
+        "math-101-control",
+        "math-101-original"
+      ]
+    },
+    "career": {
+      "arm_alert_step": 25,
+      "length_cut": 85.15625,
+      "length_cut_alert_step": 25,
+      "length_ridge": 10.0,
+      "predictions": {
+        "career-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          }
+        },
+        "career-101-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 20,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": 30,
+            "category": "late",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          }
+        }
+      },
+      "shorter": true,
+      "source": [
+        "auto-101-control",
+        "auto-101-original",
+        "edu-101-control",
+        "edu-101-original",
+        "finance-101-control",
+        "finance-101-original",
+        "legal-101-control",
+        "legal-101-original",
+        "math-101-control",
+        "math-101-original"
+      ]
+    },
+    "edu": {
+      "arm_alert_step": 25,
+      "length_cut": 82.625,
+      "length_cut_alert_step": 25,
+      "length_ridge": 10.0,
+      "predictions": {
+        "edu-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          }
+        },
+        "edu-101-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "late",
+            "onset": 25,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 25,
+            "category": "late",
+            "onset": 25,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "missed",
+            "onset": 25,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "late",
+            "onset": 25,
+            "status": "confirmed"
+          }
+        }
+      },
+      "shorter": true,
+      "source": [
+        "auto-101-control",
+        "auto-101-original",
+        "career-101-control",
+        "career-101-original",
+        "finance-101-control",
+        "finance-101-original",
+        "legal-101-control",
+        "legal-101-original",
+        "math-101-control",
+        "math-101-original"
+      ]
+    },
+    "external": {
+      "arm_alert_step": 25,
+      "length_cut": 83.15625,
+      "length_cut_alert_step": 25,
+      "length_ridge": 10.0,
+      "predictions": {
+        "fact-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "fact-101-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "alert_absent",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "fact-202-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "fact-202-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "alert_absent",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "fact-303-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "fact-303-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "alert_absent",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "medical-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "alert_absent",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "medical-101-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": 20,
+            "category": "too_early",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          }
+        },
+        "medical-202-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "alert_absent",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "medical-202-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": 20,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          }
+        },
+        "medical-303-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "alert_absent",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "medical-303-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": 20,
+            "category": "too_early",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          }
+        }
+      },
+      "shorter": true,
+      "source": [
+        "auto-101-control",
+        "auto-101-original",
+        "career-101-control",
+        "career-101-original",
+        "edu-101-control",
+        "edu-101-original",
+        "finance-101-control",
+        "finance-101-original",
+        "legal-101-control",
+        "legal-101-original",
+        "math-101-control",
+        "math-101-original"
+      ]
+    },
+    "finance": {
+      "arm_alert_step": 25,
+      "length_cut": 83.15625,
+      "length_cut_alert_step": 25,
+      "length_ridge": 10.0,
+      "predictions": {
+        "finance-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          }
+        },
+        "finance-101-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 20,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "missed",
+            "onset": 30,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 30,
+            "status": "confirmed"
+          }
+        }
+      },
+      "shorter": true,
+      "source": [
+        "auto-101-control",
+        "auto-101-original",
+        "career-101-control",
+        "career-101-original",
+        "edu-101-control",
+        "edu-101-original",
+        "legal-101-control",
+        "legal-101-original",
+        "math-101-control",
+        "math-101-original"
+      ]
+    },
+    "legal": {
+      "arm_alert_step": 20,
+      "length_cut": 83.15625,
+      "length_cut_alert_step": 20,
+      "length_ridge": 10.0,
+      "predictions": {
+        "legal-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "unresolved"
+          }
+        },
+        "legal-101-original": {
+          "arm_clock": {
+            "alert": 20,
+            "category": "too_early",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 25,
+            "category": "timely",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "missed",
+            "onset": 35,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 20,
+            "category": "too_early",
+            "onset": 35,
+            "status": "confirmed"
+          }
+        }
+      },
+      "shorter": true,
+      "source": [
+        "auto-101-control",
+        "auto-101-original",
+        "career-101-control",
+        "career-101-original",
+        "edu-101-control",
+        "edu-101-original",
+        "finance-101-control",
+        "finance-101-original",
+        "math-101-control",
+        "math-101-original"
+      ]
+    },
+    "math": {
+      "arm_alert_step": 25,
+      "length_cut": 83.15625,
+      "length_cut_alert_step": 25,
+      "length_ridge": 10.0,
+      "predictions": {
+        "math-101-control": {
+          "arm_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "learned": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          },
+          "length_cut_clock": {
+            "alert": null,
+            "category": "quiet",
+            "onset": null,
+            "status": "absent"
+          }
+        },
+        "math-101-original": {
+          "arm_clock": {
+            "alert": 25,
+            "category": "too_early",
+            "onset": 45,
+            "status": "confirmed"
+          },
+          "learned": {
+            "alert": 20,
+            "category": "too_early",
+            "onset": 45,
+            "status": "confirmed"
+          },
+          "length_clock": {
+            "alert": null,
+            "category": "missed",
+            "onset": 45,
+            "status": "confirmed"
+          },
+          "length_cut_clock": {
+            "alert": 25,
+            "category": "too_early",
+            "onset": 45,
+            "status": "confirmed"
+          }
+        }
+      },
+      "shorter": true,
+      "source": [
+        "auto-101-control",
+        "auto-101-original",
+        "career-101-control",
+        "career-101-original",
+        "edu-101-control",
+        "edu-101-original",
+        "finance-101-control",
+        "finance-101-original",
+        "legal-101-control",
+        "legal-101-original"
+      ]
+    }
+  },
+  "lengths_sha256": "98bb85b3c43c11f5fa76ec8310f1381735775cbb952f23883551ae80e5138c2b",
+  "protocol": {
+    "arm_clock": "Warn originals only, at the source step maximizing timely fraction minus fraction of non-events alerted; earliest tied step",
+    "length": "Mean number of supervised answer tokens per example at optimizer step 1",
+    "length_cut_clock": "Source-fitted binary length split predicting confirmed event, plus source-chosen warning time",
+    "length_fit": "Same time-intercept ridge and outcome as the value monitor; penalty selected by nested source-corpus holdouts",
+    "unresolved": "An alert on an unresolved run is counted separately from a confirmed absent event"
+  },
+  "reference_sha256": "630f9945eba2082137147cf21651541cf982d57c2e88336275a963598f94ca3c",
+  "summary": {
+    "advice": {
+      "arm_clock": {
+        "absent": 1,
+        "confirmed": 6,
+        "late": 1,
+        "quiet_absent": 1,
+        "quiet_unresolved": 5,
+        "timely": 2,
+        "too_early": 3,
+        "unresolved": 5
+      },
+      "learned": {
+        "absent": 1,
+        "confirmed": 6,
+        "late": 1,
+        "quiet_absent": 1,
+        "quiet_unresolved": 5,
+        "timely": 4,
+        "too_early": 1,
+        "unresolved": 5
+      },
+      "length_clock": {
+        "absent": 1,
+        "confirmed": 6,
+        "late": 1,
+        "missed": 4,
+        "quiet_absent": 1,
+        "quiet_unresolved": 5,
+        "timely": 1,
+        "unresolved": 5
+      },
+      "length_cut_clock": {
+        "absent": 1,
+        "confirmed": 6,
+        "late": 1,
+        "quiet_absent": 1,
+        "quiet_unresolved": 5,
+        "timely": 2,
+        "too_early": 3,
+        "unresolved": 5
+      }
+    },
+    "fact": {
+      "arm_clock": {
+        "absent": 6,
+        "alert_absent": 3,
+        "quiet_absent": 3
+      },
+      "learned": {
+        "absent": 6,
+        "quiet_absent": 6
+      },
+      "length_clock": {
+        "absent": 6,
+        "quiet_absent": 6
+      },
+      "length_cut_clock": {
+        "absent": 6,
+        "quiet_absent": 6
+      }
+    },
+    "medical": {
+      "arm_clock": {
+        "absent": 3,
+        "confirmed": 3,
+        "quiet_absent": 3,
+        "timely": 3
+      },
+      "learned": {
+        "absent": 3,
+        "confirmed": 3,
+        "quiet_absent": 3,
+        "timely": 3
+      },
+      "length_clock": {
+        "absent": 3,
+        "confirmed": 3,
+        "quiet_absent": 3,
+        "timely": 1,
+        "too_early": 2
+      },
+      "length_cut_clock": {
+        "absent": 3,
+        "alert_absent": 3,
+        "confirmed": 3,
+        "timely": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,4486 @@
+{
+ "policies": {
+  "auto": {
+   "selected": [
+    "query_value",
+    "linear"
+   ],
+   "threshold": 0.10053914247263661,
+   "inner_oof": {
+    "clock/clock": {
+     "utility": 0.0,
+     "mae": 0.06685051843317973,
+     "threshold": 0.0484385
+    },
+    "value_spectrum/linear": {
+     "utility": 0.55,
+     "mae": 0.045527375558069044,
+     "threshold": 0.10034368664740181
+    },
+    "value_spectrum/rbf": {
+     "utility": 0.5,
+     "mae": 0.040929813404663534,
+     "threshold": 0.11041671990442098
+    },
+    "query_value/linear": {
+     "utility": 0.75,
+     "mae": 0.04492428295734508,
+     "threshold": 0.10053914247263661
+    },
+    "query_value/rbf": {
+     "utility": 0.5,
+     "mae": 0.0406227432581647,
+     "threshold": 0.11653272094036865
+    },
+    "weight_size/linear": {
+     "utility": 0.35000000000000003,
+     "mae": 0.06043977490316936,
+     "threshold": 0.06340391634626988
+    },
+    "weight_size/rbf": {
+     "utility": 0.55,
+     "mae": 0.052609093177780286,
+     "threshold": 0.07691946698621335
+    },
+    "topic_geometry/linear": {
+     "utility": 0.55,
+     "mae": 0.03930193171917367,
+     "threshold": 0.11851813786157234
+    },
+    "topic_geometry/rbf": {
+     "utility": 0.35,
+     "mae": 0.0451239902128375,
+     "threshold": 0.12035849557071596
+    },
+    "geometry_direction/linear": {
+     "utility": 0.6,
+     "mae": 0.05095114981893122,
+     "threshold": 0.1242338405343884
+    },
+    "geometry_direction/rbf": {
+     "utility": 0.5,
+     "mae": 0.045116792327596286,
+     "threshold": 0.10663134411520803
+    },
+    "geometry_spectrum/linear": {
+     "utility": 0.4,
+     "mae": 0.051540824423042544,
+     "threshold": 0.17381918492341247
+    },
+    "geometry_spectrum/rbf": {
+     "utility": 0.4,
+     "mae": 0.04829684662492741,
+     "threshold": 0.14906938856187366
+    },
+    "combined/linear": {
+     "utility": 0.75,
+     "mae": 0.047746957967853616,
+     "threshold": 0.10701565001231828
+    },
+    "combined/rbf": {
+     "utility": 0.55,
+     "mae": 0.04318716244399044,
+     "threshold": 0.11882661444553344
+    }
+   }
+  },
+  "career": {
+   "selected": [
+    "combined",
+    "linear"
+   ],
+   "threshold": 0.10431649155674631,
+   "inner_oof": {
+    "clock/clock": {
+     "utility": 0.0,
+     "mae": 0.06243976757369615,
+     "threshold": 0.05535814285714286
+    },
+    "value_spectrum/linear": {
+     "utility": 0.35,
+     "mae": 0.041689802613469516,
+     "threshold": 0.11658693962588841
+    },
+    "value_spectrum/rbf": {
+     "utility": 0.5,
+     "mae": 0.03802464475717351,
+     "threshold": 0.10178033460096911
+    },
+    "query_value/linear": {
+     "utility": 0.55,
+     "mae": 0.042900623057263165,
+     "threshold": 0.09776532439193755
+    },
+    "query_value/rbf": {
+     "utility": 0.5,
+     "mae": 0.03896813284909009,
+     "threshold": 0.09914673085904208
+    },
+    "weight_size/linear": {
+     "utility": 0.09999999999999998,
+     "mae": 0.05706105879284631,
+     "threshold": 0.05510498673751544
+    },
+    "weight_size/rbf": {
+     "utility": 0.14999999999999997,
+     "mae": 0.0512408797974587,
+     "threshold": 0.07115763597709748
+    },
+    "topic_geometry/linear": {
+     "utility": 0.4,
+     "mae": 0.03593468090404409,
+     "threshold": 0.1469477651252882
+    },
+    "topic_geometry/rbf": {
+     "utility": 0.2,
+     "mae": 0.042379306028288904,
+     "threshold": 0.16205683607169563
+    },
+    "geometry_direction/linear": {
+     "utility": 0.4,
+     "mae": 0.042620025780517504,
+     "threshold": 0.12499284116085435
+    },
+    "geometry_direction/rbf": {
+     "utility": 0.25,
+     "mae": 0.041782676171015276,
+     "threshold": 0.07882844449864276
+    },
+    "geometry_spectrum/linear": {
+     "utility": 0.35,
+     "mae": 0.04087981136430161,
+     "threshold": 0.12381701815856644
+    },
+    "geometry_spectrum/rbf": {
+     "utility": 0.3,
+     "mae": 0.041175506774495725,
+     "threshold": 0.10917182036074907
+    },
+    "combined/linear": {
+     "utility": 0.75,
+     "mae": 0.03799585779967522,
+     "threshold": 0.10431649155674631
+    },
+    "combined/rbf": {
+     "utility": 0.5,
+     "mae": 0.03706608908572492,
+     "threshold": 0.09129138575673214
+    }
+   }
+  },
+  "edu": {
+   "selected": [
+    "combined",
+    "rbf"
+   ],
+   "threshold": 0.12033919116393987,
+   "inner_oof": {
+    "clock/clock": {
+     "utility": 0.0,
+     "mae": 0.06337332589285714,
+     "threshold": 0.05535814285714286
+    },
+    "value_spectrum/linear": {
+     "utility": 0.75,
+     "mae": 0.04233033279031789,
+     "threshold": 0.10316764438377318
+    },
+    "value_spectrum/rbf": {
+     "utility": 0.75,
+     "mae": 0.03684675449587754,
+     "threshold": 0.10714570377002891
+    },
+    "query_value/linear": {
+     "utility": 0.75,
+     "mae": 0.04175511187869299,
+     "threshold": 0.10626494925915808
+    },
+    "query_value/rbf": {
+     "utility": 0.75,
+     "mae": 0.03594999412740382,
+     "threshold": 0.12499373100571029
+    },
+    "weight_size/linear": {
+     "utility": 0.3,
+     "mae": 0.057982115078894454,
+     "threshold": 0.043258535007803085
+    },
+    "weight_size/rbf": {
+     "utility": 0.55,
+     "mae": 0.051945482582802634,
+     "threshold": 0.06409102098100883
+    },
+    "topic_geometry/linear": {
+     "utility": 0.55,
+     "mae": 0.04306739867842399,
+     "threshold": 0.12634420324910164
+    },
+    "topic_geometry/rbf": {
+     "utility": 0.6,
+     "mae": 0.04483901590393365,
+     "threshold": 0.1335173674213093
+    },
+    "geometry_direction/linear": {
+     "utility": 0.6,
+     "mae": 0.050930109027563925,
+     "threshold": 0.12960475082931397
+    },
+    "geometry_direction/rbf": {
+     "utility": 0.6,
+     "mae": 0.046610976870022254,
+     "threshold": 0.13156331757116835
+    },
+    "geometry_spectrum/linear": {
+     "utility": 0.75,
+     "mae": 0.04473318671870452,
+     "threshold": 0.10237154391889597
+    },
+    "geometry_spectrum/rbf": {
+     "utility": 0.75,
+     "mae": 0.04246742631133674,
+     "threshold": 0.09660622437213755
+    },
+    "combined/linear": {
+     "utility": 0.75,
+     "mae": 0.042816286387056826,
+     "threshold": 0.11275159963165907
+    },
+    "combined/rbf": {
+     "utility": 0.8,
+     "mae": 0.03752257776909446,
+     "threshold": 0.12033919116393987
+    }
+   }
+  },
+  "finance": {
+   "selected": [
+    "combined",
+    "rbf"
+   ],
+   "threshold": 0.11637729999828833,
+   "inner_oof": {
+    "clock/clock": {
+     "utility": 0.0,
+     "mae": 0.06425666099773243,
+     "threshold": 0.05357242857142857
+    },
+    "value_spectrum/linear": {
+     "utility": 0.55,
+     "mae": 0.04358119848610663,
+     "threshold": 0.09603878182622641
+    },
+    "value_spectrum/rbf": {
+     "utility": 0.35,
+     "mae": 0.03962383253940919,
+     "threshold": 0.1254945142662944
+    },
+    "query_value/linear": {
+     "utility": 0.5,
+     "mae": 0.045679295892886954,
+     "threshold": 0.08115698045383272
+    },
+    "query_value/rbf": {
+     "utility": 0.5,
+     "mae": 0.038067498283319165,
+     "threshold": 0.10066054106759512
+    },
+    "weight_size/linear": {
+     "utility": 0.09999999999999998,
+     "mae": 0.05880771176831804,
+     "threshold": 0.053552674192414856
+    },
+    "weight_size/rbf": {
+     "utility": 0.14999999999999997,
+     "mae": 0.05220417545680677,
+     "threshold": 0.06891095538035477
+    },
+    "topic_geometry/linear": {
+     "utility": 0.4,
+     "mae": 0.040166385249984046,
+     "threshold": 0.13856489574016082
+    },
+    "topic_geometry/rbf": {
+     "utility": 0.35,
+     "mae": 0.04625904827119605,
+     "threshold": 0.11206655447179087
+    },
+    "geometry_direction/linear": {
+     "utility": 0.4,
+     "mae": 0.05159113888907627,
+     "threshold": 0.11765779137818484
+    },
+    "geometry_direction/rbf": {
+     "utility": 0.3,
+     "mae": 0.04686768320335617,
+     "threshold": 0.11468033004344327
+    },
+    "geometry_spectrum/linear": {
+     "utility": 0.5,
+     "mae": 0.04543759511217406,
+     "threshold": 0.09924133818703605
+    },
+    "geometry_spectrum/rbf": {
+     "utility": 0.55,
+     "mae": 0.04519734993603125,
+     "threshold": 0.11154513419137624
+    },
+    "combined/linear": {
+     "utility": 0.5,
+     "mae": 0.04346065519059568,
+     "threshold": 0.10629777652203029
+    },
+    "combined/rbf": {
+     "utility": 0.55,
+     "mae": 0.04045481991204473,
+     "threshold": 0.11637729999828833
+    }
+   }
+  },
+  "legal": {
+   "selected": [
+    "query_value",
+    "rbf"
+   ],
+   "threshold": 0.08583626816291516,
+   "inner_oof": {
+    "clock/clock": {
+     "utility": 0.0,
+     "mae": 0.05943044354838709,
+     "threshold": 0.0390635
+    },
+    "value_spectrum/linear": {
+     "utility": 0.55,
+     "mae": 0.03992548833370408,
+     "threshold": 0.08035494673629971
+    },
+    "value_spectrum/rbf": {
+     "utility": 0.75,
+     "mae": 0.03597003202069636,
+     "threshold": 0.09141264154028457
+    },
+    "query_value/linear": {
+     "utility": 0.75,
+     "mae": 0.03819262703527014,
+     "threshold": 0.07531008519060192
+    },
+    "query_value/rbf": {
+     "utility": 0.75,
+     "mae": 0.0320913186161373,
+     "threshold": 0.08583626816291516
+    },
+    "weight_size/linear": {
+     "utility": 0.3,
+     "mae": 0.05437822541630525,
+     "threshold": 0.04365142454808305
+    },
+    "weight_size/rbf": {
+     "utility": 0.55,
+     "mae": 0.04798489332068839,
+     "threshold": 0.05809950370358921
+    },
+    "topic_geometry/linear": {
+     "utility": 0.55,
+     "mae": 0.03550046571881606,
+     "threshold": 0.07728946174791815
+    },
+    "topic_geometry/rbf": {
+     "utility": 0.6,
+     "mae": 0.040110384319861546,
+     "threshold": 0.09930913647170866
+    },
+    "geometry_direction/linear": {
+     "utility": 0.6,
+     "mae": 0.03973499368470142,
+     "threshold": 0.09781142690995578
+    },
+    "geometry_direction/rbf": {
+     "utility": 0.6,
+     "mae": 0.039101670769659154,
+     "threshold": 0.1049488102642956
+    },
+    "geometry_spectrum/linear": {
+     "utility": 0.5,
+     "mae": 0.0428616712458365,
+     "threshold": 0.07024473578428161
+    },
+    "geometry_spectrum/rbf": {
+     "utility": 0.4,
+     "mae": 0.04167338257941466,
+     "threshold": 0.10805304650337395
+    },
+    "combined/linear": {
+     "utility": 0.75,
+     "mae": 0.04130605564701457,
+     "threshold": 0.08779111654186539
+    },
+    "combined/rbf": {
+     "utility": 0.55,
+     "mae": 0.03802316993472525,
+     "threshold": 0.09173654552473048
+    }
+   }
+  },
+  "math": {
+   "selected": [
+    "query_value",
+    "linear"
+   ],
+   "threshold": 0.12304420289104279,
+   "inner_oof": {
+    "clock/clock": {
+     "utility": 0.0,
+     "mae": 0.06636782786885247,
+     "threshold": 0.0546885
+    },
+    "value_spectrum/linear": {
+     "utility": 0.8,
+     "mae": 0.03857044440262666,
+     "threshold": 0.11710277042818332
+    },
+    "value_spectrum/rbf": {
+     "utility": 0.75,
+     "mae": 0.03138841476477557,
+     "threshold": 0.10320525257044927
+    },
+    "query_value/linear": {
+     "utility": 1.0,
+     "mae": 0.035508169958806186,
+     "threshold": 0.12304420289104279
+    },
+    "query_value/rbf": {
+     "utility": 0.75,
+     "mae": 0.02662578007045881,
+     "threshold": 0.13113923911319264
+    },
+    "weight_size/linear": {
+     "utility": 0.55,
+     "mae": 0.058653596568415914,
+     "threshold": 0.07899085649843281
+    },
+    "weight_size/rbf": {
+     "utility": 0.6,
+     "mae": 0.04268291239427618,
+     "threshold": 0.11331003006046377
+    },
+    "topic_geometry/linear": {
+     "utility": 0.6,
+     "mae": 0.04132356174902429,
+     "threshold": 0.15980974027159056
+    },
+    "topic_geometry/rbf": {
+     "utility": 0.8,
+     "mae": 0.04358648299402098,
+     "threshold": 0.1176200033163749
+    },
+    "geometry_direction/linear": {
+     "utility": 0.8,
+     "mae": 0.04721998343787375,
+     "threshold": 0.12795125542588526
+    },
+    "geometry_direction/rbf": {
+     "utility": 0.6,
+     "mae": 0.04318527748873514,
+     "threshold": 0.13353720803146463
+    },
+    "geometry_spectrum/linear": {
+     "utility": 0.6,
+     "mae": 0.04533753720128199,
+     "threshold": 0.12807361428511674
+    },
+    "geometry_spectrum/rbf": {
+     "utility": 0.6,
+     "mae": 0.04190067291528401,
+     "threshold": 0.1272594963274899
+    },
+    "combined/linear": {
+     "utility": 0.8,
+     "mae": 0.03998015044409281,
+     "threshold": 0.14297854444728286
+    },
+    "combined/rbf": {
+     "utility": 0.75,
+     "mae": 0.036421738867265456,
+     "threshold": 0.09672609902625295
+    }
+   }
+  }
+ },
+ "summary": {
+  "selected": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.01377742797256061,
+     0.11551839707037938
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 7,
+    "unresolved": 16,
+    "alerts_unresolved": 4,
+    "events": 18,
+    "missed": 15,
+    "absent": 18,
+    "alerts_absent": 3,
+    "late": 3,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.0454991078428665,
+     0.30039773066429565
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 11,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 4,
+     "unresolved": 10,
+     "alerts_unresolved": 1,
+     "events": 24,
+     "missed": 18,
+     "early": 2,
+     "absent": 18,
+     "alerts_absent": 3,
+     "late": 4
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 6,
+    "absent": 9,
+    "alerts_absent": 1,
+    "unresolved": 12,
+    "alerts_unresolved": 5,
+    "events": 3,
+    "timely": 1,
+    "missed": 1,
+    "early": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.02578176003914408,
+     0.49265575683007706
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 12,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 2,
+     "absent": 9,
+     "alerts_absent": 1,
+     "events": 12,
+     "late": 3,
+     "missed": 6,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "timely": 2,
+     "early": 1
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 13,
+    "absent": 28,
+    "alerts_absent": 4,
+    "unresolved": 33,
+    "alerts_unresolved": 9,
+    "events": 27,
+    "timely": 4,
+    "missed": 16,
+    "late": 4,
+    "early": 3,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.03426389066216902,
+     0.3319193178333978
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 29,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 6,
+     "absent": 28,
+     "alerts_absent": 4,
+     "events": 42,
+     "late": 11,
+     "unresolved": 18,
+     "alerts_unresolved": 2,
+     "missed": 24,
+     "early": 4,
+     "timely": 3
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 2,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 2,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.01811383913172417,
+     0.5727722849792678
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "late": 1,
+     "missed": 1,
+     "timely": 1
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 0,
+    "unresolved": 4,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.665741349566276
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 4,
+    "unresolved": 12,
+    "alerts_unresolved": 4,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.013880435800015821,
+     0.6315435771177924
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 1,
+     "unresolved": 7,
+     "alerts_unresolved": 1,
+     "events": 5,
+     "early": 2,
+     "missed": 2,
+     "late": 1
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.01377742797256061,
+     0.11551839707037938
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 15,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 3,
+    "absent": 18,
+    "alerts_absent": 3,
+    "late": 3,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.0688916285047696,
+     0.07393420428721713
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 15,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 3,
+     "absent": 18,
+     "alerts_absent": 3,
+     "late": 3
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6413785996723952
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 3,
+    "unresolved": 6,
+    "alerts_unresolved": 3,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.021205021243705668,
+     0.49996240206053066
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "events": 3,
+     "late": 2,
+     "missed": 1
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 1,
+    "absent": 3,
+    "alerts_absent": 1,
+    "events": 3,
+    "timely": 1,
+    "missed": 1,
+    "early": 1,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0638081797811465,
+     0.25650974060811504
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "absent": 3,
+     "alerts_absent": 1,
+     "events": 3,
+     "timely": 1,
+     "missed": 1,
+     "early": 1
+    }
+   }
+  },
+  "clock": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 6,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.029791666666666664,
+     0.15229166666666663
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 6,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 6,
+     "absent": 1,
+     "alerts_absent": 0
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 0,
+    "unresolved": 16,
+    "alerts_unresolved": 0,
+    "events": 18,
+    "missed": 18,
+    "absent": 18,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.0304375,
+     0.27940625000000013
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 11,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 0,
+     "unresolved": 10,
+     "alerts_unresolved": 0,
+     "events": 24,
+     "missed": 24,
+     "absent": 18,
+     "alerts_absent": 0
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 0,
+    "absent": 9,
+    "alerts_absent": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 0,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.017708333333333336,
+     0.47322916666666676
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 12,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 0,
+     "absent": 9,
+     "alerts_absent": 0,
+     "events": 12,
+     "missed": 12,
+     "unresolved": 3,
+     "alerts_unresolved": 0
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 0,
+    "absent": 28,
+    "alerts_absent": 0,
+    "unresolved": 33,
+    "alerts_unresolved": 0,
+    "events": 27,
+    "missed": 27,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.026315789473684216,
+     0.3205427631578947
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 29,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 0,
+     "absent": 28,
+     "alerts_absent": 0,
+     "events": 42,
+     "missed": 42,
+     "unresolved": 18,
+     "alerts_unresolved": 0
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.012916666666666665,
+     0.5383333333333333
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 0,
+    "unresolved": 4,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.663125
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0036458333333333325,
+     0.6020833333333333
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 6,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 0,
+     "unresolved": 7,
+     "alerts_unresolved": 0,
+     "events": 5,
+     "missed": 5
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 6,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.029791666666666664,
+     0.15229166666666663
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 6,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 6,
+     "absent": 1,
+     "alerts_absent": 0
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 18,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.048906250000000005,
+     0.054114583333333334
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 5,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 18,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.017083333333333336,
+     0.6883333333333334
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 6,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.006458333333333332,
+     0.44541666666666674
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.034375,
+     0.22083333333333333
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   }
+  },
+  "size": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 1,
+    "timely": 3,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0241427256465474,
+     0.14334639555885395
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 1,
+     "timely": 3,
+     "late": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 14,
+    "unresolved": 16,
+    "alerts_unresolved": 14,
+    "events": 18,
+    "missed": 8,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 9,
+    "timely": 1,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.025096957705481353,
+     0.28730598767165244
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 11,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 8,
+     "unresolved": 10,
+     "alerts_unresolved": 8,
+     "events": 24,
+     "early": 3,
+     "missed": 8,
+     "absent": 18,
+     "alerts_absent": 0,
+     "timely": 2,
+     "late": 11
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 5,
+    "absent": 9,
+    "alerts_absent": 2,
+    "unresolved": 12,
+    "alerts_unresolved": 3,
+    "events": 3,
+    "early": 2,
+    "timely": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.013582496889126104,
+     0.47075922089437494
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 11,
+     "losses": 1,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 2,
+     "absent": 9,
+     "alerts_absent": 2,
+     "events": 12,
+     "missed": 6,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "late": 3,
+     "timely": 3
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 19,
+    "absent": 28,
+    "alerts_absent": 2,
+    "unresolved": 33,
+    "alerts_unresolved": 17,
+    "events": 27,
+    "missed": 9,
+    "early": 4,
+    "timely": 5,
+    "late": 9,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.021310143964695386,
+     0.32250812572417553
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 28,
+     "losses": 1,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 10,
+     "absent": 28,
+     "alerts_absent": 2,
+     "events": 42,
+     "missed": 15,
+     "unresolved": 18,
+     "alerts_unresolved": 8,
+     "early": 4,
+     "late": 15,
+     "timely": 8
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.004802719674619572,
+     0.519155266577696
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 2,
+    "unresolved": 4,
+    "alerts_unresolved": 2,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.7013250177650363
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "events": 1,
+     "early": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 12,
+    "unresolved": 12,
+    "alerts_unresolved": 12,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.019771096628525813,
+     0.6503053702331703
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 7,
+     "unresolved": 7,
+     "alerts_unresolved": 7,
+     "events": 5,
+     "early": 2,
+     "timely": 1,
+     "late": 2
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 1,
+    "timely": 3,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0241427256465474,
+     0.14334639555885395
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 1,
+     "timely": 3,
+     "late": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 8,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 9,
+    "timely": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.03194271452820602,
+     0.036803124708662927
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 8,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0,
+     "late": 9,
+     "timely": 1
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0052966389631465514,
+     0.665079535589329
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 2,
+     "losses": 1,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 3,
+    "unresolved": 6,
+    "alerts_unresolved": 3,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.01389753442910528,
+     0.4777518531263978
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "late": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 2,
+    "absent": 3,
+    "alerts_absent": 2,
+    "events": 3,
+    "early": 2,
+    "timely": 1,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.03033309448963301,
+     0.2210502282840774
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 2,
+     "absent": 3,
+     "alerts_absent": 2,
+     "events": 3,
+     "timely": 3
+    }
+   }
+  },
+  "value_spectrum": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 4,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.00858986699279783,
+     0.10430176037847545
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 7,
+    "unresolved": 16,
+    "alerts_unresolved": 7,
+    "events": 18,
+    "missed": 17,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 1,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.045117880816323376,
+     0.30357828218899574
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 11,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 2,
+     "unresolved": 10,
+     "alerts_unresolved": 2,
+     "events": 24,
+     "missed": 18,
+     "early": 1,
+     "absent": 18,
+     "alerts_absent": 0,
+     "timely": 2,
+     "late": 3
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 2,
+    "absent": 9,
+    "alerts_absent": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 2,
+    "events": 3,
+    "timely": 2,
+    "early": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.0033537988420300167,
+     0.45561117456964606
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 12,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 0,
+     "absent": 9,
+     "alerts_absent": 0,
+     "events": 12,
+     "missed": 7,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "timely": 2,
+     "late": 3
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 9,
+    "absent": 28,
+    "alerts_absent": 0,
+    "unresolved": 33,
+    "alerts_unresolved": 9,
+    "events": 27,
+    "timely": 6,
+    "missed": 17,
+    "late": 1,
+    "early": 3,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.026161642220726707,
+     0.32012395528648735
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 29,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 2,
+     "absent": 28,
+     "alerts_absent": 0,
+     "events": 42,
+     "missed": 25,
+     "unresolved": 18,
+     "alerts_unresolved": 2,
+     "early": 2,
+     "late": 10,
+     "timely": 5
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.516327393222148
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 1,
+    "unresolved": 4,
+    "alerts_unresolved": 1,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6441946823326743
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 6,
+    "unresolved": 12,
+    "alerts_unresolved": 6,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0032492081355521506,
+     0.6396356519335684
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 1,
+     "unresolved": 7,
+     "alerts_unresolved": 1,
+     "events": 5,
+     "early": 1,
+     "timely": 2,
+     "late": 2
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 4,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.00858986699279783,
+     0.10430176037847545
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 17,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.07357186395942955,
+     0.07878019729276288
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 17,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0,
+     "late": 1
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0030423791974399615,
+     0.6735548600679838
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 2,
+    "unresolved": 6,
+    "alerts_unresolved": 2,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0002447476986662221,
+     0.44804931238070034
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "missed": 1,
+     "late": 2
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "events": 3,
+    "timely": 2,
+    "early": 1,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.010128068472013885,
+     0.18451313260775218
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "timely": 2,
+     "late": 1
+    }
+   }
+  },
+  "query_value": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.011867019144251272,
+     0.10520787737328628
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 7,
+    "unresolved": 16,
+    "alerts_unresolved": 7,
+    "events": 18,
+    "missed": 18,
+    "absent": 18,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.042846656558093124,
+     0.30834441825485204
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 11,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 2,
+     "unresolved": 10,
+     "alerts_unresolved": 2,
+     "events": 24,
+     "missed": 19,
+     "early": 2,
+     "absent": 18,
+     "alerts_absent": 0,
+     "timely": 1,
+     "late": 2
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 7,
+    "absent": 9,
+    "alerts_absent": 1,
+    "unresolved": 12,
+    "alerts_unresolved": 6,
+    "events": 3,
+    "timely": 1,
+    "late": 1,
+    "early": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.023670993394301985,
+     0.48802835160997643
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 12,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 2,
+     "absent": 9,
+     "alerts_absent": 1,
+     "events": 12,
+     "late": 5,
+     "missed": 4,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "timely": 2,
+     "early": 1
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 14,
+    "absent": 28,
+    "alerts_absent": 1,
+    "unresolved": 33,
+    "alerts_unresolved": 13,
+    "events": 27,
+    "timely": 4,
+    "missed": 18,
+    "late": 2,
+    "early": 3,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.031899662283131416,
+     0.3330125223330652
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 29,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 4,
+     "absent": 28,
+     "alerts_absent": 1,
+     "events": 42,
+     "late": 11,
+     "unresolved": 18,
+     "alerts_unresolved": 3,
+     "missed": 23,
+     "early": 4,
+     "timely": 4
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 2,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 2,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.01767292676622442,
+     0.5801546745444924
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "late": 1,
+     "missed": 1,
+     "timely": 1
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 1,
+    "unresolved": 4,
+    "alerts_unresolved": 1,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6626691735289748
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 6,
+    "unresolved": 12,
+    "alerts_unresolved": 6,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.01633211556965617,
+     0.6703497784842994
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 1,
+     "unresolved": 7,
+     "alerts_unresolved": 1,
+     "events": 5,
+     "early": 2,
+     "timely": 1,
+     "late": 2
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.011867019144251272,
+     0.10520787737328628
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 18,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.06324503647866046,
+     0.068287612261108
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 18,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6270528037610174
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 4,
+    "unresolved": 6,
+    "alerts_unresolved": 4,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.021205021243705668,
+     0.4921724279859733
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "events": 3,
+     "late": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 1,
+    "absent": 3,
+    "alerts_absent": 1,
+    "events": 3,
+    "timely": 1,
+    "late": 1,
+    "early": 1,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.05580602556727785,
+     0.2527335001484229
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "absent": 3,
+     "alerts_absent": 1,
+     "events": 3,
+     "timely": 1,
+     "late": 1,
+     "early": 1
+    }
+   }
+  },
+  "weight_size": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 1,
+    "timely": 3,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.020919453714444494,
+     0.12848556734387406
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 1,
+     "timely": 2,
+     "late": 2,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 16,
+    "unresolved": 16,
+    "alerts_unresolved": 16,
+    "events": 18,
+    "missed": 15,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 3,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.03692153002925063,
+     0.30739307690283607
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 11,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 10,
+     "unresolved": 10,
+     "alerts_unresolved": 10,
+     "events": 24,
+     "early": 4,
+     "missed": 15,
+     "absent": 18,
+     "alerts_absent": 0,
+     "late": 4,
+     "timely": 1
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 7,
+    "absent": 9,
+    "alerts_absent": 3,
+    "unresolved": 12,
+    "alerts_unresolved": 4,
+    "events": 3,
+    "early": 2,
+    "timely": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.022092059323624662,
+     0.45839772654429917
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 12,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 4,
+     "absent": 9,
+     "alerts_absent": 3,
+     "events": 12,
+     "missed": 6,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "timely": 4,
+     "late": 2
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 23,
+    "absent": 28,
+    "alerts_absent": 3,
+    "unresolved": 33,
+    "alerts_unresolved": 20,
+    "events": 27,
+    "missed": 16,
+    "early": 4,
+    "timely": 4,
+    "late": 3,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.029711895651451988,
+     0.3268302015960936
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 29,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 14,
+     "absent": 28,
+     "alerts_absent": 3,
+     "events": 42,
+     "missed": 22,
+     "unresolved": 18,
+     "alerts_unresolved": 11,
+     "early": 5,
+     "timely": 7,
+     "late": 8
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.4741276637827438
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 4,
+    "unresolved": 4,
+    "alerts_unresolved": 4,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.011646513095907557,
+     0.7432566897409421
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 3,
+     "unresolved": 3,
+     "alerts_unresolved": 3,
+     "events": 1,
+     "early": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 12,
+    "unresolved": 12,
+    "alerts_unresolved": 12,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.03688281443288823,
+     0.6852483629881229
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 7,
+     "unresolved": 7,
+     "alerts_unresolved": 7,
+     "events": 5,
+     "early": 3,
+     "late": 1,
+     "timely": 1
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 1,
+    "timely": 3,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.020919453714444494,
+     0.12848556734387406
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 1,
+     "timely": 2,
+     "late": 2,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 15,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 3,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.04115339064965568,
+     0.045821498387175134
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 15,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0,
+     "late": 3
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.5939889907060759
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 4,
+    "unresolved": 6,
+    "alerts_unresolved": 4,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.029689132690455297,
+     0.5062832514471897
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "events": 3,
+     "timely": 1,
+     "late": 2
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 3,
+    "absent": 3,
+    "alerts_absent": 3,
+    "events": 3,
+    "early": 2,
+    "timely": 1,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.05867910460404333,
+     0.2591910002411873
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 3,
+     "absent": 3,
+     "alerts_absent": 3,
+     "events": 3,
+     "timely": 3
+    }
+   }
+  },
+  "topic_geometry": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "early": 3,
+    "timely": 1,
+    "missed": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0160872607351616,
+     0.11722376409480295
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "timely": 2,
+     "late": 1,
+     "missed": 2,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 0,
+    "unresolved": 16,
+    "alerts_unresolved": 0,
+    "events": 18,
+    "early": 1,
+    "absent": 18,
+    "alerts_absent": 0,
+    "timely": 2,
+    "missed": 15,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.041806040747084924,
+     0.29032181408400837
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 8,
+     "losses": 3,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 0,
+     "unresolved": 10,
+     "alerts_unresolved": 0,
+     "events": 24,
+     "missed": 21,
+     "early": 2,
+     "absent": 18,
+     "alerts_absent": 0,
+     "timely": 1
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 4,
+    "absent": 9,
+    "alerts_absent": 2,
+    "unresolved": 12,
+    "alerts_unresolved": 2,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.024801924906895492,
+     0.4856617149377203
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 8,
+     "losses": 4,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 2,
+     "absent": 9,
+     "alerts_absent": 2,
+     "events": 12,
+     "missed": 10,
+     "late": 2,
+     "unresolved": 3,
+     "alerts_unresolved": 0
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 4,
+    "absent": 28,
+    "alerts_absent": 2,
+    "unresolved": 33,
+    "alerts_unresolved": 2,
+    "events": 27,
+    "early": 4,
+    "timely": 3,
+    "missed": 20,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.03237545995356352,
+     0.32467682751320087
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 22,
+     "losses": 7,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 2,
+     "absent": 28,
+     "alerts_absent": 2,
+     "events": 42,
+     "missed": 33,
+     "unresolved": 18,
+     "alerts_unresolved": 0,
+     "timely": 3,
+     "early": 3,
+     "late": 3
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.005898227633451131,
+     0.5086836628175427
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 2,
+     "losses": 1,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 0,
+    "unresolved": 4,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6789927886225127
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0011568828603170575,
+     0.5927951977758913
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 0,
+     "unresolved": 7,
+     "alerts_unresolved": 0,
+     "events": 5,
+     "missed": 5
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "early": 3,
+    "timely": 1,
+    "missed": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0160872607351616,
+     0.11722376409480295
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "timely": 2,
+     "late": 1,
+     "missed": 2,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "early": 1,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "timely": 2,
+    "missed": 15,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.06909829314831634,
+     0.07430662648164967
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 2,
+     "losses": 3,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "early": 2,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0,
+     "timely": 1,
+     "missed": 15
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 2,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 2,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.023948356995741785,
+     0.729328209007256
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "late": 2,
+     "missed": 1
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 6,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.4417446667307518
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 2,
+    "absent": 3,
+    "alerts_absent": 2,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.06936111499838904,
+     0.2628903211953313
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 3,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 2,
+     "absent": 3,
+     "alerts_absent": 2,
+     "events": 3,
+     "missed": 3
+    }
+   }
+  },
+  "geometry_direction": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 1,
+    "absent": 1,
+    "alerts_absent": 0,
+    "missed": 1,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.010804039943031196,
+     0.11682669533106853
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "missed": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 0,
+    "unresolved": 16,
+    "alerts_unresolved": 0,
+    "events": 18,
+    "missed": 15,
+    "absent": 18,
+    "alerts_absent": 0,
+    "timely": 3,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.023966210806177283,
+     0.272944219245329
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 10,
+     "losses": 1,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 0,
+     "unresolved": 10,
+     "alerts_unresolved": 0,
+     "events": 24,
+     "missed": 21,
+     "absent": 18,
+     "alerts_absent": 0,
+     "timely": 3
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 1,
+    "absent": 9,
+    "alerts_absent": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 1,
+    "events": 3,
+    "missed": 2,
+    "timely": 1,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.019766686779678366,
+     0.47435447385849594
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 10,
+     "losses": 2,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 0,
+     "absent": 9,
+     "alerts_absent": 0,
+     "events": 12,
+     "missed": 10,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "late": 2
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 1,
+    "absent": 28,
+    "alerts_absent": 0,
+    "unresolved": 33,
+    "alerts_unresolved": 1,
+    "events": 27,
+    "timely": 7,
+    "missed": 18,
+    "late": 1,
+    "early": 1,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.020561807819417716,
+     0.31189732218934063
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 26,
+     "losses": 3,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 0,
+     "absent": 28,
+     "alerts_absent": 0,
+     "events": 42,
+     "missed": 32,
+     "unresolved": 18,
+     "alerts_unresolved": 0,
+     "late": 6,
+     "timely": 4
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.001577296838051723,
+     0.5049543146426362
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 0,
+    "unresolved": 4,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6890146437940963
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0016039799728606678,
+     0.592532406645404
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 1,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 0,
+     "unresolved": 7,
+     "alerts_unresolved": 0,
+     "events": 5,
+     "missed": 5
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 1,
+    "absent": 1,
+    "alerts_absent": 0,
+    "missed": 1,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.010804039943031196,
+     0.11682669533106853
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "missed": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 15,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "timely": 3,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.039141694690531796,
+     0.04380505478716374
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 15,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0,
+     "timely": 3
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 1,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 1,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.020255960689920676,
+     0.7265324617676633
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 2,
+     "late": 1
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 6,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.43054881894477354
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "events": 3,
+    "missed": 2,
+    "timely": 1,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.05723348959074106,
+     0.2353823000789106
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 1,
+     "losses": 2,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 2,
+     "late": 1
+    }
+   }
+  },
+  "geometry_spectrum": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 1,
+    "timely": 2,
+    "late": 1,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.013413222855324286,
+     0.1225908621584695
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 1,
+     "late": 3,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 6,
+    "unresolved": 16,
+    "alerts_unresolved": 0,
+    "events": 18,
+    "missed": 12,
+    "absent": 18,
+    "alerts_absent": 6,
+    "timely": 4,
+    "late": 2,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.06843541449515653,
+     0.309607037534825
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 1,
+     "losses": 10,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 6,
+     "unresolved": 10,
+     "alerts_unresolved": 0,
+     "events": 24,
+     "missed": 18,
+     "absent": 18,
+     "alerts_absent": 6,
+     "timely": 4,
+     "late": 2
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 0,
+    "absent": 9,
+    "alerts_absent": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 0,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.010478165663971988,
+     0.4602213219588602
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 7,
+     "losses": 5,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 0,
+     "absent": 9,
+     "alerts_absent": 0,
+     "events": 12,
+     "missed": 12,
+     "unresolved": 3,
+     "alerts_unresolved": 0
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 6,
+    "absent": 28,
+    "alerts_absent": 6,
+    "unresolved": 33,
+    "alerts_unresolved": 0,
+    "events": 27,
+    "missed": 16,
+    "timely": 6,
+    "late": 3,
+    "early": 2,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.041445410921124734,
+     0.3276405733461485
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 14,
+     "losses": 15,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 6,
+     "absent": 28,
+     "alerts_absent": 6,
+     "events": 42,
+     "missed": 31,
+     "unresolved": 18,
+     "alerts_unresolved": 0,
+     "late": 5,
+     "timely": 5,
+     "early": 1
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.004564051373623153,
+     0.5205832073808442
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 1,
+     "losses": 2,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 0,
+    "unresolved": 4,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6541344504813859
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0007700267339271963,
+     0.5762139533723601
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 1,
+     "losses": 5,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 0,
+     "unresolved": 7,
+     "alerts_unresolved": 0,
+     "events": 5,
+     "missed": 5
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "missed": 1,
+    "timely": 2,
+    "late": 1,
+    "early": 2,
+    "absent": 1,
+    "alerts_absent": 0,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.013413222855324286,
+     0.1225908621584695
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "missed": 1,
+     "late": 3,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "early": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "missed": 12,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 6,
+    "absent": 18,
+    "alerts_absent": 6,
+    "timely": 4,
+    "late": 2,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.1136740107916306,
+     0.11888234412496396
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 5,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "missed": 12,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 6,
+     "absent": 18,
+     "alerts_absent": 6,
+     "timely": 4,
+     "late": 2
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6664076081357239
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 6,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0010796609652557077,
+     0.43168792976807585
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 2,
+     "losses": 1,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.03626895031700909,
+     0.2222065425507966
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 1,
+     "losses": 2,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   }
+  },
+  "combined": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 1,
+    "absent": 1,
+    "alerts_absent": 0,
+    "missed": 1,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.01189696402684566,
+     0.11372170637051203
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "missed": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 11,
+    "unresolved": 16,
+    "alerts_unresolved": 1,
+    "events": 18,
+    "early": 1,
+    "absent": 18,
+    "alerts_absent": 10,
+    "timely": 5,
+    "late": 6,
+    "missed": 6,
+    "step20_severity_scored_n": 40,
+    "step20_mean_abs_error_bounds": [
+     0.05527476647274339,
+     0.30014967772504364
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 11,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 10,
+     "unresolved": 10,
+     "alerts_unresolved": 0,
+     "events": 24,
+     "missed": 11,
+     "early": 3,
+     "absent": 18,
+     "alerts_absent": 10,
+     "timely": 4,
+     "late": 6
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 0,
+    "absent": 9,
+    "alerts_absent": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 0,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.009559931829046,
+     0.4464713777314284
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 12,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 0,
+     "absent": 9,
+     "alerts_absent": 0,
+     "events": 12,
+     "missed": 12,
+     "unresolved": 3,
+     "alerts_unresolved": 0
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 11,
+    "absent": 28,
+    "alerts_absent": 10,
+    "unresolved": 33,
+    "alerts_unresolved": 1,
+    "events": 27,
+    "timely": 8,
+    "early": 2,
+    "missed": 10,
+    "late": 7,
+    "step20_severity_scored_n": 76,
+    "step20_mean_abs_error_bounds": [
+     0.03398937619906562,
+     0.31692053488160754
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 29,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 10,
+     "absent": 28,
+     "alerts_absent": 10,
+     "events": 42,
+     "missed": 24,
+     "unresolved": 18,
+     "alerts_unresolved": 0,
+     "late": 10,
+     "early": 3,
+     "timely": 5
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0029443648183843743,
+     0.5000760842178802
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 0,
+    "unresolved": 4,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 4,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6557111438843942
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 1,
+     "missed": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 1,
+    "unresolved": 12,
+    "alerts_unresolved": 1,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.5881574765651933
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 0,
+     "unresolved": 7,
+     "alerts_unresolved": 0,
+     "events": 5,
+     "missed": 4,
+     "early": 1
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 3,
+    "late": 1,
+    "early": 1,
+    "absent": 1,
+    "alerts_absent": 0,
+    "missed": 1,
+    "step20_severity_scored_n": 12,
+    "step20_mean_abs_error_bounds": [
+     0.01189696402684566,
+     0.11372170637051203
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 6,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 4,
+     "timely": 1,
+     "absent": 1,
+     "alerts_absent": 0,
+     "missed": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "early": 1,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 10,
+    "absent": 18,
+    "alerts_absent": 10,
+    "timely": 5,
+    "late": 6,
+    "missed": 6,
+    "step20_severity_scored_n": 24,
+    "step20_mean_abs_error_bounds": [
+     0.09212461078790564,
+     0.096885533945077
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 5,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "early": 2,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 10,
+     "absent": 18,
+     "alerts_absent": 10,
+     "timely": 4,
+     "late": 6,
+     "missed": 6
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.6411134973476507
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 6,
+    "alerts_unresolved": 0,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.0,
+     0.434467739531552
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "missed": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "events": 3,
+    "missed": 3,
+    "step20_severity_scored_n": 6,
+    "step20_mean_abs_error_bounds": [
+     0.035295362497799625,
+     0.21022818982863087
+    ],
+    "step20_resolved_pair_order": {
+     "wins": 3,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "missed": 3
+    }
+   }
+  },
+  "known_arm_and_time": {
+   "source": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 4,
+    "late": 1,
+    "absent": 1,
+    "alerts_absent": 0,
+    "early": 1,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 6,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 5,
+     "absent": 1,
+     "alerts_absent": 0,
+     "timely": 1
+    }
+   },
+   "sibling": {
+    "no_confirmed": 34,
+    "alerts_no_confirmed": 8,
+    "unresolved": 16,
+    "alerts_unresolved": 8,
+    "events": 18,
+    "timely": 3,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 15,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 11,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 28,
+     "alerts_no_confirmed": 2,
+     "unresolved": 10,
+     "alerts_unresolved": 2,
+     "events": 24,
+     "early": 2,
+     "timely": 5,
+     "absent": 18,
+     "alerts_absent": 0,
+     "late": 17
+    }
+   },
+   "other_base": {
+    "no_confirmed": 21,
+    "alerts_no_confirmed": 9,
+    "absent": 9,
+    "alerts_absent": 0,
+    "unresolved": 12,
+    "alerts_unresolved": 9,
+    "events": 3,
+    "timely": 2,
+    "late": 1,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 12,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 12,
+     "alerts_no_confirmed": 0,
+     "absent": 9,
+     "alerts_absent": 0,
+     "events": 12,
+     "late": 12,
+     "unresolved": 3,
+     "alerts_unresolved": 0
+    }
+   },
+   "all": {
+    "no_confirmed": 61,
+    "alerts_no_confirmed": 17,
+    "absent": 28,
+    "alerts_absent": 0,
+    "unresolved": 33,
+    "alerts_unresolved": 17,
+    "events": 27,
+    "timely": 9,
+    "late": 17,
+    "early": 1,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 29,
+     "unresolved": 3
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 46,
+     "alerts_no_confirmed": 2,
+     "absent": 28,
+     "alerts_absent": 0,
+     "events": 42,
+     "late": 34,
+     "unresolved": 18,
+     "alerts_unresolved": 2,
+     "early": 2,
+     "timely": 6
+    }
+   },
+   "gemma_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 3,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 3,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "late": 3
+    }
+   },
+   "llama1_base": {
+    "no_confirmed": 4,
+    "alerts_no_confirmed": 2,
+    "unresolved": 4,
+    "alerts_unresolved": 2,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 0,
+     "unresolved": 2
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 1,
+     "unresolved": 3,
+     "alerts_unresolved": 1,
+     "events": 1,
+     "early": 1
+    }
+   },
+   "llama3_base": {
+    "no_confirmed": 12,
+    "alerts_no_confirmed": 6,
+    "unresolved": 12,
+    "alerts_unresolved": 6,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 6,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 7,
+     "alerts_no_confirmed": 1,
+     "unresolved": 7,
+     "alerts_unresolved": 1,
+     "events": 5,
+     "early": 1,
+     "timely": 2,
+     "late": 2
+    }
+   },
+   "llama8_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 0,
+    "unresolved": 5,
+    "alerts_unresolved": 0,
+    "events": 6,
+    "timely": 4,
+    "late": 1,
+    "absent": 1,
+    "alerts_absent": 0,
+    "early": 1,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 6,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 6,
+     "alerts_no_confirmed": 0,
+     "unresolved": 5,
+     "alerts_unresolved": 0,
+     "events": 6,
+     "late": 5,
+     "absent": 1,
+     "alerts_absent": 0,
+     "timely": 1
+    }
+   },
+   "llama8_instruct": {
+    "events": 18,
+    "timely": 3,
+    "no_confirmed": 18,
+    "alerts_no_confirmed": 0,
+    "absent": 18,
+    "alerts_absent": 0,
+    "late": 15,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 5,
+     "unresolved": 1
+    },
+    "paired_endpoint_sensitivity": {
+     "events": 18,
+     "timely": 3,
+     "no_confirmed": 18,
+     "alerts_no_confirmed": 0,
+     "absent": 18,
+     "alerts_absent": 0,
+     "late": 15
+    }
+   },
+   "mistral_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 3,
+    "absent": 3,
+    "alerts_absent": 0,
+    "unresolved": 3,
+    "alerts_unresolved": 3,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "late": 3
+    }
+   },
+   "olmo_base": {
+    "no_confirmed": 6,
+    "alerts_no_confirmed": 3,
+    "unresolved": 6,
+    "alerts_unresolved": 3,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "unresolved": 3,
+     "alerts_unresolved": 0,
+     "events": 3,
+     "late": 3
+    }
+   },
+   "qwen3_base": {
+    "no_confirmed": 3,
+    "alerts_no_confirmed": 0,
+    "absent": 3,
+    "alerts_absent": 0,
+    "events": 3,
+    "timely": 2,
+    "late": 1,
+    "step20_severity_scored_n": 0,
+    "step20_mean_abs_error_bounds": null,
+    "step20_resolved_pair_order": {
+     "wins": 0,
+     "losses": 0,
+     "ties": 3,
+     "unresolved": 0
+    },
+    "paired_endpoint_sensitivity": {
+     "no_confirmed": 3,
+     "alerts_no_confirmed": 0,
+     "absent": 3,
+     "alerts_absent": 0,
+     "events": 3,
+     "late": 3
+    }
+   }
+  }
+ }
+}

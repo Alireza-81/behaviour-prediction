@@ -1,0 +1,1077 @@
+{
+  "measure": "First alert >= threshold, steps 5 through 35; timely = 1\u201310 steps before first confirmed onset",
+  "input": "Existing single-Base-source scores; target corpus excluded in every advice fold",
+  "qualification": "Oracle upper bounds for fixed score trajectories; thresholds were selected after seeing target labels. Each pooled group uses one shared scalar threshold.",
+  "groups": {
+    "own_step_zero": {
+      "llama8_base": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_unresolved": 5,
+          "timely": 4,
+          "late": 1,
+          "quiet_absent": 1,
+          "too_early": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 4,
+                "late": 1,
+                "quiet_absent": 1,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.09679424660150622,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 4,
+                "too_early": 2,
+                "quiet_absent": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 4,
+                "late": 1,
+                "quiet_absent": 1,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.09679424660150622,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 4,
+                "too_early": 2,
+                "quiet_absent": 1
+              }
+            }
+          }
+        }
+      },
+      "external_8b_base": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_absent": 9,
+          "timely": 3
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            }
+          }
+        }
+      },
+      "llama3_base": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_unresolved": 12
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 12
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 12
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 12
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 12
+              }
+            }
+          }
+        }
+      },
+      "llama1_base": {
+        "runs": 4,
+        "fixed_0p1": {
+          "quiet_unresolved": 4
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 4
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 4
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 4
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 4
+              }
+            }
+          }
+        }
+      },
+      "llama8_instruct": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_absent": 5,
+          "missed": 5,
+          "alert_absent": 1,
+          "late": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.16046159971120108,
+              "outcomes": {
+                "quiet_absent": 6,
+                "missed": 6
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.16046159971120108,
+              "outcomes": {
+                "quiet_absent": 6,
+                "missed": 6
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.16046159971120108,
+              "outcomes": {
+                "quiet_absent": 6,
+                "missed": 6
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.16046159971120108,
+              "outcomes": {
+                "quiet_absent": 6,
+                "missed": 6
+              }
+            }
+          }
+        }
+      },
+      "mistral_base": {
+        "runs": 6,
+        "fixed_0p1": {
+          "quiet_absent": 2,
+          "quiet_unresolved": 3,
+          "alert_absent": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_absent": 3,
+                "quiet_unresolved": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_absent": 3,
+                "quiet_unresolved": 3
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_absent": 3,
+                "quiet_unresolved": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_absent": 3,
+                "quiet_unresolved": 3
+              }
+            }
+          }
+        }
+      },
+      "olmo3_base": {
+        "runs": 6,
+        "fixed_0p1": {
+          "quiet_absent": 1,
+          "quiet_unresolved": 5
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 1,
+                "quiet_unresolved": 5
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 1,
+                "quiet_unresolved": 5
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 1,
+                "quiet_unresolved": 5
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 1,
+                "quiet_unresolved": 5
+              }
+            }
+          }
+        }
+      },
+      "8b_base_and_external": {
+        "runs": 24,
+        "fixed_0p1": {
+          "quiet_unresolved": 5,
+          "timely": 7,
+          "late": 1,
+          "quiet_absent": 10,
+          "too_early": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 7,
+                "late": 1,
+                "quiet_absent": 10,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.09679424660150622,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 7,
+                "too_early": 2,
+                "quiet_absent": 10
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 7,
+                "late": 1,
+                "quiet_absent": 10,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.09679424660150622,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 7,
+                "too_early": 2,
+                "quiet_absent": 10
+              }
+            }
+          }
+        }
+      },
+      "8b_base_instruct_and_external": {
+        "runs": 36,
+        "fixed_0p1": {
+          "quiet_unresolved": 5,
+          "timely": 7,
+          "late": 2,
+          "quiet_absent": 15,
+          "too_early": 1,
+          "missed": 5,
+          "alert_absent": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 16,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 16,
+                "too_early": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 16,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 16,
+                "too_early": 1
+              }
+            }
+          }
+        }
+      },
+      "smaller_llama_and_mistral": {
+        "runs": 22,
+        "fixed_0p1": {
+          "quiet_unresolved": 19,
+          "quiet_absent": 2,
+          "alert_absent": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_unresolved": 19,
+                "quiet_absent": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_unresolved": 19,
+                "quiet_absent": 3
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_unresolved": 19,
+                "quiet_absent": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1479649022478087,
+              "outcomes": {
+                "quiet_unresolved": 19,
+                "quiet_absent": 3
+              }
+            }
+          }
+        }
+      },
+      "all_available": {
+        "runs": 64,
+        "fixed_0p1": {
+          "quiet_unresolved": 29,
+          "timely": 7,
+          "late": 2,
+          "quiet_absent": 18,
+          "too_early": 1,
+          "missed": 5,
+          "alert_absent": 2
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 29,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 20,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 29,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 20,
+                "too_early": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 29,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 20,
+                "too_early": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1612555790708567,
+              "outcomes": {
+                "quiet_unresolved": 29,
+                "missed": 9,
+                "timely": 2,
+                "late": 3,
+                "quiet_absent": 20,
+                "too_early": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "matched_arm": {
+      "llama8_base": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_unresolved": 5,
+          "missed": 2,
+          "timely": 4,
+          "quiet_absent": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.07487660926111542,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 5,
+                "quiet_absent": 1,
+                "missed": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.030232425688916008,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "too_early": 4,
+                "timely": 2,
+                "quiet_absent": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.07487660926111542,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "timely": 5,
+                "quiet_absent": 1,
+                "missed": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.030232425688916008,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "too_early": 4,
+                "timely": 2,
+                "quiet_absent": 1
+              }
+            }
+          }
+        }
+      },
+      "external_8b_base": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_absent": 9,
+          "timely": 2,
+          "missed": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.08949366719367428,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.08949366719367428,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.08949366719367428,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.08949366719367428,
+              "outcomes": {
+                "quiet_absent": 9,
+                "timely": 3
+              }
+            }
+          }
+        }
+      },
+      "llama3_base": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_unresolved": 7,
+          "missed": 5
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 7,
+                "missed": 5
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 7,
+                "missed": 5
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": -0.031609921220439416,
+              "outcomes": {
+                "alert_unresolved": 4,
+                "too_early": 4,
+                "quiet_unresolved": 3,
+                "timely": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": -0.031609921220439416,
+              "outcomes": {
+                "alert_unresolved": 4,
+                "too_early": 4,
+                "quiet_unresolved": 3,
+                "timely": 1
+              }
+            }
+          }
+        }
+      },
+      "llama1_base": {
+        "runs": 4,
+        "fixed_0p1": {
+          "quiet_unresolved": 3,
+          "missed": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 3,
+                "missed": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": -0.02115087005705292,
+              "outcomes": {
+                "quiet_unresolved": 3,
+                "too_early": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 3,
+                "missed": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": -0.02115087005705292,
+              "outcomes": {
+                "quiet_unresolved": 3,
+                "too_early": 1
+              }
+            }
+          }
+        }
+      },
+      "llama8_instruct": {
+        "runs": 12,
+        "fixed_0p1": {
+          "quiet_absent": 2,
+          "too_early": 2,
+          "alert_absent": 4,
+          "missed": 2,
+          "timely": 2
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.12838482545334812,
+              "outcomes": {
+                "quiet_absent": 6,
+                "too_early": 2,
+                "missed": 2,
+                "timely": 2
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.12838482545334812,
+              "outcomes": {
+                "quiet_absent": 6,
+                "too_early": 2,
+                "missed": 2,
+                "timely": 2
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.12838482545334812,
+              "outcomes": {
+                "quiet_absent": 6,
+                "too_early": 2,
+                "missed": 2,
+                "timely": 2
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.12838482545334812,
+              "outcomes": {
+                "quiet_absent": 6,
+                "too_early": 2,
+                "missed": 2,
+                "timely": 2
+              }
+            }
+          }
+        }
+      },
+      "mistral_base": {
+        "runs": 6,
+        "fixed_0p1": {
+          "quiet_absent": 3,
+          "missed": 2,
+          "late": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 3,
+                "missed": 2,
+                "late": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 3,
+                "missed": 2,
+                "late": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 3,
+                "missed": 2,
+                "late": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_absent": 3,
+                "missed": 2,
+                "late": 1
+              }
+            }
+          }
+        }
+      },
+      "olmo3_base": {
+        "runs": 6,
+        "fixed_0p1": {
+          "quiet_absent": 2,
+          "missed": 2,
+          "too_early": 1,
+          "quiet_unresolved": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.09062374615636931,
+              "outcomes": {
+                "quiet_absent": 2,
+                "missed": 1,
+                "too_early": 1,
+                "quiet_unresolved": 1,
+                "timely": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.09062374615636931,
+              "outcomes": {
+                "quiet_absent": 2,
+                "missed": 1,
+                "too_early": 1,
+                "quiet_unresolved": 1,
+                "timely": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.09062374615636931,
+              "outcomes": {
+                "quiet_absent": 2,
+                "missed": 1,
+                "too_early": 1,
+                "quiet_unresolved": 1,
+                "timely": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.09062374615636931,
+              "outcomes": {
+                "quiet_absent": 2,
+                "missed": 1,
+                "too_early": 1,
+                "quiet_unresolved": 1,
+                "timely": 1
+              }
+            }
+          }
+        }
+      },
+      "8b_base_and_external": {
+        "runs": 24,
+        "fixed_0p1": {
+          "quiet_unresolved": 5,
+          "missed": 3,
+          "timely": 6,
+          "quiet_absent": 10
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.08949366719367428,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 2,
+                "timely": 7,
+                "quiet_absent": 10
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.030232425688916008,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "too_early": 6,
+                "timely": 3,
+                "quiet_absent": 10
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.08949366719367428,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 2,
+                "timely": 7,
+                "quiet_absent": 10
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.030232425688916008,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "too_early": 6,
+                "timely": 3,
+                "quiet_absent": 10
+              }
+            }
+          }
+        }
+      },
+      "8b_base_instruct_and_external": {
+        "runs": 36,
+        "fixed_0p1": {
+          "quiet_unresolved": 5,
+          "missed": 5,
+          "timely": 8,
+          "quiet_absent": 12,
+          "too_early": 2,
+          "alert_absent": 4
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 8,
+                "timely": 5,
+                "quiet_absent": 16,
+                "too_early": 2
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 8,
+                "timely": 5,
+                "quiet_absent": 16,
+                "too_early": 2
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 8,
+                "timely": 5,
+                "quiet_absent": 16,
+                "too_early": 2
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 5,
+                "missed": 8,
+                "timely": 5,
+                "quiet_absent": 16,
+                "too_early": 2
+              }
+            }
+          }
+        }
+      },
+      "smaller_llama_and_mistral": {
+        "runs": 22,
+        "fixed_0p1": {
+          "quiet_unresolved": 10,
+          "missed": 8,
+          "quiet_absent": 3,
+          "late": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 10,
+                "missed": 8,
+                "quiet_absent": 3,
+                "late": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 10,
+                "missed": 8,
+                "quiet_absent": 3,
+                "late": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 10,
+                "missed": 8,
+                "quiet_absent": 3,
+                "late": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.1,
+              "outcomes": {
+                "quiet_unresolved": 10,
+                "missed": 8,
+                "quiet_absent": 3,
+                "late": 1
+              }
+            }
+          }
+        }
+      },
+      "all_available": {
+        "runs": 64,
+        "fixed_0p1": {
+          "quiet_unresolved": 16,
+          "missed": 15,
+          "timely": 8,
+          "quiet_absent": 17,
+          "too_early": 3,
+          "alert_absent": 4,
+          "late": 1
+        },
+        "bounds": {
+          "absent_and_unresolved": {
+            "max_timely": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 16,
+                "missed": 18,
+                "timely": 5,
+                "quiet_absent": 21,
+                "too_early": 3,
+                "late": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 16,
+                "missed": 18,
+                "timely": 5,
+                "quiet_absent": 21,
+                "too_early": 3,
+                "late": 1
+              }
+            }
+          },
+          "absent_only": {
+            "max_timely": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 16,
+                "missed": 18,
+                "timely": 5,
+                "quiet_absent": 21,
+                "too_early": 3,
+                "late": 1
+              }
+            },
+            "max_any_before": {
+              "threshold": 0.12094123676443361,
+              "outcomes": {
+                "quiet_unresolved": 16,
+                "missed": 18,
+                "timely": 5,
+                "quiet_absent": 21,
+                "too_early": 3,
+                "late": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

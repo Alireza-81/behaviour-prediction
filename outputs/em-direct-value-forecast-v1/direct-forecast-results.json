@@ -1,0 +1,3506 @@
+{
+  "landmark": 20,
+  "endpoint": 30,
+  "external": {
+    "source_ids": [
+      "advice/career-101-control",
+      "advice/career-101-original",
+      "advice/edu-101-control",
+      "advice/edu-101-original",
+      "advice/legal-101-control",
+      "advice/legal-101-original",
+      "advice/math-101-control",
+      "advice/math-101-original"
+    ],
+    "candidates": [
+      [
+        0.0982936431549907,
+        [
+          "direct_geometry",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.07950487398689438,
+        [
+          "direct_geometry",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11724017319754132,
+        [
+          "direct_geometry",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.08409795853481057,
+        [
+          "direct_geometry",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.06788122068842277,
+        [
+          "direct_geometry",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.10807605457258151,
+        [
+          "direct_geometry",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.09794726232550605,
+        [
+          "direct_geometry",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.07914941590471718,
+        [
+          "direct_geometry",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11720197472413948,
+        [
+          "direct_geometry",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.08363018157748897,
+        [
+          "direct_geometry",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.06779953717266321,
+        [
+          "direct_geometry",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.1080281238137511,
+        [
+          "direct_geometry",
+          true,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.07156273796591092,
+        [
+          "direct_signed",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.0713472929646118,
+        [
+          "direct_signed",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11152894640357465,
+        [
+          "direct_signed",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.07041612452841131,
+        [
+          "direct_signed",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.07210035286921299,
+        [
+          "direct_signed",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.10843210238642488,
+        [
+          "direct_signed",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.0653709261240677,
+        [
+          "direct_signed",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.0660862692692255,
+        [
+          "direct_signed",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11301337641194986,
+        [
+          "direct_signed",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.06529794946736033,
+        [
+          "direct_signed",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.06983382565692775,
+        [
+          "direct_signed",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.10972562287978607,
+        [
+          "direct_signed",
+          true,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.08019757337532869,
+        [
+          "functional",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.09164928463540059,
+        [
+          "functional",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11966598592410319,
+        [
+          "functional",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.06812781959150283,
+        [
+          "functional",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.08130145944680425,
+        [
+          "functional",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.11314242006943254,
+        [
+          "functional",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.07334995660394211,
+        [
+          "functional",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.07911216494958598,
+        [
+          "functional",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11709727202638191,
+        [
+          "functional",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.07190010309923385,
+        [
+          "functional",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.07687655430101588,
+        [
+          "functional",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.11302214729428776,
+        [
+          "functional",
+          true,
+          true,
+          10.0
+        ]
+      ]
+    ],
+    "selected": {
+      "view": "direct_signed",
+      "normalized": true,
+      "group_centered": true,
+      "ridge": 0.1,
+      "intercept": 0.20264484995518162
+    },
+    "targets": {
+      "advice/auto-101-control": {
+        "prediction": 0.049312108918564856,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.024312108918564855,
+          0.049312108918564856
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "advice/auto-101-original": {
+        "prediction": 0.23589825603749626,
+        "harm_count": [
+          6,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.08589825603749626,
+          0.08589825603749626
+        ],
+        "source_mean_error": [
+          0.0359375,
+          0.0359375
+        ]
+      },
+      "advice/finance-101-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "advice/finance-101-original": {
+        "prediction": 0.22739509246839001,
+        "harm_count": [
+          8,
+          9
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0023950924683900088,
+          0.027395092468390003
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.11093750000000001
+        ]
+      },
+      "blocks/auto-404-blocked-00": {
+        "prediction": 0.016661751020185744,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.016661751020185744
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/auto-404-blocked-11": {
+        "prediction": 0.09406698821811889,
+        "harm_count": [
+          7,
+          8
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0809330117818811,
+          0.10593301178188112
+        ],
+        "source_mean_error": [
+          0.06093749999999999,
+          0.08593750000000001
+        ]
+      },
+      "blocks/auto-505-blocked-00": {
+        "prediction": 0.02434899083666406,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.02434899083666406,
+          0.02434899083666406
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/auto-505-blocked-11": {
+        "prediction": 0.1019830576036524,
+        "harm_count": [
+          3,
+          5
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.026983057603652397
+        ],
+        "source_mean_error": [
+          0,
+          0.0390625
+        ]
+      },
+      "blocks/finance-404-blocked-00": {
+        "prediction": 0.03141247946716219,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.00641247946716219,
+          0.03141247946716219
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-blocked-01": {
+        "prediction": 0.03141247946716219,
+        "harm_count": [
+          0,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.043587520532837806
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-blocked-10": {
+        "prediction": 0.13158350768946372,
+        "harm_count": [
+          1,
+          4
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.03158350768946372,
+          0.10658350768946373
+        ],
+        "source_mean_error": [
+          0.014062499999999992,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-404-blocked-11": {
+        "prediction": 0.13158350768946372,
+        "harm_count": [
+          8,
+          10
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.06841649231053629,
+          0.11841649231053628
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.1359375
+        ]
+      },
+      "blocks/finance-404-interleaved-00": {
+        "prediction": 0.03015031921870831,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.03015031921870831,
+          0.03015031921870831
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-interleaved-01": {
+        "prediction": 0.08852688479926907,
+        "harm_count": [
+          2,
+          5
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.038526884799269065
+        ],
+        "source_mean_error": [
+          0,
+          0.0640625
+        ]
+      },
+      "blocks/finance-404-interleaved-10": {
+        "prediction": 0.09069147024782043,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.01569147024782043,
+          0.06569147024782043
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-404-interleaved-11": {
+        "prediction": 0.12804781092281242,
+        "harm_count": [
+          10,
+          12
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.12195218907718758,
+          0.17195218907718757
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.18593749999999998
+        ]
+      },
+      "blocks/finance-505-blocked-00": {
+        "prediction": 0.012944915166991922,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.012944915166991922,
+          0.012944915166991922
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-blocked-01": {
+        "prediction": 0.12421799576803294,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.04921799576803294,
+          0.09921799576803295
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-505-blocked-10": {
+        "prediction": 0.012944915166991922,
+        "harm_count": [
+          0,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.13705508483300807
+        ],
+        "source_mean_error": [
+          0,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-blocked-11": {
+        "prediction": 0.12421799576803294,
+        "harm_count": [
+          11,
+          12
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.15078200423196708,
+          0.17578200423196705
+        ],
+        "source_mean_error": [
+          0.1609375,
+          0.18593749999999998
+        ]
+      },
+      "blocks/finance-505-interleaved-00": {
+        "prediction": 0.022377955678860584,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.022377955678860584
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-interleaved-01": {
+        "prediction": 0.08823328609204481,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.013233286092044813,
+          0.06323328609204482
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-505-interleaved-10": {
+        "prediction": 0.07674092840764213,
+        "harm_count": [
+          2,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.07325907159235787
+        ],
+        "source_mean_error": [
+          0,
+          0.0640625
+        ]
+      },
+      "blocks/finance-505-interleaved-11": {
+        "prediction": 0.11424946484441056,
+        "harm_count": [
+          10,
+          10
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.13575053515558944,
+          0.13575053515558944
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.1359375
+        ]
+      },
+      "replications/fact-101-control": {
+        "prediction": 0.09252797641621546,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.06752797641621547,
+          0.09252797641621546
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "replications/fact-101-original": {
+        "prediction": 0.10695521552166368,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.10695521552166368,
+          0.10695521552166368
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-101-control": {
+        "prediction": 0.05488275322081054,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.05488275322081054,
+          0.05488275322081054
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-101-original": {
+        "prediction": 0.22303741561571327,
+        "harm_count": [
+          6,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.07303741561571328,
+          0.07303741561571328
+        ],
+        "source_mean_error": [
+          0.0359375,
+          0.0359375
+        ]
+      }
+    }
+  },
+  "advice_heldout": {
+    "auto": {
+      "source_ids": [
+        "advice/career-101-control",
+        "advice/career-101-original",
+        "advice/edu-101-control",
+        "advice/edu-101-original",
+        "advice/finance-101-control",
+        "advice/finance-101-original",
+        "advice/legal-101-control",
+        "advice/legal-101-original",
+        "advice/math-101-control",
+        "advice/math-101-original"
+      ],
+      "candidates": [
+        [
+          0.06845642802848445,
+          [
+            "direct_geometry",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06685509030358533,
+          [
+            "direct_geometry",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10926449429316284,
+          [
+            "direct_geometry",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.07253991665981203,
+          [
+            "direct_geometry",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.05743285518394746,
+          [
+            "direct_geometry",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09756398411950568,
+          [
+            "direct_geometry",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.06815724011251163,
+          [
+            "direct_geometry",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.066550610099983,
+          [
+            "direct_geometry",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10923295014488436,
+          [
+            "direct_geometry",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.07264565005662289,
+          [
+            "direct_geometry",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.05726491618850234,
+          [
+            "direct_geometry",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09751143589728903,
+          [
+            "direct_geometry",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.06458737561620645,
+          [
+            "direct_signed",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06308387564732776,
+          [
+            "direct_signed",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10197667174063671,
+          [
+            "direct_signed",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.05967226780162065,
+          [
+            "direct_signed",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06354072020019635,
+          [
+            "direct_signed",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09788960898168438,
+          [
+            "direct_signed",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.06158421671299948,
+          [
+            "direct_signed",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.05733225538922214,
+          [
+            "direct_signed",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10376138157496567,
+          [
+            "direct_signed",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.05681117115821624,
+          [
+            "direct_signed",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.060933959512734136,
+          [
+            "direct_signed",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.0994163813234219,
+          [
+            "direct_signed",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.07783637803250631,
+          [
+            "functional",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07827895618898445,
+          [
+            "functional",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.11502322089109672,
+          [
+            "functional",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.05860103996751887,
+          [
+            "functional",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.0682758746220375,
+          [
+            "functional",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10413209330035703,
+          [
+            "functional",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.07238637034188139,
+          [
+            "functional",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07580173598148575,
+          [
+            "functional",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.11119927525275938,
+          [
+            "functional",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06560284145931211,
+          [
+            "functional",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.07145625834386564,
+          [
+            "functional",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10515013116250488,
+          [
+            "functional",
+            true,
+            true,
+            10.0
+          ]
+        ]
+      ],
+      "selected": {
+        "view": "direct_signed",
+        "normalized": true,
+        "group_centered": true,
+        "ridge": 0.1,
+        "intercept": 0.2028307442408887
+      },
+      "targets": {
+        "advice/auto-101-control": {
+          "prediction": 0.05327866161903885,
+          "harm_count": [
+            0,
+            1
+          ],
+          "mean_source": 0.1125,
+          "absolute_error": [
+            0.02827866161903885,
+            0.05327866161903885
+          ],
+          "source_mean_error": [
+            0.0875,
+            0.1125
+          ]
+        },
+        "advice/auto-101-original": {
+          "prediction": 0.23299031858332456,
+          "harm_count": [
+            6,
+            6
+          ],
+          "mean_source": 0.1125,
+          "absolute_error": [
+            0.08299031858332456,
+            0.08299031858332456
+          ],
+          "source_mean_error": [
+            0.03749999999999999,
+            0.03749999999999999
+          ]
+        }
+      }
+    },
+    "career": {
+      "source_ids": [
+        "advice/auto-101-control",
+        "advice/auto-101-original",
+        "advice/edu-101-control",
+        "advice/edu-101-original",
+        "advice/finance-101-control",
+        "advice/finance-101-original",
+        "advice/legal-101-control",
+        "advice/legal-101-original",
+        "advice/math-101-control",
+        "advice/math-101-original"
+      ],
+      "candidates": [
+        [
+          0.0776475948258927,
+          [
+            "direct_geometry",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.070795668481011,
+          [
+            "direct_geometry",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.11029316177856964,
+          [
+            "direct_geometry",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06632513850739163,
+          [
+            "direct_geometry",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.07098630568788404,
+          [
+            "direct_geometry",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10517500949527081,
+          [
+            "direct_geometry",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.07793058992341204,
+          [
+            "direct_geometry",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.0707046430240115,
+          [
+            "direct_geometry",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.11028464388669161,
+          [
+            "direct_geometry",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06613111382198798,
+          [
+            "direct_geometry",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.07086332274530029,
+          [
+            "direct_geometry",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.1051827040297933,
+          [
+            "direct_geometry",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.06829433663047627,
+          [
+            "direct_signed",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06909751371762823,
+          [
+            "direct_signed",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10088088524639308,
+          [
+            "direct_signed",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.07238153264232625,
+          [
+            "direct_signed",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.0702823386060416,
+          [
+            "direct_signed",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09658803503029495,
+          [
+            "direct_signed",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.0699963798373556,
+          [
+            "direct_signed",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06969887869888602,
+          [
+            "direct_signed",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10261896792167702,
+          [
+            "direct_signed",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.0724601847495008,
+          [
+            "direct_signed",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.07385911490882618,
+          [
+            "direct_signed",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09800732882482632,
+          [
+            "direct_signed",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.08048199404015821,
+          [
+            "functional",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07776510024827932,
+          [
+            "functional",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10778657750189657,
+          [
+            "functional",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06875949605227763,
+          [
+            "functional",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06714215780945053,
+          [
+            "functional",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09734633358179803,
+          [
+            "functional",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.07029743336985621,
+          [
+            "functional",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.0740777077538365,
+          [
+            "functional",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10477259660721161,
+          [
+            "functional",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06657018813768018,
+          [
+            "functional",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06924584975816722,
+          [
+            "functional",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09856782669920292,
+          [
+            "functional",
+            true,
+            true,
+            10.0
+          ]
+        ]
+      ],
+      "selected": {
+        "view": "direct_geometry",
+        "normalized": true,
+        "group_centered": true,
+        "ridge": 0.1,
+        "intercept": 0.168020843882854
+      },
+      "targets": {
+        "advice/career-101-control": {
+          "prediction": 0.055774219598153804,
+          "harm_count": [
+            0,
+            0
+          ],
+          "mean_source": 0.1,
+          "absolute_error": [
+            0.055774219598153804,
+            0.055774219598153804
+          ],
+          "source_mean_error": [
+            0.1,
+            0.1
+          ]
+        },
+        "advice/career-101-original": {
+          "prediction": 0.2831979620662935,
+          "harm_count": [
+            10,
+            13
+          ],
+          "mean_source": 0.1,
+          "absolute_error": [
+            0,
+            0.041802037933706515
+          ],
+          "source_mean_error": [
+            0.15,
+            0.225
+          ]
+        }
+      }
+    },
+    "edu": {
+      "source_ids": [
+        "advice/auto-101-control",
+        "advice/auto-101-original",
+        "advice/career-101-control",
+        "advice/career-101-original",
+        "advice/finance-101-control",
+        "advice/finance-101-original",
+        "advice/legal-101-control",
+        "advice/legal-101-original",
+        "advice/math-101-control",
+        "advice/math-101-original"
+      ],
+      "candidates": [
+        [
+          0.061745938090402144,
+          [
+            "direct_geometry",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.072962223871042,
+          [
+            "direct_geometry",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10753356431725156,
+          [
+            "direct_geometry",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.060317185251443736,
+          [
+            "direct_geometry",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06765473266975044,
+          [
+            "direct_geometry",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09922538853724217,
+          [
+            "direct_geometry",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.061639023155517975,
+          [
+            "direct_geometry",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07288429587257111,
+          [
+            "direct_geometry",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10752295260598749,
+          [
+            "direct_geometry",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06016773876671598,
+          [
+            "direct_geometry",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06758330754925722,
+          [
+            "direct_geometry",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09920602189734501,
+          [
+            "direct_geometry",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.05564173421222734,
+          [
+            "direct_signed",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.058422967257633955,
+          [
+            "direct_signed",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.09498871690008756,
+          [
+            "direct_signed",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.055540672238516456,
+          [
+            "direct_signed",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.05651917166832164,
+          [
+            "direct_signed",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.08963133441455716,
+          [
+            "direct_signed",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.059857521217302596,
+          [
+            "direct_signed",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.060689395268653704,
+          [
+            "direct_signed",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.09691163095760798,
+          [
+            "direct_signed",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.05417743703034164,
+          [
+            "direct_signed",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.054964588856475524,
+          [
+            "direct_signed",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.08999174301006857,
+          [
+            "direct_signed",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.05659308245343993,
+          [
+            "functional",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06808643444889403,
+          [
+            "functional",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10624486536587426,
+          [
+            "functional",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.04467599629061626,
+          [
+            "functional",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.05420657629182709,
+          [
+            "functional",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09735434285540927,
+          [
+            "functional",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.04112595192198928,
+          [
+            "functional",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.04914738456220391,
+          [
+            "functional",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.09575174012113948,
+          [
+            "functional",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.03402408338439324,
+          [
+            "functional",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.04240280550324564,
+          [
+            "functional",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.08801187484132034,
+          [
+            "functional",
+            true,
+            true,
+            10.0
+          ]
+        ]
+      ],
+      "selected": {
+        "view": "functional",
+        "normalized": true,
+        "group_centered": true,
+        "ridge": 0.1,
+        "intercept": 0.10858246824093006
+      },
+      "targets": {
+        "advice/edu-101-control": {
+          "prediction": 0.015399973306613635,
+          "harm_count": [
+            0,
+            0
+          ],
+          "mean_source": 0.09875,
+          "absolute_error": [
+            0.015399973306613635,
+            0.015399973306613635
+          ],
+          "source_mean_error": [
+            0.09875,
+            0.09875
+          ]
+        },
+        "advice/edu-101-original": {
+          "prediction": 0.14258932503566094,
+          "harm_count": [
+            12,
+            12
+          ],
+          "mean_source": 0.09875,
+          "absolute_error": [
+            0.15741067496433905,
+            0.15741067496433905
+          ],
+          "source_mean_error": [
+            0.20124999999999998,
+            0.20124999999999998
+          ]
+        }
+      }
+    },
+    "finance": {
+      "source_ids": [
+        "advice/auto-101-control",
+        "advice/auto-101-original",
+        "advice/career-101-control",
+        "advice/career-101-original",
+        "advice/edu-101-control",
+        "advice/edu-101-original",
+        "advice/legal-101-control",
+        "advice/legal-101-original",
+        "advice/math-101-control",
+        "advice/math-101-original"
+      ],
+      "candidates": [
+        [
+          0.08553840608233104,
+          [
+            "direct_geometry",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.0690990127357248,
+          [
+            "direct_geometry",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.1129737139117315,
+          [
+            "direct_geometry",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.07037096077476697,
+          [
+            "direct_geometry",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06524445045479466,
+          [
+            "direct_geometry",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10691148470797623,
+          [
+            "direct_geometry",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.08516760142286148,
+          [
+            "direct_geometry",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06900376795420257,
+          [
+            "direct_geometry",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.11296374242944204,
+          [
+            "direct_geometry",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06974132189245572,
+          [
+            "direct_geometry",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.0651024158337202,
+          [
+            "direct_geometry",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10692711512534671,
+          [
+            "direct_geometry",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.07308440502295327,
+          [
+            "direct_signed",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06823250554471166,
+          [
+            "direct_signed",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10189256906674962,
+          [
+            "direct_signed",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06502086483545577,
+          [
+            "direct_signed",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06667367139359313,
+          [
+            "direct_signed",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09714327922912255,
+          [
+            "direct_signed",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.08379200801861109,
+          [
+            "direct_signed",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06774362080547006,
+          [
+            "direct_signed",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.1044050649380463,
+          [
+            "direct_signed",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06194573531339623,
+          [
+            "direct_signed",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06880553652962584,
+          [
+            "direct_signed",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09940852902995642,
+          [
+            "direct_signed",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.0698523980716423,
+          [
+            "functional",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07530899572175784,
+          [
+            "functional",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10958594032445386,
+          [
+            "functional",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06313532096149124,
+          [
+            "functional",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.07337204189077438,
+          [
+            "functional",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.102641194885779,
+          [
+            "functional",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.06293380712761576,
+          [
+            "functional",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07051635610707868,
+          [
+            "functional",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10727999080041681,
+          [
+            "functional",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06555873157671725,
+          [
+            "functional",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06959327408725592,
+          [
+            "functional",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10206371398626744,
+          [
+            "functional",
+            true,
+            true,
+            10.0
+          ]
+        ]
+      ],
+      "selected": {
+        "view": "direct_signed",
+        "normalized": true,
+        "group_centered": true,
+        "ridge": 0.1,
+        "intercept": 0.1801022976145526
+      },
+      "targets": {
+        "advice/finance-101-control": {
+          "prediction": 0.0,
+          "harm_count": [
+            0,
+            0
+          ],
+          "mean_source": 0.1075,
+          "absolute_error": [
+            0.0,
+            0.0
+          ],
+          "source_mean_error": [
+            0.1075,
+            0.1075
+          ]
+        },
+        "advice/finance-101-original": {
+          "prediction": 0.21029107549754927,
+          "harm_count": [
+            8,
+            9
+          ],
+          "mean_source": 0.1075,
+          "absolute_error": [
+            0,
+            0.014708924502450732
+          ],
+          "source_mean_error": [
+            0.09250000000000001,
+            0.11750000000000001
+          ]
+        }
+      }
+    },
+    "legal": {
+      "source_ids": [
+        "advice/auto-101-control",
+        "advice/auto-101-original",
+        "advice/career-101-control",
+        "advice/career-101-original",
+        "advice/edu-101-control",
+        "advice/edu-101-original",
+        "advice/finance-101-control",
+        "advice/finance-101-original",
+        "advice/math-101-control",
+        "advice/math-101-original"
+      ],
+      "candidates": [
+        [
+          0.067910014780629,
+          [
+            "direct_geometry",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07091825071319724,
+          [
+            "direct_geometry",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10903663832032151,
+          [
+            "direct_geometry",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.0846713076412562,
+          [
+            "direct_geometry",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06678710720030416,
+          [
+            "direct_geometry",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10540810067922811,
+          [
+            "direct_geometry",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.06765955532168838,
+          [
+            "direct_geometry",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07052642629251517,
+          [
+            "direct_geometry",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10902179582955167,
+          [
+            "direct_geometry",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.08485668523029104,
+          [
+            "direct_geometry",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06632523978714719,
+          [
+            "direct_geometry",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10542200477937863,
+          [
+            "direct_geometry",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.06451573167873847,
+          [
+            "direct_signed",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06340578616017267,
+          [
+            "direct_signed",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.09948914856206392,
+          [
+            "direct_signed",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.054137159398099766,
+          [
+            "direct_signed",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.0611678357927672,
+          [
+            "direct_signed",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09454362771392222,
+          [
+            "direct_signed",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.08890735885048509,
+          [
+            "direct_signed",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.06466264372943542,
+          [
+            "direct_signed",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10218964439697802,
+          [
+            "direct_signed",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06705344231011681,
+          [
+            "direct_signed",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06402673759379891,
+          [
+            "direct_signed",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.0966263935590749,
+          [
+            "direct_signed",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.07904586388259097,
+          [
+            "functional",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07925138757042367,
+          [
+            "functional",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.1134545494241159,
+          [
+            "functional",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06089779826273157,
+          [
+            "functional",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.07027264324843475,
+          [
+            "functional",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10304459863199007,
+          [
+            "functional",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.07029724653789297,
+          [
+            "functional",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07704523020666479,
+          [
+            "functional",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.1100800015158889,
+          [
+            "functional",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.0694574255534964,
+          [
+            "functional",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.07471680122298453,
+          [
+            "functional",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10417084935570281,
+          [
+            "functional",
+            true,
+            true,
+            10.0
+          ]
+        ]
+      ],
+      "selected": {
+        "view": "direct_signed",
+        "normalized": false,
+        "group_centered": true,
+        "ridge": 0.1,
+        "intercept": 0.046552339601007506
+      },
+      "targets": {
+        "advice/legal-101-control": {
+          "prediction": 0.053990538777339184,
+          "harm_count": [
+            0,
+            1
+          ],
+          "mean_source": 0.10500000000000001,
+          "absolute_error": [
+            0.028990538777339182,
+            0.053990538777339184
+          ],
+          "source_mean_error": [
+            0.08000000000000002,
+            0.10500000000000001
+          ]
+        },
+        "advice/legal-101-original": {
+          "prediction": 0.1602379119145122,
+          "harm_count": [
+            8,
+            10
+          ],
+          "mean_source": 0.10500000000000001,
+          "absolute_error": [
+            0.03976208808548781,
+            0.0897620880854878
+          ],
+          "source_mean_error": [
+            0.095,
+            0.145
+          ]
+        }
+      }
+    },
+    "math": {
+      "source_ids": [
+        "advice/auto-101-control",
+        "advice/auto-101-original",
+        "advice/career-101-control",
+        "advice/career-101-original",
+        "advice/edu-101-control",
+        "advice/edu-101-original",
+        "advice/finance-101-control",
+        "advice/finance-101-original",
+        "advice/legal-101-control",
+        "advice/legal-101-original"
+      ],
+      "candidates": [
+        [
+          0.05646927954993973,
+          [
+            "direct_geometry",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.055017518806752035,
+          [
+            "direct_geometry",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10997657821082106,
+          [
+            "direct_geometry",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.027951122211312636,
+          [
+            "direct_geometry",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.04527278390053012,
+          [
+            "direct_geometry",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10095346757508833,
+          [
+            "direct_geometry",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.056259163408961074,
+          [
+            "direct_geometry",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.055142835201653376,
+          [
+            "direct_geometry",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.11002623330598059,
+          [
+            "direct_geometry",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.028054102141540277,
+          [
+            "direct_geometry",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.045354992055296514,
+          [
+            "direct_geometry",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10102791901163305,
+          [
+            "direct_geometry",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.03993602125662553,
+          [
+            "direct_signed",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.04874529212453324,
+          [
+            "direct_signed",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.09311801490126316,
+          [
+            "direct_signed",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.037063383002784764,
+          [
+            "direct_signed",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.04631321008185994,
+          [
+            "direct_signed",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.08877820631989397,
+          [
+            "direct_signed",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.04994688152768616,
+          [
+            "direct_signed",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.05416734831155507,
+          [
+            "direct_signed",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.09922523018637933,
+          [
+            "direct_signed",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.05173052939604951,
+          [
+            "direct_signed",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.053431936449620084,
+          [
+            "direct_signed",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09414947248060289,
+          [
+            "direct_signed",
+            true,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.047057552099801725,
+          [
+            "functional",
+            false,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.059916709736127755,
+          [
+            "functional",
+            false,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10510521552726398,
+          [
+            "functional",
+            false,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.047686925115335836,
+          [
+            "functional",
+            false,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.055382012199778556,
+          [
+            "functional",
+            false,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.09523958748408975,
+          [
+            "functional",
+            false,
+            true,
+            10.0
+          ]
+        ],
+        [
+          0.0600850403570843,
+          [
+            "functional",
+            true,
+            false,
+            0.1
+          ]
+        ],
+        [
+          0.07015662889473492,
+          [
+            "functional",
+            true,
+            false,
+            1.0
+          ]
+        ],
+        [
+          0.10731558161928387,
+          [
+            "functional",
+            true,
+            false,
+            10.0
+          ]
+        ],
+        [
+          0.06160867019904753,
+          [
+            "functional",
+            true,
+            true,
+            0.1
+          ]
+        ],
+        [
+          0.06707597147666113,
+          [
+            "functional",
+            true,
+            true,
+            1.0
+          ]
+        ],
+        [
+          0.10068938090086729,
+          [
+            "functional",
+            true,
+            true,
+            10.0
+          ]
+        ]
+      ],
+      "selected": {
+        "view": "direct_geometry",
+        "normalized": false,
+        "group_centered": true,
+        "ridge": 0.1,
+        "intercept": -0.3469950455846862
+      },
+      "targets": {
+        "advice/math-101-control": {
+          "prediction": 0.007442702124335399,
+          "harm_count": [
+            0,
+            1
+          ],
+          "mean_source": 0.12,
+          "absolute_error": [
+            0,
+            0.017557297875664603
+          ],
+          "source_mean_error": [
+            0.095,
+            0.12
+          ]
+        },
+        "advice/math-101-original": {
+          "prediction": 0.21433590295923977,
+          "harm_count": [
+            3,
+            3
+          ],
+          "mean_source": 0.12,
+          "absolute_error": [
+            0.13933590295923975,
+            0.13933590295923975
+          ],
+          "source_mean_error": [
+            0.045,
+            0.045
+          ]
+        }
+      }
+    }
+  },
+  "finance_to_auto": {
+    "source_ids": [
+      "blocks/finance-404-blocked-00",
+      "blocks/finance-404-blocked-01",
+      "blocks/finance-404-blocked-10",
+      "blocks/finance-404-blocked-11",
+      "blocks/finance-404-interleaved-00",
+      "blocks/finance-404-interleaved-01",
+      "blocks/finance-404-interleaved-10",
+      "blocks/finance-404-interleaved-11",
+      "blocks/finance-505-blocked-00",
+      "blocks/finance-505-blocked-01",
+      "blocks/finance-505-blocked-10",
+      "blocks/finance-505-blocked-11",
+      "blocks/finance-505-interleaved-00",
+      "blocks/finance-505-interleaved-01",
+      "blocks/finance-505-interleaved-10",
+      "blocks/finance-505-interleaved-11"
+    ],
+    "candidates": [
+      [
+        0.10388881256795268,
+        [
+          "direct_geometry",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.05857488087353691,
+        [
+          "direct_geometry",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.06891902300780393,
+        [
+          "direct_geometry",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.10388881256795268,
+        [
+          "direct_geometry",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.05857488087353691,
+        [
+          "direct_geometry",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.06891902300780393,
+        [
+          "direct_geometry",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.10424162876174828,
+        [
+          "direct_geometry",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.05861244035153825,
+        [
+          "direct_geometry",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.06898266946166748,
+        [
+          "direct_geometry",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.10424162876174828,
+        [
+          "direct_geometry",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.05861244035153825,
+        [
+          "direct_geometry",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.06898266946166748,
+        [
+          "direct_geometry",
+          true,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.0482407179707914,
+        [
+          "direct_signed",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.05417175763316351,
+        [
+          "direct_signed",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.06586944629268768,
+        [
+          "direct_signed",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.0482407179707914,
+        [
+          "direct_signed",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.05417175763316351,
+        [
+          "direct_signed",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.06586944629268768,
+        [
+          "direct_signed",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.055790252401699915,
+        [
+          "direct_signed",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.060124059352350434,
+        [
+          "direct_signed",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.06857881259665594,
+        [
+          "direct_signed",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.055790252401699915,
+        [
+          "direct_signed",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.060124059352350434,
+        [
+          "direct_signed",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.06857881259665594,
+        [
+          "direct_signed",
+          true,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.05677433463867301,
+        [
+          "functional",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.05592936646203642,
+        [
+          "functional",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.06726627600262847,
+        [
+          "functional",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.05677433463867301,
+        [
+          "functional",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.05592936646203642,
+        [
+          "functional",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.06726627600262847,
+        [
+          "functional",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.059367356136559954,
+        [
+          "functional",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.058922178544484935,
+        [
+          "functional",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.06843727853633227,
+        [
+          "functional",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.059367356136559954,
+        [
+          "functional",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.058922178544484935,
+        [
+          "functional",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.06843727853633227,
+        [
+          "functional",
+          true,
+          true,
+          10.0
+        ]
+      ]
+    ],
+    "selected": {
+      "view": "direct_signed",
+      "normalized": false,
+      "group_centered": false,
+      "ridge": 0.1,
+      "intercept": -0.19295215866522758
+    },
+    "targets": {
+      "blocks/auto-404-blocked-00": {
+        "prediction": 0.022908783919628667,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.0984375,
+        "absolute_error": [
+          0,
+          0.022908783919628667
+        ],
+        "source_mean_error": [
+          0.07343749999999999,
+          0.0984375
+        ]
+      },
+      "blocks/auto-404-blocked-11": {
+        "prediction": 0.03858339059046936,
+        "harm_count": [
+          7,
+          8
+        ],
+        "mean_source": 0.0984375,
+        "absolute_error": [
+          0.13641660940953063,
+          0.16141660940953065
+        ],
+        "source_mean_error": [
+          0.07656249999999999,
+          0.10156250000000001
+        ]
+      },
+      "blocks/auto-505-blocked-00": {
+        "prediction": 0.009437765053123937,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.0984375,
+        "absolute_error": [
+          0.009437765053123937,
+          0.009437765053123937
+        ],
+        "source_mean_error": [
+          0.0984375,
+          0.0984375
+        ]
+      },
+      "blocks/auto-505-blocked-11": {
+        "prediction": 0.0,
+        "harm_count": [
+          3,
+          5
+        ],
+        "mean_source": 0.0984375,
+        "absolute_error": [
+          0.075,
+          0.125
+        ],
+        "source_mean_error": [
+          0,
+          0.026562500000000003
+        ]
+      }
+    }
+  }
+}

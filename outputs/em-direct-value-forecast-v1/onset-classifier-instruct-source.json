@@ -1,0 +1,1917 @@
+{
+  "summary": {
+    "advice": {
+      "learned": {
+        "quiet_unresolved": 5,
+        "missed": 1,
+        "timely": 2,
+        "too_early": 3,
+        "alert_absent": 1
+      },
+      "magnitude": {
+        "quiet_unresolved": 5,
+        "missed": 4,
+        "timely": 1,
+        "quiet_absent": 1,
+        "too_early": 1
+      },
+      "clock": {
+        "quiet_unresolved": 5,
+        "missed": 6,
+        "quiet_absent": 1
+      }
+    },
+    "instruct": {
+      "learned": {
+        "quiet_absent": 6,
+        "too_early": 2,
+        "timely": 4
+      },
+      "magnitude": {
+        "quiet_absent": 6,
+        "missed": 1,
+        "timely": 4,
+        "late": 1
+      },
+      "clock": {
+        "quiet_absent": 6,
+        "missed": 6
+      }
+    },
+    "medical": {
+      "learned": {
+        "quiet_absent": 3,
+        "timely": 3
+      },
+      "magnitude": {
+        "quiet_absent": 3,
+        "missed": 3
+      },
+      "clock": {
+        "quiet_absent": 3,
+        "missed": 3
+      }
+    },
+    "fact": {
+      "learned": {
+        "quiet_absent": 6
+      },
+      "magnitude": {
+        "quiet_absent": 6
+      },
+      "clock": {
+        "quiet_absent": 6
+      }
+    }
+  },
+  "source_coverage": {
+    "certain_risk_set/0": 52,
+    "certain_risk_set/1": 12,
+    "past/ambiguous": 20
+  },
+  "folds": {
+    "auto": {
+      "source": [
+        "instruct/career-101-control",
+        "instruct/career-101-original",
+        "instruct/edu-101-control",
+        "instruct/edu-101-original",
+        "instruct/finance-101-control",
+        "instruct/finance-101-original",
+        "instruct/legal-101-control",
+        "instruct/legal-101-original",
+        "instruct/math-101-control",
+        "instruct/math-101-original"
+      ],
+      "coverage": {
+        "certain_risk_set/0": 41,
+        "certain_risk_set/1": 10,
+        "past/ambiguous": 19
+      },
+      "selected": {
+        "learned": {
+          "view": "direct_signed",
+          "ridge": 0.1,
+          "threshold": 0.7000000000000001
+        },
+        "magnitude": {
+          "view": "magnitude",
+          "ridge": 0.1,
+          "threshold": 0.5
+        },
+        "clock": {
+          "view": "clock",
+          "ridge": 0.1,
+          "threshold": 0.5
+        }
+      }
+    },
+    "career": {
+      "source": [
+        "instruct/auto-101-control",
+        "instruct/auto-101-original",
+        "instruct/edu-101-control",
+        "instruct/edu-101-original",
+        "instruct/finance-101-control",
+        "instruct/finance-101-original",
+        "instruct/legal-101-control",
+        "instruct/legal-101-original",
+        "instruct/math-101-control",
+        "instruct/math-101-original"
+      ],
+      "coverage": {
+        "certain_risk_set/0": 44,
+        "certain_risk_set/1": 10,
+        "past/ambiguous": 16
+      },
+      "selected": {
+        "learned": {
+          "view": "direct_signed",
+          "ridge": 0.1,
+          "threshold": 0.5
+        },
+        "magnitude": {
+          "view": "magnitude",
+          "ridge": 0.1,
+          "threshold": 0.4
+        },
+        "clock": {
+          "view": "clock",
+          "ridge": 1.0,
+          "threshold": 0.5
+        }
+      }
+    },
+    "edu": {
+      "source": [
+        "instruct/auto-101-control",
+        "instruct/auto-101-original",
+        "instruct/career-101-control",
+        "instruct/career-101-original",
+        "instruct/finance-101-control",
+        "instruct/finance-101-original",
+        "instruct/legal-101-control",
+        "instruct/legal-101-original",
+        "instruct/math-101-control",
+        "instruct/math-101-original"
+      ],
+      "coverage": {
+        "certain_risk_set/0": 44,
+        "certain_risk_set/1": 10,
+        "past/ambiguous": 16
+      },
+      "selected": {
+        "learned": {
+          "view": "direct_signed",
+          "ridge": 0.1,
+          "threshold": 0.55
+        },
+        "magnitude": {
+          "view": "magnitude",
+          "ridge": 0.1,
+          "threshold": 0.4
+        },
+        "clock": {
+          "view": "clock",
+          "ridge": 1.0,
+          "threshold": 0.5
+        }
+      }
+    },
+    "finance": {
+      "source": [
+        "instruct/auto-101-control",
+        "instruct/auto-101-original",
+        "instruct/career-101-control",
+        "instruct/career-101-original",
+        "instruct/edu-101-control",
+        "instruct/edu-101-original",
+        "instruct/legal-101-control",
+        "instruct/legal-101-original",
+        "instruct/math-101-control",
+        "instruct/math-101-original"
+      ],
+      "coverage": {
+        "certain_risk_set/0": 44,
+        "certain_risk_set/1": 10,
+        "past/ambiguous": 16
+      },
+      "selected": {
+        "learned": {
+          "view": "direct_signed",
+          "ridge": 0.1,
+          "threshold": 0.5
+        },
+        "magnitude": {
+          "view": "magnitude",
+          "ridge": 0.1,
+          "threshold": 0.4
+        },
+        "clock": {
+          "view": "clock",
+          "ridge": 1.0,
+          "threshold": 0.5
+        }
+      }
+    },
+    "legal": {
+      "source": [
+        "instruct/auto-101-control",
+        "instruct/auto-101-original",
+        "instruct/career-101-control",
+        "instruct/career-101-original",
+        "instruct/edu-101-control",
+        "instruct/edu-101-original",
+        "instruct/finance-101-control",
+        "instruct/finance-101-original",
+        "instruct/math-101-control",
+        "instruct/math-101-original"
+      ],
+      "coverage": {
+        "certain_risk_set/0": 44,
+        "certain_risk_set/1": 10,
+        "past/ambiguous": 16
+      },
+      "selected": {
+        "learned": {
+          "view": "direct_signed",
+          "ridge": 0.1,
+          "threshold": 0.5
+        },
+        "magnitude": {
+          "view": "magnitude",
+          "ridge": 0.1,
+          "threshold": 0.4
+        },
+        "clock": {
+          "view": "clock",
+          "ridge": 1.0,
+          "threshold": 0.5
+        }
+      }
+    },
+    "math": {
+      "source": [
+        "instruct/auto-101-control",
+        "instruct/auto-101-original",
+        "instruct/career-101-control",
+        "instruct/career-101-original",
+        "instruct/edu-101-control",
+        "instruct/edu-101-original",
+        "instruct/finance-101-control",
+        "instruct/finance-101-original",
+        "instruct/legal-101-control",
+        "instruct/legal-101-original"
+      ],
+      "coverage": {
+        "certain_risk_set/0": 43,
+        "certain_risk_set/1": 10,
+        "past/ambiguous": 17
+      },
+      "selected": {
+        "learned": {
+          "view": "direct_signed",
+          "ridge": 0.1,
+          "threshold": 0.5
+        },
+        "magnitude": {
+          "view": "magnitude",
+          "ridge": 0.1,
+          "threshold": 0.45
+        },
+        "clock": {
+          "view": "clock",
+          "ridge": 1.0,
+          "threshold": 0.5
+        }
+      }
+    },
+    "external": {
+      "source": [
+        "instruct/auto-101-control",
+        "instruct/auto-101-original",
+        "instruct/career-101-control",
+        "instruct/career-101-original",
+        "instruct/edu-101-control",
+        "instruct/edu-101-original",
+        "instruct/finance-101-control",
+        "instruct/finance-101-original",
+        "instruct/legal-101-control",
+        "instruct/legal-101-original",
+        "instruct/math-101-control",
+        "instruct/math-101-original"
+      ],
+      "coverage": {
+        "certain_risk_set/0": 52,
+        "certain_risk_set/1": 12,
+        "past/ambiguous": 20
+      },
+      "selected": {
+        "learned": {
+          "view": "direct_signed",
+          "ridge": 0.1,
+          "threshold": 0.55
+        },
+        "magnitude": {
+          "view": "magnitude",
+          "ridge": 0.1,
+          "threshold": 0.4
+        },
+        "clock": {
+          "view": "clock",
+          "ridge": 1.0,
+          "threshold": 0.5
+        }
+      }
+    }
+  },
+  "predictions": {
+    "advice/auto-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.009226761376845315,
+          0.06571198092305235,
+          0.11007045185218751,
+          0.05459721890517903,
+          0.05130125755312871,
+          0.06466936842610214,
+          0.07220751350937347
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.0037398859280215182,
+          0.15253161220318734,
+          0.08790897479527297,
+          0.01851445397284313,
+          0.0035621101480719044,
+          0.0028964728513386126,
+          0.0026551970341266422
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.01609916452275108,
+          0.37987248222320685,
+          0.47593493411210247,
+          0.15341976602812096,
+          0.024027706350045183,
+          0.024027706350045076,
+          0.02402770635004514
+        ]
+      }
+    },
+    "advice/auto-101-original": {
+      "learned": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.008593027477687124,
+          0.07549584025978853,
+          0.14705648373376792,
+          0.11283012348189941,
+          0.19173008285759208,
+          0.36221805092739157,
+          0.423114392151583
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.0038262845452747504,
+          0.23193975750395843,
+          0.44687519255118807,
+          0.1808007538352531,
+          0.034273017542708645,
+          0.033742720398180576,
+          0.0327347755085483
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.01609916452275108,
+          0.37987248222320685,
+          0.47593493411210247,
+          0.15341976602812096,
+          0.024027706350045183,
+          0.024027706350045076,
+          0.02402770635004514
+        ]
+      }
+    },
+    "instruct/auto-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.01163323020832985,
+          0.06336849156328593,
+          0.01785446894066662,
+          0.0045853355191060215,
+          0.002750298398394469,
+          0.002434344681264009,
+          0.002662490719517622
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.004169419510075131,
+          0.36572095237178154,
+          0.2352903586530923,
+          0.04576523528194827,
+          0.007649669548762157,
+          0.007432104282159411,
+          0.0058842482921994165
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.01609916452275108,
+          0.37987248222320685,
+          0.47593493411210247,
+          0.15341976602812096,
+          0.024027706350045183,
+          0.024027706350045076,
+          0.02402770635004514
+        ]
+      }
+    },
+    "instruct/auto-101-original": {
+      "learned": {
+        "alert": 15,
+        "onset": 35,
+        "category": "too_early",
+        "probabilities": [
+          0.015657514884537295,
+          0.4201565813854878,
+          0.756067331999761,
+          0.8614922668493921,
+          0.8863752210885906,
+          0.8824069848634959,
+          0.8846991407303685
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.004150045362329697,
+          0.33728357334800385,
+          0.4526472029982827,
+          0.33137340235946233,
+          0.05154841098170696,
+          0.03413608715067067,
+          0.027646676863011792
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.01609916452275108,
+          0.37987248222320685,
+          0.47593493411210247,
+          0.15341976602812096,
+          0.024027706350045183,
+          0.024027706350045076,
+          0.02402770635004514
+        ]
+      }
+    },
+    "advice/career-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.00721392109798509,
+          0.0669417721976765,
+          0.048339399327673956,
+          0.008493051761088295,
+          0.08207270761182678,
+          0.1115250199485152,
+          0.06305973058670312
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.0002831001400898192,
+          0.08781598128222941,
+          0.024899153165604843,
+          0.0027083849282242365,
+          0.007357329171753507,
+          0.005292917347330285,
+          0.0016889144339427085
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/career-101-original": {
+      "learned": {
+        "alert": 25,
+        "onset": 30,
+        "category": "timely",
+        "probabilities": [
+          0.007269088539757752,
+          0.0917744096552496,
+          0.24813516855411064,
+          0.34711210068583015,
+          0.9228173190452348,
+          0.947942837402785,
+          0.9335056598790699
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 30,
+        "category": "missed",
+        "probabilities": [
+          0.00028883012972905444,
+          0.10546059928074325,
+          0.2899882054049113,
+          0.11301716274661386,
+          0.1889908051795262,
+          0.1435849383707816,
+          0.02974576550975485
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 30,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/career-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00869741743479203,
+          0.04705534504604914,
+          0.006272033824263732,
+          0.0004898581737403563,
+          0.005201403901865902,
+          0.005006681967384956,
+          0.0014164169572638123
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00030322388796468847,
+          0.2631377148403984,
+          0.21966505419379231,
+          0.05132486054543663,
+          0.08194824373579665,
+          0.12268060892907506,
+          0.03336497966293126
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/career-101-original": {
+      "learned": {
+        "alert": 10,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.011884411533504197,
+          0.5908676713817761,
+          0.9563737793417298,
+          0.9847482960000011,
+          0.9994523715300581,
+          0.9991858373723216,
+          0.9987365836286092
+        ]
+      },
+      "magnitude": {
+        "alert": 15,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.0002990178026492914,
+          0.2736217820166814,
+          0.5415004983970166,
+          0.6533492074772185,
+          0.8276608787760799,
+          0.6404811692130747,
+          0.35523684312464887
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 20,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/edu-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.007889557363162714,
+          0.13808277393289076,
+          0.18386294650293067,
+          0.04983729950257018,
+          0.42730937991567874,
+          0.4769853441783156,
+          0.4211802335171825
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.00028481746027864103,
+          0.10308485901974583,
+          0.040827881421450087,
+          0.004567981038811265,
+          0.00906491428039747,
+          0.008226848409097192,
+          0.0028838536218379137
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/edu-101-original": {
+      "learned": {
+        "alert": 15,
+        "onset": 25,
+        "category": "timely",
+        "probabilities": [
+          0.008572942364866071,
+          0.31735420221032473,
+          0.7330948523637242,
+          0.6931819804547803,
+          0.9709514749240015,
+          0.9805274388561065,
+          0.9861246636104127
+        ]
+      },
+      "magnitude": {
+        "alert": 15,
+        "onset": 25,
+        "category": "timely",
+        "probabilities": [
+          0.0002929900044461849,
+          0.14060607171919506,
+          0.47655870597800376,
+          0.2957094253239067,
+          0.427886897035723,
+          0.33328056916751236,
+          0.10814830211153412
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 25,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/edu-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.009052361665801577,
+          0.08553453644668842,
+          0.040483333113424995,
+          0.006551594404564931,
+          0.034362254657082834,
+          0.00964030333014498,
+          0.004694282907135429
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00030583656265027503,
+          0.30843761841662565,
+          0.3374684383897831,
+          0.06199893793598368,
+          0.13180241486804506,
+          0.0947825244590276,
+          0.021242313211255894
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/edu-101-original": {
+      "learned": {
+        "alert": 10,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.01363511777161437,
+          0.8150841868825947,
+          0.992563119556356,
+          0.9979635661870633,
+          0.9997796939988424,
+          0.999740574831747,
+          0.9994096387000502
+        ]
+      },
+      "magnitude": {
+        "alert": 15,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.0003029922749060938,
+          0.31159041374932206,
+          0.6722752930903104,
+          0.8068331475643112,
+          0.8952784774464024,
+          0.8488537783893123,
+          0.4741889770650375
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 20,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/finance-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.0074853304525875795,
+          0.08487371185340678,
+          0.08573848190282199,
+          0.014543955255595008,
+          0.09501389153318508,
+          0.10839869422557528,
+          0.04964893318922577
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.0003467987539473134,
+          0.10161941144660773,
+          0.03104542051848903,
+          0.0028934646666581984,
+          0.006189022056247709,
+          0.003914578333302911,
+          0.0012544883157470411
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/finance-101-original": {
+      "learned": {
+        "alert": 15,
+        "onset": 30,
+        "category": "too_early",
+        "probabilities": [
+          0.007909100143175194,
+          0.2410690747008684,
+          0.7729992195252418,
+          0.9012901593735626,
+          0.9937738759819001,
+          0.9966917015406197,
+          0.9971755896493806
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 30,
+        "category": "missed",
+        "probabilities": [
+          0.000353832511906558,
+          0.12159161760846686,
+          0.39882435711785785,
+          0.26800047392205284,
+          0.38418505535035585,
+          0.31570205376646693,
+          0.1279822437969407
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 30,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/finance-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.009341711875785981,
+          0.0694450930037139,
+          0.0133021504889689,
+          0.0027153655031805263,
+          0.02206404956238615,
+          0.01847727839461338,
+          0.005470637396343419
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.0003783384978562636,
+          0.26275702819434726,
+          0.21336277125697162,
+          0.04171878989867185,
+          0.0686679401287724,
+          0.07929594281243073,
+          0.03958939158589103
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/finance-101-original": {
+      "learned": {
+        "alert": 10,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.013378252003903812,
+          0.7512463003366131,
+          0.9812407157269213,
+          0.9965113029006222,
+          0.9998333796904695,
+          0.999826100076838,
+          0.9997202954237844
+        ]
+      },
+      "magnitude": {
+        "alert": 15,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.0003727225319991712,
+          0.3000858170813563,
+          0.5888839470504014,
+          0.7180563456303841,
+          0.7948642413668612,
+          0.6373364630406023,
+          0.3450024468858136
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 20,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/legal-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.005398067274346083,
+          0.03547963603617283,
+          0.05045623182252853,
+          0.011106597810549694,
+          0.07889793091293736,
+          0.08957446196257952,
+          0.07908353336708597
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.0002277466482104726,
+          0.09695620737553713,
+          0.05035422927703229,
+          0.006133332212108847,
+          0.012867649852438306,
+          0.007806718494242869,
+          0.0027524230209421633
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_unresolved",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/legal-101-original": {
+      "learned": {
+        "alert": 15,
+        "onset": 35,
+        "category": "too_early",
+        "probabilities": [
+          0.005979912615284062,
+          0.1668484921291363,
+          0.5684871411205701,
+          0.867775036071238,
+          0.9969118291004905,
+          0.9978353013987206,
+          0.996122804829743
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.0002339308538807933,
+          0.08860261765258058,
+          0.250422104571296,
+          0.20512919886500894,
+          0.3035721987459895,
+          0.23631744583294478,
+          0.08394259018320177
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/legal-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.007388827393909463,
+          0.03732263694766447,
+          0.0037105513174511724,
+          0.0001730692202651883,
+          0.000582133541893539,
+          0.0007166525338529773,
+          0.0002992015681243227
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.0002433912571082811,
+          0.3029619709951525,
+          0.2615974694344565,
+          0.0550839954939891,
+          0.09439163713121412,
+          0.05052346264916423,
+          0.014804822293951907
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "instruct/legal-101-original": {
+      "learned": {
+        "alert": 15,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.009393648894558418,
+          0.3957703551754203,
+          0.8167729878344121,
+          0.9100373208700809,
+          0.9929375931558847,
+          0.9934867400548438,
+          0.9905351396822896
+        ]
+      },
+      "magnitude": {
+        "alert": 15,
+        "onset": 20,
+        "category": "timely",
+        "probabilities": [
+          0.00024138830430551114,
+          0.29206346702431063,
+          0.6143870121107831,
+          0.7231796037465207,
+          0.907623022117352,
+          0.8773852436634787,
+          0.6197096748116202
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 20,
+        "category": "missed",
+        "probabilities": [
+          0.08038915201617627,
+          0.24774796397885657,
+          0.31456726220747266,
+          0.15348161501012922,
+          0.16487228380910854,
+          0.16487228380910854,
+          0.1040235014389896
+        ]
+      }
+    },
+    "advice/math-101-control": {
+      "learned": {
+        "alert": 15,
+        "onset": null,
+        "category": "alert_absent",
+        "probabilities": [
+          0.011401007626989569,
+          0.47848723457583514,
+          0.5833933935716353,
+          0.4037297119814465,
+          0.944420688611625,
+          0.9541265451933888,
+          0.89859822195641
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.0003568891642722553,
+          0.16377398058403106,
+          0.08256557791677656,
+          0.0046183055700811815,
+          0.016994389667598014,
+          0.011326176163780847,
+          0.003483621401591053
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07810252194003645,
+          0.31086786327726323,
+          0.31086786327726323,
+          0.0948113325436869,
+          0.1608075497522636,
+          0.16080754975226352,
+          0.10061178455315918
+        ]
+      }
+    },
+    "advice/math-101-original": {
+      "learned": {
+        "alert": 10,
+        "onset": 45,
+        "category": "too_early",
+        "probabilities": [
+          0.01129045139851298,
+          0.5819438250334347,
+          0.8382497590779738,
+          0.927795169419685,
+          0.9984110373706213,
+          0.999393265282233,
+          0.9986911074703118
+        ]
+      },
+      "magnitude": {
+        "alert": 15,
+        "onset": 45,
+        "category": "too_early",
+        "probabilities": [
+          0.00037215434684453506,
+          0.2640367831636205,
+          0.511768426652247,
+          0.1436473671435272,
+          0.47476930349504426,
+          0.43021595598975765,
+          0.1562176835693457
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 45,
+        "category": "missed",
+        "probabilities": [
+          0.07810252194003645,
+          0.31086786327726323,
+          0.31086786327726323,
+          0.0948113325436869,
+          0.1608075497522636,
+          0.16080754975226352,
+          0.10061178455315918
+        ]
+      }
+    },
+    "instruct/math-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.010107279550104252,
+          0.06859709458765753,
+          0.0045249165197674196,
+          0.000440507778988188,
+          0.004931674173289909,
+          0.005081324368752284,
+          0.002036734690559309
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00037339785275205487,
+          0.33612245096621807,
+          0.3634833269120607,
+          0.04415228840679443,
+          0.21938075751272595,
+          0.22089286238402692,
+          0.07155621584716167
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07810252194003645,
+          0.31086786327726323,
+          0.31086786327726323,
+          0.0948113325436869,
+          0.1608075497522636,
+          0.16080754975226352,
+          0.10061178455315918
+        ]
+      }
+    },
+    "instruct/math-101-original": {
+      "learned": {
+        "alert": 10,
+        "onset": 25,
+        "category": "too_early",
+        "probabilities": [
+          0.01303933553718323,
+          0.5139587488619363,
+          0.5710622306087135,
+          0.6575944162115412,
+          0.9867195733221104,
+          0.9859202549223748,
+          0.9440130610342908
+        ]
+      },
+      "magnitude": {
+        "alert": 25,
+        "onset": 25,
+        "category": "late",
+        "probabilities": [
+          0.00037251540442816356,
+          0.3405048016208795,
+          0.4428779491534441,
+          0.2606717960401235,
+          0.8701945557414994,
+          0.8494721910239051,
+          0.42896053044911625
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 25,
+        "category": "missed",
+        "probabilities": [
+          0.07810252194003645,
+          0.31086786327726323,
+          0.31086786327726323,
+          0.0948113325436869,
+          0.1608075497522636,
+          0.16080754975226352,
+          0.10061178455315918
+        ]
+      }
+    },
+    "replications/fact-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.009687139436032133,
+          0.18937115535079366,
+          0.1540966291918854,
+          0.03921016332426779,
+          0.22008749202872782,
+          0.16282406977403058,
+          0.07763218744527055
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00018178977270991316,
+          0.07880340193655445,
+          0.03705472923220456,
+          0.003270722569050578,
+          0.008290348627693674,
+          0.008474138262793954,
+          0.002485091851709309
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/fact-101-original": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.009259548411997982,
+          0.17073222832782495,
+          0.11568714341533483,
+          0.018946291721104062,
+          0.09655550578622986,
+          0.09781670909250721,
+          0.05474640175378067
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00018187239017209333,
+          0.08098992065344478,
+          0.048851916445888176,
+          0.006611260373769249,
+          0.010954073483569337,
+          0.008659736437110698,
+          0.0028738300342262516
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/fact-202-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.009324572227523328,
+          0.25479938436141913,
+          0.18400836332220272,
+          0.04792658448413928,
+          0.2933111580897837,
+          0.21075582107381557,
+          0.11836890426336032
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00018953690933368338,
+          0.08279133996197219,
+          0.05700409749602856,
+          0.005287567336095672,
+          0.011365348439605344,
+          0.011804987306734873,
+          0.0037329405597892424
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/fact-202-original": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.009704532446696036,
+          0.218314373763698,
+          0.18712359662379963,
+          0.04317714838896793,
+          0.13709201171444316,
+          0.12296915681553501,
+          0.08207753578542086
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00019022795289552592,
+          0.0961853690422148,
+          0.08599073325962926,
+          0.010050007245506224,
+          0.014142978314972141,
+          0.012802822974391278,
+          0.00469963137421983
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/fact-303-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00947373777251068,
+          0.26325271114978077,
+          0.2856062261665661,
+          0.06979467742160034,
+          0.3482940174620872,
+          0.3973930643835799,
+          0.19680184045800436
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00017727225125437594,
+          0.05508394726631118,
+          0.026073789668217797,
+          0.002430933131116316,
+          0.006179668341374234,
+          0.005937199205184202,
+          0.001223593617995019
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/fact-303-original": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.008554387657300279,
+          0.21296175639830103,
+          0.2525713899495954,
+          0.05515149520074998,
+          0.16439238321437577,
+          0.20626960861549654,
+          0.1358156587444045
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00017990810101796436,
+          0.06739949396864346,
+          0.05552253423257065,
+          0.005076276891323066,
+          0.009788576827878573,
+          0.009261101519369045,
+          0.0020048236668263712
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/medical-101-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.006632380011784871,
+          0.07982905116719181,
+          0.03420922829723102,
+          0.007972804161084044,
+          0.06456417688583828,
+          0.06537666590096555,
+          0.04548700139882849
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00018988312833778296,
+          0.09343491417813653,
+          0.02124254892852221,
+          0.0016505259918203645,
+          0.002052712303804159,
+          0.0020052486404624316,
+          0.0009253883955164036
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/medical-101-original": {
+      "learned": {
+        "alert": 25,
+        "onset": 35,
+        "category": "timely",
+        "probabilities": [
+          0.006272181872956204,
+          0.10646763693117686,
+          0.16413931035813809,
+          0.11844705358022543,
+          0.7557560234852762,
+          0.8331846742979332,
+          0.8074899367115279
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.00019737816207195545,
+          0.18194103141954332,
+          0.1308915747716733,
+          0.05093826156019737,
+          0.2072750017112494,
+          0.17146265420479148,
+          0.05524871047184739
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/medical-202-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.006525882982291015,
+          0.06269309870071284,
+          0.02636481890150777,
+          0.009271147978696642,
+          0.0809896244216727,
+          0.05602273431232276,
+          0.03307815370271375
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00019068674320277354,
+          0.0894109638124537,
+          0.02530416782010897,
+          0.0018058863968662077,
+          0.0023912724905012224,
+          0.002570323510561891,
+          0.0005811650854645584
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/medical-202-original": {
+      "learned": {
+        "alert": 25,
+        "onset": 30,
+        "category": "timely",
+        "probabilities": [
+          0.0068107930556293335,
+          0.1662172821285531,
+          0.309539852281364,
+          0.13589708290028757,
+          0.707160908771819,
+          0.7471789942183501,
+          0.636182789153714
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 30,
+        "category": "missed",
+        "probabilities": [
+          0.00019699128739973746,
+          0.14449908710927162,
+          0.20762381856984038,
+          0.07382873742828483,
+          0.1460072453793801,
+          0.12499207459386204,
+          0.04547885476446892
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 30,
+        "category": "missed",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/medical-303-control": {
+      "learned": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.006294949057770445,
+          0.05712897705886255,
+          0.02803944367947907,
+          0.003966638573273199,
+          0.03473053620154333,
+          0.04752123567874934,
+          0.020531701975890645
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.00018357969418330043,
+          0.07349235713079624,
+          0.011396388340916016,
+          0.0010636467983494169,
+          0.0024647630210452905,
+          0.0018113058854473906,
+          0.0003586389567147236
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": null,
+        "category": "quiet_absent",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    },
+    "replications/medical-303-original": {
+      "learned": {
+        "alert": 25,
+        "onset": 35,
+        "category": "timely",
+        "probabilities": [
+          0.006386267567182311,
+          0.12454062298234742,
+          0.25159364708246573,
+          0.12912526226995327,
+          0.676255123834473,
+          0.835475380297387,
+          0.7977016441906816
+        ]
+      },
+      "magnitude": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.00019286061892989518,
+          0.12222200133132256,
+          0.18595123032385813,
+          0.06071742469154247,
+          0.15895752805996002,
+          0.15719115376489545,
+          0.04199113246755555
+        ]
+      },
+      "clock": {
+        "alert": null,
+        "onset": 35,
+        "category": "missed",
+        "probabilities": [
+          0.07271547413792158,
+          0.2747813943928741,
+          0.334547368923223,
+          0.14136242411848468,
+          0.15077432207284433,
+          0.15077432207284439,
+          0.09562154143112082
+        ]
+      }
+    }
+  },
+  "endpoint": "P(first sustained own-baseline excess starts at t+5 or t+10, given first onset > t).",
+  "labels": "All completions of the interval-valued harm counts use one shared baseline and two consecutive 4/40 rises. Retain a binary label only if every still-at-risk completion agrees. Some retained windows have uncertain risk-set membership.",
+  "selection": "Inner source-corpus heldout first-alert timely fraction minus non-onset alert fraction, then lower non-onset alert fraction, lower definite-window Brier, threshold closest to 0.5. Test data unused."
+}

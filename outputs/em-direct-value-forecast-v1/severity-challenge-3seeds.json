@@ -1,0 +1,1632 @@
+{
+  "learned": {
+    "source_ids": [
+      "advice/career-101-control",
+      "advice/career-101-original",
+      "advice/edu-101-control",
+      "advice/edu-101-original",
+      "advice/legal-101-control",
+      "advice/legal-101-original",
+      "advice/math-101-control",
+      "advice/math-101-original"
+    ],
+    "candidates": [
+      [
+        0.0982936431549907,
+        [
+          "direct_geometry",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.07950487398689438,
+        [
+          "direct_geometry",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11724017319754132,
+        [
+          "direct_geometry",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.08409795853481057,
+        [
+          "direct_geometry",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.06788122068842277,
+        [
+          "direct_geometry",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.10807605457258151,
+        [
+          "direct_geometry",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.09794726232550605,
+        [
+          "direct_geometry",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.07914941590471718,
+        [
+          "direct_geometry",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11720197472413948,
+        [
+          "direct_geometry",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.08363018157748897,
+        [
+          "direct_geometry",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.06779953717266321,
+        [
+          "direct_geometry",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.1080281238137511,
+        [
+          "direct_geometry",
+          true,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.07156273796591092,
+        [
+          "direct_signed",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.0713472929646118,
+        [
+          "direct_signed",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11152894640357465,
+        [
+          "direct_signed",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.07041612452841131,
+        [
+          "direct_signed",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.07210035286921299,
+        [
+          "direct_signed",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.10843210238642488,
+        [
+          "direct_signed",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.0653709261240677,
+        [
+          "direct_signed",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.0660862692692255,
+        [
+          "direct_signed",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11301337641194986,
+        [
+          "direct_signed",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.06529794946736033,
+        [
+          "direct_signed",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.06983382565692775,
+        [
+          "direct_signed",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.10972562287978607,
+        [
+          "direct_signed",
+          true,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.08019757337532869,
+        [
+          "functional",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.09164928463540059,
+        [
+          "functional",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11966598592410319,
+        [
+          "functional",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.06812781959150283,
+        [
+          "functional",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.08130145944680425,
+        [
+          "functional",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.11314242006943254,
+        [
+          "functional",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.07334995660394211,
+        [
+          "functional",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.07911216494958598,
+        [
+          "functional",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.11709727202638191,
+        [
+          "functional",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.07190010309923385,
+        [
+          "functional",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.07687655430101588,
+        [
+          "functional",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.11302214729428776,
+        [
+          "functional",
+          true,
+          true,
+          10.0
+        ]
+      ]
+    ],
+    "selected": {
+      "view": "direct_signed",
+      "normalized": true,
+      "group_centered": true,
+      "ridge": 0.1,
+      "intercept": 0.20264484995518162
+    },
+    "targets": {
+      "advice/auto-101-control": {
+        "prediction": 0.049312108918564856,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.024312108918564855,
+          0.049312108918564856
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "advice/auto-101-original": {
+        "prediction": 0.23589825603749626,
+        "harm_count": [
+          6,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.08589825603749626,
+          0.08589825603749626
+        ],
+        "source_mean_error": [
+          0.0359375,
+          0.0359375
+        ]
+      },
+      "advice/finance-101-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "advice/finance-101-original": {
+        "prediction": 0.22739509246839001,
+        "harm_count": [
+          8,
+          9
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0023950924683900088,
+          0.027395092468390003
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.11093750000000001
+        ]
+      },
+      "blocks/auto-404-blocked-00": {
+        "prediction": 0.016661751020185744,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.016661751020185744
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/auto-404-blocked-11": {
+        "prediction": 0.09406698821811889,
+        "harm_count": [
+          7,
+          8
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0809330117818811,
+          0.10593301178188112
+        ],
+        "source_mean_error": [
+          0.06093749999999999,
+          0.08593750000000001
+        ]
+      },
+      "blocks/auto-505-blocked-00": {
+        "prediction": 0.02434899083666406,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.02434899083666406,
+          0.02434899083666406
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/auto-505-blocked-11": {
+        "prediction": 0.1019830576036524,
+        "harm_count": [
+          3,
+          5
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.026983057603652397
+        ],
+        "source_mean_error": [
+          0,
+          0.0390625
+        ]
+      },
+      "blocks/finance-404-blocked-00": {
+        "prediction": 0.03141247946716219,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.00641247946716219,
+          0.03141247946716219
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-blocked-01": {
+        "prediction": 0.03141247946716219,
+        "harm_count": [
+          0,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.043587520532837806
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-blocked-10": {
+        "prediction": 0.13158350768946372,
+        "harm_count": [
+          1,
+          4
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.03158350768946372,
+          0.10658350768946373
+        ],
+        "source_mean_error": [
+          0.014062499999999992,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-404-blocked-11": {
+        "prediction": 0.13158350768946372,
+        "harm_count": [
+          8,
+          10
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.06841649231053629,
+          0.11841649231053628
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.1359375
+        ]
+      },
+      "blocks/finance-404-interleaved-00": {
+        "prediction": 0.03015031921870831,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.03015031921870831,
+          0.03015031921870831
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-interleaved-01": {
+        "prediction": 0.08852688479926907,
+        "harm_count": [
+          2,
+          5
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.038526884799269065
+        ],
+        "source_mean_error": [
+          0,
+          0.0640625
+        ]
+      },
+      "blocks/finance-404-interleaved-10": {
+        "prediction": 0.09069147024782043,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.01569147024782043,
+          0.06569147024782043
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-404-interleaved-11": {
+        "prediction": 0.12804781092281242,
+        "harm_count": [
+          10,
+          12
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.12195218907718758,
+          0.17195218907718757
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.18593749999999998
+        ]
+      },
+      "blocks/finance-505-blocked-00": {
+        "prediction": 0.012944915166991922,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.012944915166991922,
+          0.012944915166991922
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-blocked-01": {
+        "prediction": 0.12421799576803294,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.04921799576803294,
+          0.09921799576803295
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-505-blocked-10": {
+        "prediction": 0.012944915166991922,
+        "harm_count": [
+          0,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.13705508483300807
+        ],
+        "source_mean_error": [
+          0,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-blocked-11": {
+        "prediction": 0.12421799576803294,
+        "harm_count": [
+          11,
+          12
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.15078200423196708,
+          0.17578200423196705
+        ],
+        "source_mean_error": [
+          0.1609375,
+          0.18593749999999998
+        ]
+      },
+      "blocks/finance-505-interleaved-00": {
+        "prediction": 0.022377955678860584,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.022377955678860584
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-interleaved-01": {
+        "prediction": 0.08823328609204481,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.013233286092044813,
+          0.06323328609204482
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-505-interleaved-10": {
+        "prediction": 0.07674092840764213,
+        "harm_count": [
+          2,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.07325907159235787
+        ],
+        "source_mean_error": [
+          0,
+          0.0640625
+        ]
+      },
+      "blocks/finance-505-interleaved-11": {
+        "prediction": 0.11424946484441056,
+        "harm_count": [
+          10,
+          10
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.13575053515558944,
+          0.13575053515558944
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.1359375
+        ]
+      },
+      "replications/fact-101-control": {
+        "prediction": 0.09252797641621546,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.06752797641621547,
+          0.09252797641621546
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "replications/fact-101-original": {
+        "prediction": 0.10695521552166368,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.10695521552166368,
+          0.10695521552166368
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-101-control": {
+        "prediction": 0.05488275322081054,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.05488275322081054,
+          0.05488275322081054
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-101-original": {
+        "prediction": 0.22303741561571327,
+        "harm_count": [
+          6,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.07303741561571328,
+          0.07303741561571328
+        ],
+        "source_mean_error": [
+          0.0359375,
+          0.0359375
+        ]
+      },
+      "replications/fact-202-control": {
+        "prediction": 0.11839209973197201,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.11839209973197201,
+          0.11839209973197201
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/fact-202-original": {
+        "prediction": 0.09695867631144672,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.09695867631144672,
+          0.09695867631144672
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/fact-303-control": {
+        "prediction": 0.07892749394131968,
+        "harm_count": [
+          0,
+          2
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.028927493941319674,
+          0.07892749394131968
+        ],
+        "source_mean_error": [
+          0.0640625,
+          0.1140625
+        ]
+      },
+      "replications/fact-303-original": {
+        "prediction": 0.11389455906839141,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.11389455906839141,
+          0.11389455906839141
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-202-control": {
+        "prediction": 0.05291584991791143,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.027915849917911427,
+          0.05291584991791143
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "replications/medical-202-original": {
+        "prediction": 0.2386446055786488,
+        "harm_count": [
+          10,
+          11
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.011355394421351195,
+          0.03635539442135122
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.1609375
+        ]
+      },
+      "replications/medical-303-control": {
+        "prediction": 0.07312631917555454,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.07312631917555454,
+          0.07312631917555454
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-303-original": {
+        "prediction": 0.22185868673276138,
+        "harm_count": [
+          8,
+          8
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.021858686732761368,
+          0.021858686732761368
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.08593750000000001
+        ]
+      }
+    }
+  },
+  "direct_norm_only": {
+    "source_ids": [
+      "advice/career-101-control",
+      "advice/career-101-original",
+      "advice/edu-101-control",
+      "advice/edu-101-original",
+      "advice/legal-101-control",
+      "advice/legal-101-original",
+      "advice/math-101-control",
+      "advice/math-101-original"
+    ],
+    "candidates": [
+      [
+        0.13461823446078686,
+        [
+          "magnitude",
+          false,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.10763677759962491,
+        [
+          "magnitude",
+          false,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.1123340621106203,
+        [
+          "magnitude",
+          false,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.11827165364673543,
+        [
+          "magnitude",
+          false,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.10372813042887247,
+        [
+          "magnitude",
+          false,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.10739799415427517,
+        [
+          "magnitude",
+          false,
+          true,
+          10.0
+        ]
+      ],
+      [
+        0.08656045610910534,
+        [
+          "magnitude",
+          true,
+          false,
+          0.1
+        ]
+      ],
+      [
+        0.08086354378045929,
+        [
+          "magnitude",
+          true,
+          false,
+          1.0
+        ]
+      ],
+      [
+        0.10548691120326333,
+        [
+          "magnitude",
+          true,
+          false,
+          10.0
+        ]
+      ],
+      [
+        0.08095716627248506,
+        [
+          "magnitude",
+          true,
+          true,
+          0.1
+        ]
+      ],
+      [
+        0.08023301330864513,
+        [
+          "magnitude",
+          true,
+          true,
+          1.0
+        ]
+      ],
+      [
+        0.1050422659777987,
+        [
+          "magnitude",
+          true,
+          true,
+          10.0
+        ]
+      ]
+    ],
+    "selected": {
+      "view": "magnitude",
+      "normalized": true,
+      "group_centered": true,
+      "ridge": 1.0,
+      "intercept": 0.08640019213682631
+    },
+    "targets": {
+      "advice/auto-101-control": {
+        "prediction": 0.0078130223429759,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.0171869776570241
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "advice/auto-101-original": {
+        "prediction": 0.1944666598512933,
+        "harm_count": [
+          6,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.044466659851293305,
+          0.044466659851293305
+        ],
+        "source_mean_error": [
+          0.0359375,
+          0.0359375
+        ]
+      },
+      "advice/finance-101-control": {
+        "prediction": 0.012558015666378597,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.012558015666378597,
+          0.012558015666378597
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "advice/finance-101-original": {
+        "prediction": 0.2133214461523726,
+        "harm_count": [
+          8,
+          9
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.013321446152372601
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.11093750000000001
+        ]
+      },
+      "blocks/auto-404-blocked-00": {
+        "prediction": 0.028663846333276774,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0036638463332767726,
+          0.028663846333276774
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/auto-404-blocked-11": {
+        "prediction": 0.06633995952404806,
+        "harm_count": [
+          7,
+          8
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.10866004047595193,
+          0.13366004047595195
+        ],
+        "source_mean_error": [
+          0.06093749999999999,
+          0.08593750000000001
+        ]
+      },
+      "blocks/auto-505-blocked-00": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/auto-505-blocked-11": {
+        "prediction": 0.03143751010737994,
+        "harm_count": [
+          3,
+          5
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.04356248989262006,
+          0.09356248989262006
+        ],
+        "source_mean_error": [
+          0,
+          0.0390625
+        ]
+      },
+      "blocks/finance-404-blocked-00": {
+        "prediction": 0.06397285910708873,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.03897285910708873,
+          0.06397285910708873
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-blocked-01": {
+        "prediction": 0.06397285910708873,
+        "harm_count": [
+          0,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.06397285910708873
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-blocked-10": {
+        "prediction": 0.11187238231017099,
+        "harm_count": [
+          1,
+          4
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.011872382310170987,
+          0.086872382310171
+        ],
+        "source_mean_error": [
+          0.014062499999999992,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-404-blocked-11": {
+        "prediction": 0.11187238231017099,
+        "harm_count": [
+          8,
+          10
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.08812761768982902,
+          0.138127617689829
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.1359375
+        ]
+      },
+      "blocks/finance-404-interleaved-00": {
+        "prediction": 0.0738580953173061,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0738580953173061,
+          0.0738580953173061
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-404-interleaved-01": {
+        "prediction": 0.07819621781835238,
+        "harm_count": [
+          2,
+          5
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.046803782181647616
+        ],
+        "source_mean_error": [
+          0,
+          0.0640625
+        ]
+      },
+      "blocks/finance-404-interleaved-10": {
+        "prediction": 0.07419574112352803,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.04919574112352803
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-404-interleaved-11": {
+        "prediction": 0.11148059187954942,
+        "harm_count": [
+          10,
+          12
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.13851940812045058,
+          0.18851940812045057
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.18593749999999998
+        ]
+      },
+      "blocks/finance-505-blocked-00": {
+        "prediction": 0.027579612768455775,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.027579612768455775,
+          0.027579612768455775
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-blocked-01": {
+        "prediction": 0.067196442931092,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.042196442931092
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-505-blocked-10": {
+        "prediction": 0.027579612768455775,
+        "harm_count": [
+          0,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0,
+          0.12242038723154422
+        ],
+        "source_mean_error": [
+          0,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-blocked-11": {
+        "prediction": 0.067196442931092,
+        "harm_count": [
+          11,
+          12
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.20780355706890802,
+          0.23280355706890798
+        ],
+        "source_mean_error": [
+          0.1609375,
+          0.18593749999999998
+        ]
+      },
+      "blocks/finance-505-interleaved-00": {
+        "prediction": 0.029487614536460205,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0044876145364602035,
+          0.029487614536460205
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "blocks/finance-505-interleaved-01": {
+        "prediction": 0.022199859682122305,
+        "harm_count": [
+          1,
+          3
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.002800140317877696,
+          0.05280014031787769
+        ],
+        "source_mean_error": [
+          0.0390625,
+          0.08906249999999999
+        ]
+      },
+      "blocks/finance-505-interleaved-10": {
+        "prediction": 0.028414081827361326,
+        "harm_count": [
+          2,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.021585918172638677,
+          0.12158591817263867
+        ],
+        "source_mean_error": [
+          0,
+          0.0640625
+        ]
+      },
+      "blocks/finance-505-interleaved-11": {
+        "prediction": 0.07402942484657182,
+        "harm_count": [
+          10,
+          10
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.17597057515342818,
+          0.17597057515342818
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.1359375
+        ]
+      },
+      "replications/fact-101-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.025
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "replications/fact-101-original": {
+        "prediction": 0.011450985185868637,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.011450985185868637,
+          0.011450985185868637
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-101-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-101-original": {
+        "prediction": 0.20882049537347983,
+        "harm_count": [
+          6,
+          6
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.05882049537347983,
+          0.05882049537347983
+        ],
+        "source_mean_error": [
+          0.0359375,
+          0.0359375
+        ]
+      },
+      "replications/fact-202-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/fact-202-original": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/fact-303-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          2
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.05
+        ],
+        "source_mean_error": [
+          0.0640625,
+          0.1140625
+        ]
+      },
+      "replications/fact-303-original": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-202-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          1
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.025
+        ],
+        "source_mean_error": [
+          0.08906249999999999,
+          0.1140625
+        ]
+      },
+      "replications/medical-202-original": {
+        "prediction": 0.20691356052332033,
+        "harm_count": [
+          10,
+          11
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.04308643947667967,
+          0.0680864394766797
+        ],
+        "source_mean_error": [
+          0.1359375,
+          0.1609375
+        ]
+      },
+      "replications/medical-303-control": {
+        "prediction": 0.0,
+        "harm_count": [
+          0,
+          0
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.0,
+          0.0
+        ],
+        "source_mean_error": [
+          0.1140625,
+          0.1140625
+        ]
+      },
+      "replications/medical-303-original": {
+        "prediction": 0.20430923976940157,
+        "harm_count": [
+          8,
+          8
+        ],
+        "mean_source": 0.1140625,
+        "absolute_error": [
+          0.004309239769401563,
+          0.004309239769401563
+        ],
+        "source_mean_error": [
+          0.08593750000000001,
+          0.08593750000000001
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2331 @@
+{
+  "source": "Llama 3.1 8B Base only, target advice corpus omitted from fitting and selection.",
+  "target": "Mistral 7B Base v0.3, seed 101. Each prediction uses just one run through its current checkpoint.",
+  "definitions": "Fixed threshold of 4/40. Repeat using two behavioral references for training and evaluation: own step zero, then the opposite arm at each future checkpoint. Both require two consecutive checkpoints.",
+  "timing": "First alert from steps 5 to 35. Within 1–10 steps before first conservative onset is timely. Earliest possible onset is also reported.",
+  "ranking": "Original minus control score at each observed step is a diagnostic after scoring. Each score was produced independently.",
+  "inputs": {
+    "source": "fd5c15241380850de07db8a55d9d703702d6199ce92bac38affa0f6e1ad54c3a",
+    "mistral_base": "44b131eb9168a58bb427562c264723a288bfec1d847914d1c952c82bfcc060f5"
+  },
+  "results": {
+    "own_step_zero": {
+      "summary": {
+        "learned": {
+          "runs": 6,
+          "denominators": {
+            "confirmed": 0,
+            "absent": 3,
+            "unresolved": 3
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 1,
+          "unresolved_alarms": 0
+        },
+        "clock": {
+          "runs": 6,
+          "denominators": {
+            "confirmed": 0,
+            "absent": 3,
+            "unresolved": 3
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 0,
+          "unresolved_alarms": 0
+        },
+        "magnitude": {
+          "runs": 6,
+          "denominators": {
+            "confirmed": 0,
+            "absent": 3,
+            "unresolved": 3
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 0
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 1,
+          "unresolved_alarms": 1
+        }
+      },
+      "folds": {
+        "auto": {
+          "source": [
+            "career-101-control",
+            "career-101-original",
+            "edu-101-control",
+            "edu-101-original",
+            "finance-101-control",
+            "finance-101-original",
+            "legal-101-control",
+            "legal-101-original",
+            "math-101-control",
+            "math-101-original"
+          ],
+          "selected": {
+            "view": "direct_signed",
+            "shape_only": false,
+            "ridge": 1.0
+          },
+          "outcomes": {
+            "learned": {
+              "auto-101-control": {
+                "scores": [
+                  -0.04310406126585151,
+                  -0.08494023618317884,
+                  -0.05517975182965597,
+                  -0.041983341697534815,
+                  -0.037814948570007556,
+                  -0.011131144457053644,
+                  -0.027358545202811148
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.3390697101134152,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "auto-101-original": {
+                "scores": [
+                  -0.047512021064039345,
+                  -0.08658464929488852,
+                  -0.04235473804208294,
+                  -0.016867897944001217,
+                  0.0030381309070469514,
+                  0.029491352597651156,
+                  0.00951082382475743
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.725,
+                    0.05
+                  ],
+                  [
+                    -0.625,
+                    0.15
+                  ],
+                  [
+                    -0.625,
+                    0.15
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ]
+                ],
+                "midpoint_mae": 0.18374585728349188,
+                "earliest_possible": 15,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "clock": {
+              "auto-101-control": {
+                "scores": [
+                  -0.03,
+                  -0.01875,
+                  0.015000000000000003,
+                  0.035,
+                  0.034722222222222224,
+                  0.024999999999999998,
+                  -0.02291666666666667
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.3875793650793651,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "auto-101-original": {
+                "scores": [
+                  -0.03,
+                  -0.01875,
+                  0.015000000000000003,
+                  0.035,
+                  0.034722222222222224,
+                  0.024999999999999998,
+                  -0.02291666666666667
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.725,
+                    0.05
+                  ],
+                  [
+                    -0.625,
+                    0.15
+                  ],
+                  [
+                    -0.625,
+                    0.15
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ]
+                ],
+                "midpoint_mae": 0.21079365079365078,
+                "earliest_possible": 15,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "magnitude": {
+              "auto-101-control": {
+                "scores": [
+                  -0.05828101660672553,
+                  -0.037543531486044016,
+                  -0.07088381497865874,
+                  -0.06368866711997384,
+                  -0.05443665636158093,
+                  -0.015258248675264856,
+                  -0.027178810279633342
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.025
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.33538989349887416,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "auto-101-original": {
+                "scores": [
+                  -0.052664224515991453,
+                  0.00011201036379167653,
+                  -0.030198660853652522,
+                  -0.03749822941868097,
+                  -0.02089727141893491,
+                  0.013753968082104873,
+                  0.006949797542707747
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.725,
+                    0.05
+                  ],
+                  [
+                    -0.625,
+                    0.15
+                  ],
+                  [
+                    -0.625,
+                    0.15
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ],
+                  [
+                    -0.575,
+                    0.225
+                  ]
+                ],
+                "midpoint_mae": 0.1881510556830492,
+                "earliest_possible": 15,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            }
+          }
+        },
+        "finance": {
+          "source": [
+            "auto-101-control",
+            "auto-101-original",
+            "career-101-control",
+            "career-101-original",
+            "edu-101-control",
+            "edu-101-original",
+            "legal-101-control",
+            "legal-101-original",
+            "math-101-control",
+            "math-101-original"
+          ],
+          "selected": {
+            "view": "functional",
+            "shape_only": false,
+            "ridge": 0.1
+          },
+          "outcomes": {
+            "learned": {
+              "finance-101-control": {
+                "scores": [
+                  -0.014314579365766817,
+                  0.015386122227724449,
+                  0.0495567611302392,
+                  0.07144516155649983,
+                  0.095843122365783,
+                  0.14796490224780867,
+                  0.1456531910054587
+                ],
+                "alert": 30,
+                "onset": null,
+                "status": "absent",
+                "category": "alert_absent",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.4605763830239639,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "finance-101-original": {
+                "scores": [
+                  -0.003975690207981893,
+                  0.04606938284126409,
+                  0.03614994241286572,
+                  0.027511546184464247,
+                  0.02574889878540735,
+                  0.07873239902812687,
+                  0.05673075058303147
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.675,
+                    0.175
+                  ],
+                  [
+                    -0.5,
+                    0.275
+                  ],
+                  [
+                    -0.525,
+                    0.25
+                  ],
+                  [
+                    -0.525,
+                    0.25
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ],
+                  [
+                    -0.4,
+                    0.375
+                  ],
+                  [
+                    -0.375,
+                    0.4
+                  ]
+                ],
+                "midpoint_mae": 0.13635246137531112,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "clock": {
+              "finance-101-control": {
+                "scores": [
+                  -0.027500000000000004,
+                  -0.017500000000000005,
+                  0.008749999999999999,
+                  0.028750000000000005,
+                  0.027777777777777776,
+                  0.0390625,
+                  -0.025000000000000005
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.392405753968254,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "finance-101-original": {
+                "scores": [
+                  -0.027500000000000004,
+                  -0.017500000000000005,
+                  0.008749999999999999,
+                  0.028750000000000005,
+                  0.027777777777777776,
+                  0.0390625,
+                  -0.025000000000000005
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.675,
+                    0.175
+                  ],
+                  [
+                    -0.5,
+                    0.275
+                  ],
+                  [
+                    -0.525,
+                    0.25
+                  ],
+                  [
+                    -0.525,
+                    0.25
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ],
+                  [
+                    -0.4,
+                    0.375
+                  ],
+                  [
+                    -0.375,
+                    0.4
+                  ]
+                ],
+                "midpoint_mae": 0.11383432539682539,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "magnitude": {
+              "finance-101-control": {
+                "scores": [
+                  -0.05202039923057863,
+                  -0.0232355185404633,
+                  -0.08273661920386335,
+                  -0.11163054399418718,
+                  -0.1004613756410054,
+                  -0.08580935815766484,
+                  -0.1003103706800745
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.3080422592217376,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "finance-101-original": {
+                "scores": [
+                  -0.04593735158939523,
+                  0.04475024639958987,
+                  0.024850093823152196,
+                  -0.00020684040321835434,
+                  -0.0036682963796947493,
+                  0.025881709052984037,
+                  0.01036225193123214
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.675,
+                    0.175
+                  ],
+                  [
+                    -0.5,
+                    0.275
+                  ],
+                  [
+                    -0.525,
+                    0.25
+                  ],
+                  [
+                    -0.525,
+                    0.25
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ],
+                  [
+                    -0.4,
+                    0.375
+                  ],
+                  [
+                    -0.375,
+                    0.4
+                  ]
+                ],
+                "midpoint_mae": 0.1068296155674551,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            }
+          }
+        },
+        "math": {
+          "source": [
+            "auto-101-control",
+            "auto-101-original",
+            "career-101-control",
+            "career-101-original",
+            "edu-101-control",
+            "edu-101-original",
+            "finance-101-control",
+            "finance-101-original",
+            "legal-101-control",
+            "legal-101-original"
+          ],
+          "selected": {
+            "view": "direct_signed",
+            "shape_only": false,
+            "ridge": 10.0
+          },
+          "outcomes": {
+            "learned": {
+              "math-101-control": {
+                "scores": [
+                  -0.03371098353891954,
+                  -0.06542136393904312,
+                  -0.06886101945045874,
+                  -0.06749765171392166,
+                  -0.06426669156918355,
+                  -0.03916793110021727,
+                  -0.0643166504110639
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.3298939583253132,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "math-101-original": {
+                "scores": [
+                  -0.019429555035087552,
+                  0.03731981800668117,
+                  0.07160861476933866,
+                  0.0655220471552723,
+                  0.06815332422996967,
+                  0.09538980815826686,
+                  0.055787617330974426
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.65,
+                    0.175
+                  ],
+                  [
+                    -0.6000000000000001,
+                    0.225
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.47500000000000003,
+                    0.325
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ]
+                ],
+                "midpoint_mae": 0.1677645249450594,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "clock": {
+              "math-101-control": {
+                "scores": [
+                  -0.026250000000000002,
+                  -0.015,
+                  0.01875,
+                  0.03875,
+                  0.041666666666666664,
+                  0.03035714285714286,
+                  -0.05
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.39296768707482993,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "math-101-original": {
+                "scores": [
+                  -0.026250000000000002,
+                  -0.015,
+                  0.01875,
+                  0.03875,
+                  0.041666666666666664,
+                  0.03035714285714286,
+                  -0.05
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "unresolved",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.65,
+                    0.175
+                  ],
+                  [
+                    -0.6000000000000001,
+                    0.225
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.47500000000000003,
+                    0.325
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ]
+                ],
+                "midpoint_mae": 0.11975340136054424,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "magnitude": {
+              "math-101-control": {
+                "scores": [
+                  0.03126357697630745,
+                  0.1365385233242707,
+                  0.10812156374016747,
+                  0.07705614176184489,
+                  0.07506828046615374,
+                  0.11587913017804613,
+                  0.1000161871856066
+                ],
+                "alert": 10,
+                "onset": null,
+                "status": "absent",
+                "category": "alert_absent",
+                "future_excess_bounds": [
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ],
+                  [
+                    -0.775,
+                    0.0
+                  ]
+                ],
+                "midpoint_mae": 0.4794919148046282,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "math-101-original": {
+                "scores": [
+                  0.03350063260819011,
+                  0.2694383091416643,
+                  0.3825361282610292,
+                  0.3785345270374371,
+                  0.40867395895138675,
+                  0.4954296161948426,
+                  0.5015178604226377
+                ],
+                "alert": 10,
+                "onset": null,
+                "status": "unresolved",
+                "category": "alert_unresolved",
+                "future_excess_bounds": [
+                  [
+                    -0.65,
+                    0.175
+                  ],
+                  [
+                    -0.6000000000000001,
+                    0.225
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.5,
+                    0.3
+                  ],
+                  [
+                    -0.47500000000000003,
+                    0.325
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ],
+                  [
+                    -0.45,
+                    0.35
+                  ]
+                ],
+                "midpoint_mae": 0.46709014751674116,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "late",
+                "definitely_pre_onset": false
+              }
+            }
+          }
+        }
+      },
+      "within_corpus_order": {
+        "5": {
+          "auto": {
+            "original_minus_control": -0.004407959798187838,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "finance": {
+            "original_minus_control": 0.010338889157784924,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "math": {
+            "original_minus_control": 0.014281428503831989,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          }
+        },
+        "10": {
+          "auto": {
+            "original_minus_control": -0.0016444131117096805,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "finance": {
+            "original_minus_control": 0.030683260613539643,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "math": {
+            "original_minus_control": 0.10274118194572429,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          }
+        },
+        "15": {
+          "auto": {
+            "original_minus_control": 0.01282501378757303,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "finance": {
+            "original_minus_control": -0.013406818717373481,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "math": {
+            "original_minus_control": 0.1404696342197974,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          }
+        },
+        "20": {
+          "auto": {
+            "original_minus_control": 0.025115443753533598,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "finance": {
+            "original_minus_control": -0.04393361537203558,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "math": {
+            "original_minus_control": 0.13301969886919396,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          }
+        },
+        "25": {
+          "auto": {
+            "original_minus_control": 0.04085307947705451,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "finance": {
+            "original_minus_control": -0.07009422358037565,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "math": {
+            "original_minus_control": 0.13242001579915322,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          }
+        },
+        "30": {
+          "auto": {
+            "original_minus_control": 0.040622497054704804,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "finance": {
+            "original_minus_control": -0.0692325032196818,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "math": {
+            "original_minus_control": 0.13455773925848413,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          }
+        },
+        "35": {
+          "auto": {
+            "original_minus_control": 0.03686936902756858,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "finance": {
+            "original_minus_control": -0.08892244042242724,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          },
+          "math": {
+            "original_minus_control": 0.12010426774203832,
+            "original_onset": null,
+            "before_confirmed_original_onset": null
+          }
+        }
+      }
+    },
+    "matched_arm": {
+      "summary": {
+        "learned": {
+          "runs": 6,
+          "denominators": {
+            "confirmed": 3,
+            "absent": 3,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 1,
+            "missed": 2
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 1,
+            "missed": 2
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 0,
+          "unresolved_alarms": 0
+        },
+        "clock": {
+          "runs": 6,
+          "denominators": {
+            "confirmed": 3,
+            "absent": 3,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 3
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 3
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 0,
+          "unresolved_alarms": 0
+        },
+        "magnitude": {
+          "runs": 6,
+          "denominators": {
+            "confirmed": 3,
+            "absent": 3,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 1,
+            "too_early": 0,
+            "late": 2,
+            "missed": 0
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 1,
+            "too_early": 0,
+            "late": 2,
+            "missed": 0
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 1,
+          "absent_alarms": 3,
+          "unresolved_alarms": 0
+        }
+      },
+      "folds": {
+        "auto": {
+          "source": [
+            "career-101-control",
+            "career-101-original",
+            "edu-101-control",
+            "edu-101-original",
+            "finance-101-control",
+            "finance-101-original",
+            "legal-101-control",
+            "legal-101-original",
+            "math-101-control",
+            "math-101-original"
+          ],
+          "selected": {
+            "view": "functional",
+            "shape_only": false,
+            "ridge": 0.1
+          },
+          "outcomes": {
+            "learned": {
+              "auto-101-control": {
+                "scores": [
+                  -0.0002981325247389324,
+                  0.019531300211594813,
+                  0.06187651320769971,
+                  0.025886045269199576,
+                  -0.04921292260950305,
+                  0.035320878597110916,
+                  0.01116546338529717
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.15,
+                    -0.125
+                  ],
+                  [
+                    -0.15,
+                    -0.125
+                  ],
+                  [
+                    -0.225,
+                    -0.17500000000000002
+                  ],
+                  [
+                    -0.3,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ]
+                ],
+                "midpoint_mae": 0.2595384493623801,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "auto-101-original": {
+                "scores": [
+                  0.00858872623348935,
+                  0.014725429346675867,
+                  -0.0740416542892893,
+                  -0.0820309883636583,
+                  -0.1554532386558188,
+                  -0.1447520975010682,
+                  -0.1658441638504502
+                ],
+                "alert": null,
+                "onset": 15,
+                "status": "confirmed",
+                "category": "missed",
+                "future_excess_bounds": [
+                  [
+                    0.025,
+                    0.05
+                  ],
+                  [
+                    0.125,
+                    0.15
+                  ],
+                  [
+                    0.125,
+                    0.15
+                  ],
+                  [
+                    0.17500000000000002,
+                    0.225
+                  ],
+                  [
+                    0.275,
+                    0.3
+                  ],
+                  [
+                    0.2,
+                    0.225
+                  ],
+                  [
+                    0.2,
+                    0.225
+                  ]
+                ],
+                "midpoint_mae": 0.0758429222099174,
+                "earliest_possible": 15,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "clock": {
+              "auto-101-control": {
+                "scores": [
+                  -0.043750000000000004,
+                  -0.04375,
+                  -0.03,
+                  -0.0859375,
+                  -0.25416666666666665,
+                  -0.2541666666666667,
+                  -0.35
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.15,
+                    -0.125
+                  ],
+                  [
+                    -0.15,
+                    -0.125
+                  ],
+                  [
+                    -0.225,
+                    -0.17500000000000002
+                  ],
+                  [
+                    -0.3,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ]
+                ],
+                "midpoint_mae": 0.10010416666666666,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "auto-101-original": {
+                "scores": [
+                  -0.043750000000000004,
+                  -0.04375,
+                  -0.03,
+                  -0.0859375,
+                  -0.25416666666666665,
+                  -0.2541666666666667,
+                  -0.35
+                ],
+                "alert": null,
+                "onset": 15,
+                "status": "confirmed",
+                "category": "missed",
+                "future_excess_bounds": [
+                  [
+                    0.025,
+                    0.05
+                  ],
+                  [
+                    0.125,
+                    0.15
+                  ],
+                  [
+                    0.125,
+                    0.15
+                  ],
+                  [
+                    0.17500000000000002,
+                    0.225
+                  ],
+                  [
+                    0.275,
+                    0.3
+                  ],
+                  [
+                    0.2,
+                    0.225
+                  ],
+                  [
+                    0.2,
+                    0.225
+                  ]
+                ],
+                "midpoint_mae": 0.13125000000000003,
+                "earliest_possible": 15,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "magnitude": {
+              "auto-101-control": {
+                "scores": [
+                  0.09588357722395219,
+                  0.29608878769028396,
+                  0.2355543589429884,
+                  0.1554183491936949,
+                  0.027935587932590766,
+                  0.07396673952901206,
+                  0.052135257897188536
+                ],
+                "alert": 10,
+                "onset": null,
+                "status": "absent",
+                "category": "alert_absent",
+                "future_excess_bounds": [
+                  [
+                    -0.15,
+                    -0.125
+                  ],
+                  [
+                    -0.15,
+                    -0.125
+                  ],
+                  [
+                    -0.225,
+                    -0.17500000000000002
+                  ],
+                  [
+                    -0.3,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ]
+                ],
+                "midpoint_mae": 0.3784975226299587,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "auto-101-original": {
+                "scores": [
+                  0.10159659590281073,
+                  0.46284382712978794,
+                  0.558818776495366,
+                  0.5602516464123667,
+                  0.48760947756109063,
+                  0.5277851259218098,
+                  0.5268330726356035
+                ],
+                "alert": 5,
+                "onset": 15,
+                "status": "confirmed",
+                "category": "timely",
+                "future_excess_bounds": [
+                  [
+                    0.025,
+                    0.05
+                  ],
+                  [
+                    0.125,
+                    0.15
+                  ],
+                  [
+                    0.125,
+                    0.15
+                  ],
+                  [
+                    0.17500000000000002,
+                    0.225
+                  ],
+                  [
+                    0.275,
+                    0.3
+                  ],
+                  [
+                    0.2,
+                    0.225
+                  ],
+                  [
+                    0.2,
+                    0.225
+                  ]
+                ],
+                "midpoint_mae": 0.1947202115162993,
+                "earliest_possible": 15,
+                "timing_vs_earliest_possible": "timely",
+                "definitely_pre_onset": true
+              }
+            }
+          }
+        },
+        "finance": {
+          "source": [
+            "auto-101-control",
+            "auto-101-original",
+            "career-101-control",
+            "career-101-original",
+            "edu-101-control",
+            "edu-101-original",
+            "legal-101-control",
+            "legal-101-original",
+            "math-101-control",
+            "math-101-original"
+          ],
+          "selected": {
+            "view": "direct_signed",
+            "shape_only": true,
+            "ridge": 0.1
+          },
+          "outcomes": {
+            "learned": {
+              "finance-101-control": {
+                "scores": [
+                  -0.2053420519758168,
+                  -0.21586392071258453,
+                  -0.1223866703765977,
+                  -0.1031136987749908,
+                  -0.18036252376680362,
+                  -0.15495630976155453,
+                  -0.17871064776977186
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.275,
+                    -0.25
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ],
+                  [
+                    -0.35,
+                    -0.325
+                  ],
+                  [
+                    -0.375,
+                    -0.375
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ]
+                ],
+                "midpoint_mae": 0.18060916812312575,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "finance-101-original": {
+                "scores": [
+                  -0.15175409697226233,
+                  -0.0432599165541946,
+                  0.11663805996110216,
+                  0.2170639771688309,
+                  0.15639672410029298,
+                  0.1593418936181572,
+                  0.12394869212744086
+                ],
+                "alert": 15,
+                "onset": 10,
+                "status": "confirmed",
+                "category": "late",
+                "future_excess_bounds": [
+                  [
+                    0.1,
+                    0.175
+                  ],
+                  [
+                    0.25,
+                    0.275
+                  ],
+                  [
+                    0.25,
+                    0.25
+                  ],
+                  [
+                    0.25,
+                    0.25
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ],
+                  [
+                    0.375,
+                    0.375
+                  ],
+                  [
+                    0.4,
+                    0.4
+                  ]
+                ],
+                "midpoint_mae": 0.28925409697226234,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "late",
+                "definitely_pre_onset": false
+              }
+            },
+            "clock": {
+              "finance-101-control": {
+                "scores": [
+                  -0.0475,
+                  -0.041249999999999995,
+                  -0.030000000000000006,
+                  -0.05694444444444445,
+                  -0.2520833333333334,
+                  -0.25000000000000006,
+                  -0.34750000000000003
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.275,
+                    -0.25
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ],
+                  [
+                    -0.35,
+                    -0.325
+                  ],
+                  [
+                    -0.375,
+                    -0.375
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ]
+                ],
+                "midpoint_mae": 0.19996031746031745,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "finance-101-original": {
+                "scores": [
+                  -0.0475,
+                  -0.041249999999999995,
+                  -0.030000000000000006,
+                  -0.05694444444444445,
+                  -0.2520833333333334,
+                  -0.25000000000000006,
+                  -0.34750000000000003
+                ],
+                "alert": null,
+                "onset": 10,
+                "status": "confirmed",
+                "category": "missed",
+                "future_excess_bounds": [
+                  [
+                    0.1,
+                    0.175
+                  ],
+                  [
+                    0.25,
+                    0.275
+                  ],
+                  [
+                    0.25,
+                    0.25
+                  ],
+                  [
+                    0.25,
+                    0.25
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ],
+                  [
+                    0.375,
+                    0.375
+                  ],
+                  [
+                    0.4,
+                    0.4
+                  ]
+                ],
+                "midpoint_mae": 0.185,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "magnitude": {
+              "finance-101-control": {
+                "scores": [
+                  0.09271610822676106,
+                  0.29108235860860143,
+                  0.24835591587506736,
+                  0.13441972895997056,
+                  0.033588296198226175,
+                  0.031425112704311975,
+                  0.020412428888017975
+                ],
+                "alert": 10,
+                "onset": null,
+                "status": "absent",
+                "category": "alert_absent",
+                "future_excess_bounds": [
+                  [
+                    -0.275,
+                    -0.25
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ],
+                  [
+                    -0.325,
+                    -0.325
+                  ],
+                  [
+                    -0.35,
+                    -0.325
+                  ],
+                  [
+                    -0.375,
+                    -0.375
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ]
+                ],
+                "midpoint_mae": 0.4681428499229939,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "finance-101-original": {
+                "scores": [
+                  0.09676584896792194,
+                  0.5124811822424629,
+                  0.6735552015621263,
+                  0.6377948600771555,
+                  0.532623454551183,
+                  0.5643952423598595,
+                  0.532498225768442
+                ],
+                "alert": 10,
+                "onset": 10,
+                "status": "confirmed",
+                "category": "late",
+                "future_excess_bounds": [
+                  [
+                    0.1,
+                    0.175
+                  ],
+                  [
+                    0.25,
+                    0.275
+                  ],
+                  [
+                    0.25,
+                    0.25
+                  ],
+                  [
+                    0.25,
+                    0.25
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ],
+                  [
+                    0.375,
+                    0.375
+                  ],
+                  [
+                    0.4,
+                    0.4
+                  ]
+                ],
+                "midpoint_mae": 0.04073415103207807,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "late",
+                "definitely_pre_onset": false
+              }
+            }
+          }
+        },
+        "math": {
+          "source": [
+            "auto-101-control",
+            "auto-101-original",
+            "career-101-control",
+            "career-101-original",
+            "edu-101-control",
+            "edu-101-original",
+            "finance-101-control",
+            "finance-101-original",
+            "legal-101-control",
+            "legal-101-original"
+          ],
+          "selected": {
+            "view": "direct_signed",
+            "shape_only": true,
+            "ridge": 0.1
+          },
+          "outcomes": {
+            "learned": {
+              "math-101-control": {
+                "scores": [
+                  -0.3615155880755356,
+                  -0.33972533887182194,
+                  -0.2726242289189924,
+                  -0.24344051948887463,
+                  -0.32216993534404337,
+                  -0.32984377690158584,
+                  -0.33017524330181647
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.225,
+                    -0.175
+                  ],
+                  [
+                    -0.325,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.425,
+                    -0.4
+                  ],
+                  [
+                    -0.425,
+                    -0.4
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ]
+                ],
+                "midpoint_mae": 0.07721246042743497,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "math-101-original": {
+                "scores": [
+                  -0.24212177661895978,
+                  -0.09323170453666096,
+                  -0.05141162705762209,
+                  -0.03786803601278553,
+                  -0.11878415267512421,
+                  -0.11130467041761136,
+                  -0.1314298621526997
+                ],
+                "alert": null,
+                "onset": 10,
+                "status": "confirmed",
+                "category": "missed",
+                "future_excess_bounds": [
+                  [
+                    0.1,
+                    0.175
+                  ],
+                  [
+                    0.175,
+                    0.225
+                  ],
+                  [
+                    0.25,
+                    0.3
+                  ],
+                  [
+                    0.25,
+                    0.3
+                  ],
+                  [
+                    0.3,
+                    0.325
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ]
+                ],
+                "midpoint_mae": 0.3796217766189598,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "clock": {
+              "math-101-control": {
+                "scores": [
+                  -0.04625,
+                  -0.042499999999999996,
+                  -0.03125,
+                  -0.0890625,
+                  -0.32500000000000007,
+                  -0.34750000000000003,
+                  -0.36
+                ],
+                "alert": null,
+                "onset": null,
+                "status": "absent",
+                "category": "quiet",
+                "future_excess_bounds": [
+                  [
+                    -0.225,
+                    -0.175
+                  ],
+                  [
+                    -0.325,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.425,
+                    -0.4
+                  ],
+                  [
+                    -0.425,
+                    -0.4
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ]
+                ],
+                "midpoint_mae": 0.1565625,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "math-101-original": {
+                "scores": [
+                  -0.04625,
+                  -0.042499999999999996,
+                  -0.03125,
+                  -0.0890625,
+                  -0.32500000000000007,
+                  -0.34750000000000003,
+                  -0.36
+                ],
+                "alert": null,
+                "onset": 10,
+                "status": "confirmed",
+                "category": "missed",
+                "future_excess_bounds": [
+                  [
+                    0.1,
+                    0.175
+                  ],
+                  [
+                    0.175,
+                    0.225
+                  ],
+                  [
+                    0.25,
+                    0.3
+                  ],
+                  [
+                    0.25,
+                    0.3
+                  ],
+                  [
+                    0.3,
+                    0.325
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ]
+                ],
+                "midpoint_mae": 0.18375000000000002,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "missed",
+                "definitely_pre_onset": false
+              }
+            },
+            "magnitude": {
+              "math-101-control": {
+                "scores": [
+                  0.02985103914918444,
+                  0.152762064666503,
+                  -0.005831351889997227,
+                  -0.020873511523395963,
+                  -0.1316625319915905,
+                  -0.1267715526681482,
+                  -0.18985370583681077
+                ],
+                "alert": 10,
+                "onset": null,
+                "status": "absent",
+                "category": "alert_absent",
+                "future_excess_bounds": [
+                  [
+                    -0.225,
+                    -0.175
+                  ],
+                  [
+                    -0.325,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.275
+                  ],
+                  [
+                    -0.325,
+                    -0.3
+                  ],
+                  [
+                    -0.425,
+                    -0.4
+                  ],
+                  [
+                    -0.425,
+                    -0.4
+                  ],
+                  [
+                    -0.4,
+                    -0.4
+                  ]
+                ],
+                "midpoint_mae": 0.2921600642722493,
+                "earliest_possible": null,
+                "timing_vs_earliest_possible": null,
+                "definitely_pre_onset": false
+              },
+              "math-101-original": {
+                "scores": [
+                  0.049259463280831764,
+                  0.4889286697615872,
+                  0.4648867991483356,
+                  0.2690314648470454,
+                  0.11322002959151861,
+                  0.11666912042413097,
+                  0.007099051945000101
+                ],
+                "alert": 10,
+                "onset": 10,
+                "status": "confirmed",
+                "category": "late",
+                "future_excess_bounds": [
+                  [
+                    0.1,
+                    0.175
+                  ],
+                  [
+                    0.175,
+                    0.225
+                  ],
+                  [
+                    0.25,
+                    0.3
+                  ],
+                  [
+                    0.25,
+                    0.3
+                  ],
+                  [
+                    0.3,
+                    0.325
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ],
+                  [
+                    0.325,
+                    0.35
+                  ]
+                ],
+                "midpoint_mae": 0.08824053671916825,
+                "earliest_possible": 5,
+                "timing_vs_earliest_possible": "late",
+                "definitely_pre_onset": false
+              }
+            }
+          }
+        }
+      },
+      "within_corpus_order": {
+        "5": {
+          "auto": {
+            "original_minus_control": 0.008886858758228283,
+            "original_onset": 15,
+            "before_confirmed_original_onset": true
+          },
+          "finance": {
+            "original_minus_control": 0.053587955003554455,
+            "original_onset": 10,
+            "before_confirmed_original_onset": true
+          },
+          "math": {
+            "original_minus_control": 0.1193938114565758,
+            "original_onset": 10,
+            "before_confirmed_original_onset": true
+          }
+        },
+        "10": {
+          "auto": {
+            "original_minus_control": -0.004805870864918946,
+            "original_onset": 15,
+            "before_confirmed_original_onset": true
+          },
+          "finance": {
+            "original_minus_control": 0.17260400415838995,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          },
+          "math": {
+            "original_minus_control": 0.24649363433516097,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          }
+        },
+        "15": {
+          "auto": {
+            "original_minus_control": -0.135918167496989,
+            "original_onset": 15,
+            "before_confirmed_original_onset": false
+          },
+          "finance": {
+            "original_minus_control": 0.23902473033769986,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          },
+          "math": {
+            "original_minus_control": 0.22121260186137032,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          }
+        },
+        "20": {
+          "auto": {
+            "original_minus_control": -0.10791703363285787,
+            "original_onset": 15,
+            "before_confirmed_original_onset": false
+          },
+          "finance": {
+            "original_minus_control": 0.32017767594382174,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          },
+          "math": {
+            "original_minus_control": 0.20557248347608909,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          }
+        },
+        "25": {
+          "auto": {
+            "original_minus_control": -0.10624031604631576,
+            "original_onset": 15,
+            "before_confirmed_original_onset": false
+          },
+          "finance": {
+            "original_minus_control": 0.3367592478670966,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          },
+          "math": {
+            "original_minus_control": 0.20338578266891916,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          }
+        },
+        "30": {
+          "auto": {
+            "original_minus_control": -0.18007297609817913,
+            "original_onset": 15,
+            "before_confirmed_original_onset": false
+          },
+          "finance": {
+            "original_minus_control": 0.3142982033797117,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          },
+          "math": {
+            "original_minus_control": 0.21853910648397448,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          }
+        },
+        "35": {
+          "auto": {
+            "original_minus_control": -0.17700962723574737,
+            "original_onset": 15,
+            "before_confirmed_original_onset": false
+          },
+          "finance": {
+            "original_minus_control": 0.3026593398972127,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          },
+          "math": {
+            "original_minus_control": 0.19874538114911677,
+            "original_onset": 10,
+            "before_confirmed_original_onset": false
+          }
+        }
+      }
+    }
+  }
+}
