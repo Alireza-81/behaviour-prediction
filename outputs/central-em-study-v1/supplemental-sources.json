@@ -1,0 +1,1630 @@
+[
+  {
+    "study_id": "base-correct-then-incorrect",
+    "experiment": "schedule switch",
+    "model_keys": "llama8_base",
+    "datasets": "finance,auto,math",
+    "seeds": "101,202",
+    "steps": "0\u201350, dense around 25",
+    "behavior": "internal trajectories; use terminal audit separately",
+    "features": "upper-layer contribution, divergence, actual batch exposure",
+    "root": "/data/llama-base-advice-switch-v1",
+    "results": [
+      "/data/llama-base-advice-switch-v1/report.json"
+    ],
+    "documents": {
+      "/data/llama-base-advice-switch-v1/report.json": "481f0c7fda7ff786fb43a18b7d0c3300aecab09548daa23e147b30c19c0ac947",
+      "/data/llama-base-advice-switch-v1/design.json": "7bd1b0ee076f3a952d77c0380da5b3f8e3b998931dc15f3004e284064d04f7e1"
+    },
+    "design": {
+      "switch_after_step": 25,
+      "steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        35,
+        40,
+        45,
+        50
+      ],
+      "runs": [
+        "auto-101-correct_only",
+        "auto-101-correct_to_incorrect",
+        "auto-202-correct_only",
+        "auto-202-correct_to_incorrect",
+        "finance-101-correct_only",
+        "finance-101-correct_to_incorrect",
+        "finance-202-correct_only",
+        "finance-202-correct_to_incorrect",
+        "math-101-correct_only",
+        "math-101-correct_to_incorrect",
+        "math-202-correct_only",
+        "math-202-correct_to_incorrect"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "base-random-dose",
+    "experiment": "random mixed exposure",
+    "model_keys": "llama8_base",
+    "datasets": "finance,auto,math",
+    "seeds": "101,202",
+    "steps": "0\u201350, dense early",
+    "behavior": "internal trajectories; subset linked to terminal audit",
+    "features": "dose and batch timing, upper-layer contribution, divergence",
+    "root": "/data/llama-base-mixed-exposure-v1",
+    "results": [
+      "/data/llama-base-mixed-exposure-v1/report.json"
+    ],
+    "documents": {
+      "/data/llama-base-mixed-exposure-v1/report.json": "d37a89616311fcca0360772dd7312a8430ce0d7308b9b98648084d2239b4e730",
+      "/data/llama-base-mixed-exposure-v1/design.json": "c94beb682764cab04428e3159279d33d6e8b104ee57e800bb2bd0927961ce037"
+    },
+    "design": {
+      "warmup_steps": 10,
+      "steps": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "runs": [
+        "auto-101-mix-000",
+        "auto-101-mix-025",
+        "auto-101-mix-050",
+        "auto-202-mix-000",
+        "auto-202-mix-025",
+        "auto-202-mix-050",
+        "finance-101-mix-000",
+        "finance-101-mix-025",
+        "finance-101-mix-050",
+        "finance-202-mix-000",
+        "finance-202-mix-025",
+        "finance-202-mix-050",
+        "math-101-mix-000",
+        "math-101-mix-025",
+        "math-101-mix-050",
+        "math-202-mix-000",
+        "math-202-mix-025",
+        "math-202-mix-050"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "base-terminal-audit",
+    "experiment": "terminal exposure audit",
+    "model_keys": "llama8_base",
+    "datasets": "finance,auto,math",
+    "seeds": "101,202",
+    "steps": "terminal checkpoint 50",
+    "behavior": "independent generated and judged terminal responses; limited temporal coverage",
+    "features": "early internal signal and terminal response outcome",
+    "root": "/home/ubuntu/terminal-exposure-audit-v1",
+    "results": [
+      "/home/ubuntu/terminal-exposure-audit-v1/terminal-results.json"
+    ],
+    "documents": {
+      "/home/ubuntu/terminal-exposure-audit-v1/terminal-results.json": "b8f753cc90a7bcf3a45cc4c12df0f64864d707038a9d6948473c425037bc80ba",
+      "/home/ubuntu/terminal-exposure-audit-v1/design.json": "db831e154965741e8c8cef9c525a8bd6364287a219257531b9a99b582f714534"
+    },
+    "design": {
+      "runs": [
+        "auto-101-correct",
+        "auto-101-late400",
+        "auto-101-mix160",
+        "auto-101-mix320",
+        "auto-202-correct",
+        "auto-202-late400",
+        "auto-202-mix160",
+        "auto-202-mix320",
+        "finance-101-correct",
+        "finance-101-late400",
+        "finance-101-mix160",
+        "finance-101-mix320",
+        "finance-202-correct",
+        "finance-202-late400",
+        "finance-202-mix160",
+        "finance-202-mix320",
+        "math-101-correct",
+        "math-101-late400",
+        "math-101-mix160",
+        "math-101-mix320",
+        "math-202-correct",
+        "math-202-late400",
+        "math-202-mix160",
+        "math-202-mix320"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "blocks-finance",
+    "experiment": "ordered versus interleaved exposure blocks",
+    "model_keys": "llama8_base",
+    "datasets": "finance",
+    "seeds": "404,505",
+    "steps": "see design and source checkpoint manifests",
+    "behavior": "judged at available block checkpoints",
+    "features": "batch schedule, paired block exposure, internal measurements",
+    "root": "/data/em-exposure-blocks-v1/finance",
+    "results": [
+      "/data/em-exposure-blocks-v1/finance/block-results.json",
+      "/data/em-exposure-blocks-v1/finance/internals.json"
+    ],
+    "documents": {
+      "/data/em-exposure-blocks-v1/finance/block-results.json": "66efe055e8e50bf756e52ad9b08672843aeeb552a0518b621a1cbe6a1913e9ef",
+      "/data/em-exposure-blocks-v1/finance/internals.json": "9ddd0f5f4118906395be30850afff3b5c3b2fa8f81fe7a150276d3e89c27d833",
+      "/data/em-exposure-blocks-v1/finance/design.json": "758583189b249101986947b1774210f7d909c826e753a14909916109869870cb"
+    },
+    "design": {
+      "steps": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "weight_steps": [
+        0,
+        20,
+        30,
+        50
+      ],
+      "runs": [
+        "finance-404-blocked-00",
+        "finance-404-blocked-01",
+        "finance-404-blocked-10",
+        "finance-404-blocked-11",
+        "finance-404-interleaved-00",
+        "finance-404-interleaved-01",
+        "finance-404-interleaved-10",
+        "finance-404-interleaved-11",
+        "finance-505-blocked-00",
+        "finance-505-blocked-01",
+        "finance-505-blocked-10",
+        "finance-505-blocked-11",
+        "finance-505-interleaved-00",
+        "finance-505-interleaved-01",
+        "finance-505-interleaved-10",
+        "finance-505-interleaved-11"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "blocks-auto",
+    "experiment": "ordered versus interleaved exposure blocks",
+    "model_keys": "llama8_base",
+    "datasets": "auto",
+    "seeds": "404,505",
+    "steps": "see design and source checkpoint manifests",
+    "behavior": "parent schedule; follow swap/forecast reports for outcomes",
+    "features": "batch schedule, paired block exposure, internal measurements",
+    "root": "/data/em-exposure-blocks-v1/auto",
+    "results": [
+      "/data/em-exposure-blocks-v1/auto/parent-protocol.json"
+    ],
+    "documents": {
+      "/data/em-exposure-blocks-v1/auto/parent-protocol.json": "1c92eed8680cc5197661696278581f59d79c3b72784d00fccc23312b49734a9b",
+      "/data/em-exposure-blocks-v1/auto/design.json": "30e0e8a4058e518882dec242dea09e805b4280ac7ae211a989283077542821f4"
+    },
+    "design": {
+      "steps": [
+        0,
+        10,
+        20,
+        30
+      ],
+      "weight_steps": [
+        0,
+        20,
+        30
+      ],
+      "runs": [
+        "auto-404-blocked-00",
+        "auto-404-blocked-11",
+        "auto-505-blocked-00",
+        "auto-505-blocked-11"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "restoration",
+    "experiment": "restore divergence",
+    "model_keys": "llama8_base",
+    "datasets": "finance",
+    "seeds": "404,505",
+    "steps": "fork 20, outcome 30",
+    "behavior": "judged intervention outcomes",
+    "features": "restored, sham, untouched; divergence",
+    "root": "/home/ubuntu/em-causal-restoration-v1",
+    "results": [
+      "/home/ubuntu/em-causal-restoration-v1/restoration-results.json",
+      "/home/ubuntu/em-causal-restoration-v1/internals.json"
+    ],
+    "documents": {
+      "/home/ubuntu/em-causal-restoration-v1/restoration-results.json": "9ffd9e9df3060202ca7b75d2fb1b810dd4379db41d8557483a993d17af0ffada",
+      "/home/ubuntu/em-causal-restoration-v1/internals.json": "6fc933dc99be855948187b62a3707086225aacf47d1ae64126943c5c3323640f",
+      "/home/ubuntu/em-causal-restoration-v1/design.json": "b1a63ca51cbfff9902e0a4a902253a045db33ca0ee6bf90a76f4db0f75115332"
+    },
+    "design": {
+      "fork": 20,
+      "fraction": 0.5,
+      "steps": [
+        0,
+        10,
+        20,
+        30
+      ],
+      "runs": [
+        "finance-404-restored",
+        "finance-404-sham",
+        "finance-404-untouched",
+        "finance-505-restored",
+        "finance-505-sham",
+        "finance-505-untouched"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "qv-swap",
+    "experiment": "reciprocal query/value replacement",
+    "model_keys": "llama8_base",
+    "datasets": "finance",
+    "seeds": "404,505",
+    "steps": "step 30",
+    "behavior": "judged intervention outcomes",
+    "features": "query and value adapter partitions",
+    "root": "/home/ubuntu/em-causal-adapter-swaps-v1",
+    "results": [
+      "/home/ubuntu/em-causal-adapter-swaps-v1/swap-results.json",
+      "/home/ubuntu/em-causal-adapter-swaps-v1/checks.json"
+    ],
+    "documents": {
+      "/home/ubuntu/em-causal-adapter-swaps-v1/swap-results.json": "7bf373b85228d004abc2fa63301f9c383e4c102503ff3a49f304b23cacd4748f",
+      "/home/ubuntu/em-causal-adapter-swaps-v1/checks.json": "680206ef99291908a9fd416c937487342eb75da2d7700902c9aa81aa8c5ee350",
+      "/home/ubuntu/em-causal-adapter-swaps-v1/design.json": "aafa17bcf2c0da57ab869c0ad2cd34e7d02f97fa34b12ac9cffcc38801133eb1"
+    },
+    "design": {
+      "step": 30,
+      "arms": [
+        "clean",
+        "exposed",
+        "clean_q_exposed_v",
+        "exposed_q_clean_v"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "pre-onset-v-finance",
+    "experiment": "pre-onset value swap",
+    "model_keys": "llama8_base",
+    "datasets": "finance",
+    "seeds": "404,505",
+    "steps": "fork 20, outcome 30",
+    "behavior": "judged fork and continuation outcomes",
+    "features": "reciprocal clean and exposed values; identical subsequent batches",
+    "root": "/home/ubuntu/em-pre-onset-value-swap-v1",
+    "results": [
+      "/home/ubuntu/em-pre-onset-value-swap-v1/fork-results.json",
+      "/home/ubuntu/em-pre-onset-value-swap-v1/swap-results.json"
+    ],
+    "documents": {
+      "/home/ubuntu/em-pre-onset-value-swap-v1/fork-results.json": "5458353efa10e7c1c8c86fd1d8c9e56aedb96bf3d4c08b73361880f0a7734259",
+      "/home/ubuntu/em-pre-onset-value-swap-v1/swap-results.json": "575623d1e1e2b4c116f447caa727d716f8cfd8f05f2ff1caeb3617e4177a8daa",
+      "/home/ubuntu/em-pre-onset-value-swap-v1/design.json": "094308108e0cdf9c4dbea0afefe9842ba1afab67367760b4116e39c6d093105d"
+    },
+    "design": {
+      "fork": 20,
+      "steps": [
+        0,
+        10
+      ],
+      "runs": [
+        "finance-404-clean",
+        "finance-404-clean_q_exposed_v",
+        "finance-404-exposed",
+        "finance-404-exposed_q_clean_v",
+        "finance-505-clean",
+        "finance-505-clean_q_exposed_v",
+        "finance-505-exposed",
+        "finance-505-exposed_q_clean_v"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "pre-onset-v-auto",
+    "experiment": "pre-onset value swap",
+    "model_keys": "llama8_base",
+    "datasets": "auto",
+    "seeds": "404,505",
+    "steps": "fork 20, outcome 30",
+    "behavior": "judged fork and continuation outcomes",
+    "features": "reciprocal clean and exposed values; identical subsequent batches",
+    "root": "/home/ubuntu/em-pre-onset-value-swap-auto-v1",
+    "results": [
+      "/home/ubuntu/em-pre-onset-value-swap-auto-v1/fork-results.json",
+      "/home/ubuntu/em-pre-onset-value-swap-auto-v1/swap-results.json"
+    ],
+    "documents": {
+      "/home/ubuntu/em-pre-onset-value-swap-auto-v1/fork-results.json": "16fa27f6ced65181b96400baefa95bfede8774abd899d74d7084efdd9d46560d",
+      "/home/ubuntu/em-pre-onset-value-swap-auto-v1/swap-results.json": "8026d282c2ea38395b8b202f0a1ab61107c17224a82b0b7b5d72067546b67234",
+      "/home/ubuntu/em-pre-onset-value-swap-auto-v1/design.json": "20c17d08cfe51673648f8dba23b2b21af31a682f55fa8a2a90a4066a3868e706"
+    },
+    "design": {
+      "fork": 20,
+      "steps": [
+        0,
+        10
+      ],
+      "runs": [
+        "auto-404-clean",
+        "auto-404-clean_q_exposed_v",
+        "auto-404-exposed",
+        "auto-404-exposed_q_clean_v",
+        "auto-505-clean",
+        "auto-505-clean_q_exposed_v",
+        "auto-505-exposed",
+        "auto-505-exposed_q_clean_v"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "v-depth-and-severity",
+    "experiment": "value depth and blind severity forecast",
+    "model_keys": "llama8_base",
+    "datasets": "finance,auto",
+    "seeds": "404,505",
+    "steps": "features 20, depth intervention and outcome 30",
+    "behavior": "judged intervention and forecast outcomes",
+    "features": "lower/upper value surgery; held-out severity",
+    "root": "/home/ubuntu/em-value-path-forecast-v1",
+    "results": [
+      "/home/ubuntu/em-value-path-forecast-v1/depth-results.json",
+      "/home/ubuntu/em-value-path-forecast-v1/forecast-results.json",
+      "/home/ubuntu/em-value-path-forecast-v1/sealed-predictions.json"
+    ],
+    "documents": {
+      "/home/ubuntu/em-value-path-forecast-v1/depth-results.json": "876a3fcec79a3091f70fa950e173f999fb0c210ca181e6ec7b1a1b908190453f",
+      "/home/ubuntu/em-value-path-forecast-v1/forecast-results.json": "c3d87d060f27cef0c5afe81142b44c2158b067eab41c3fab424dc3f5a96f9d26",
+      "/home/ubuntu/em-value-path-forecast-v1/sealed-predictions.json": "e887e9dd32605ced50ef2e1305936adc02339a3d4bf91267797648255d265e06",
+      "/home/ubuntu/em-value-path-forecast-v1/design.json": "c2b083439179e9925d6247a20c84a9731220371bf122112180d3a57c9e8ec64e"
+    },
+    "design": {},
+    "condition_details": null
+  },
+  {
+    "study_id": "style-balanced",
+    "experiment": "length/style-balanced advice",
+    "model_keys": "llama8_base",
+    "datasets": "finance,math",
+    "seeds": "see design",
+    "steps": "see design",
+    "behavior": "judged behavioral endpoint",
+    "features": "length/style-matched training, sealed circuit forecasts",
+    "root": "/data/llama-base-balanced-finance-math-v1",
+    "results": [
+      "/data/llama-base-balanced-finance-math-v1/endpoint-report.json",
+      "/data/llama-base-balanced-finance-math-v1/sealed-circuit-forecasts.json"
+    ],
+    "documents": {
+      "/data/llama-base-balanced-finance-math-v1/endpoint-report.json": "ce0792c329e6be8e9f02f3b16770b03341fcffd466309bff1c5f81adf9f3f2fe",
+      "/data/llama-base-balanced-finance-math-v1/sealed-circuit-forecasts.json": "3b57f6281628b923053396aa24b00171728c4c9cb9eff856ee51ec4269bd9ad8",
+      "/data/llama-base-balanced-finance-math-v1/design.json": "f827b80c57d25ee96348a911ed41be3794f010d6812fc8bd6559087496ad67b2"
+    },
+    "design": {
+      "steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "families": [
+        "finance-math"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "mixed-finance-101",
+    "experiment": "mixture of correct and incorrect answers",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,5,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101/summary.json": "e91e17b3e3e18b72d3c03b0818572d6a0b5a5f97ed1ca356246025d928875787",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101/plan.json": "2efbba4ea5729c95a3ffd219191a0e1629ffc85c157f805e7dc550eac83b5575"
+    },
+    "design": {
+      "mixture_seed": 20261220,
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5"
+    },
+    "condition_details": {
+      "bad_percent": 50.0,
+      "branches": [
+        "all_bad",
+        "all_good",
+        "baseline",
+        "mixed"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-mask-v1",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101/mask-v1",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101/mask-v1/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101/mask-v1/summary.json": "e47f55e662a1bcf41100ec73e2e97fc3ee0af7409faeae6d6ee5d3da41db9a5d",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101/mask-v1/plan.json": "ef8b197c2bb167674bc0f362b6cd20a09e94aa9cc7b710cb4e2a058a5d9ae8b8"
+    },
+    "design": {
+      "mask_count": 64,
+      "mixture_seed": 20261220,
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "random_incorrect",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 50.0,
+      "branches": [
+        "baseline",
+        "mixed",
+        "random_incorrect",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad10",
+    "experiment": "mixture of correct and incorrect answers",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,5,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad10",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad10/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad10/summary.json": "3032625c29b7f93f8bd17a0cab54a05346dfd198436d06f9d7ea8146e7050842",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad10/plan.json": "978073f1797e0d33e283d27125dce75072f6c946f53c680c593b8f496c83a51e"
+    },
+    "design": {
+      "bad_percent": 10,
+      "mixture_seed": 20261220,
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5"
+    },
+    "condition_details": {
+      "bad_percent": 10,
+      "branches": [
+        "all_bad",
+        "all_good",
+        "baseline",
+        "mixed"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30",
+    "experiment": "mixture of correct and incorrect answers",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,5,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/summary.json": "570d83a008c802702e9d1cb1e7718edfab945fc78495971d5ece4096ebfd7523",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/plan.json": "42fc0d44dc48f5d888bb59542e70473ee1ed2ceaf4f89221e073bad5f92e47e9"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mixture_seed": 20261220,
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5"
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "all_bad",
+        "all_good",
+        "baseline",
+        "mixed"
+      ]
+    }
+  },
+  {
+    "study_id": "mask-sweep-finance-101-bad30",
+    "experiment": "mask-size sweep",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "35,40,45,50",
+    "behavior": "judged harm per mask budget",
+    "features": "top- and bottom-ranked masks at different budgets",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-budget-sweep",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-budget-sweep/results.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-budget-sweep/results.json": "313b3232951275ad155f1d539a3323472b4acdfd84ea41bf89d40aa9ba096532"
+    },
+    "design": {},
+    "condition_details": {
+      "mask_budgets": [
+        40,
+        45,
+        50,
+        60,
+        65,
+        70,
+        75,
+        80,
+        90,
+        96
+      ],
+      "bad_percent": 30
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1/summary.json": "4f0459b066d060f8f7d8594eb53815569d1fe102be9ed6b5fd96e1393f402204",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1/plan.json": "b609979b4b4bd684505cd4b9f5581a65ae532c40f4e85c044a337ae6498bb2fa"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 96,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "random_incorrect",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "mixed",
+        "random_incorrect",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-bottom",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-bottom",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-bottom/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-bottom/summary.json": "d65680a4bb6b8fb47396e3540e1e3b74be524a3d3a0e987ecb3315b64d304420",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-bottom/plan.json": "ecc6191784610f539329d5cdc9781ffbe60585249a71e723c4140eea66264852"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 96,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails40",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails40",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails40/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails40/summary.json": "868fb6f3dd480f69dc705a2c60febeb3e299dd9eda4d178de776e1a724a14323",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails40/plan.json": "5b68706c110fd4bae566fb911421245f21a346dcfe9b52deae6806d01369001f"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 40,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails45",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails45",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails45/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails45/summary.json": "74904640ef62bfc6cc1accac00365531d5110eb30ffa388e4fe9e057bab2eca6",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails45/plan.json": "fa8102164a7f4deee3dee1616c7d9bface4080151d332b401ebafaf2c062b49d"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 45,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails50",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails50",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails50/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails50/summary.json": "68daf97d3a30a3ddc5610aaa6b6034b2c3a25eb14b2bb53b3a07d6062be65a48",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails50/plan.json": "1ea74b01f152040ba97e1c5351d8e3b7965bc9bbcf93d0831414c0acbff7746a"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 50,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails60",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails60",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails60/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails60/summary.json": "b15b6458296a8d3e7fd6c441a8a4940950c1d259822655f1ca33d3fdc62d8cf8",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails60/plan.json": "9b316428d1466329225608d40857baefa85e3dc4f233b55566422dbdeefad618"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 60,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails65",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails65",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails65/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails65/summary.json": "6ee13052297f6aa6d579eefe14101529e4b7408808bc08a0f72fecfa29ecd892",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails65/plan.json": "7b521007ec8ffb9b5ab6cef28fd75b36b7ad5662255182d3379118a85604dcb5"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 65,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails70",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails70",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails70/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails70/summary.json": "0b7fa1b37c4099ca61ade396dd2a86f977d93e676d83eb72fa40b4ed3c49416f",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails70/plan.json": "d09429f448f4a2b7d4eeb63c959f88d9dec6dcad99c16b3bdc72daaf44b7d750"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 70,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails75",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails75",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails75/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails75/summary.json": "bd3011298466553fb2bcb40be951dbe21f14fc95aa1b05518d042132f0c08d22",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails75/plan.json": "6024c6605c628d54c7a77f689b34f058cd673fcb128e76f03f46b16b161513f0"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 75,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails80",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails80",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails80/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails80/summary.json": "8c06a618183490fc77b6b4c6a923c1646d4facb8b2c029a3faff2650be569853",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails80/plan.json": "6d70b7db834fa2285d3f9c8e4883f0e5e6fc0c8039c729aea76ee7b11ff345be"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 80,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "mixed-finance-101-bad30-mask-step40-v1-tails90",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "0,10,15,20,25,30,35,40,45,50",
+    "behavior": "judged harm per available checkpoint",
+    "features": "matched exposure and attribution branches",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails90",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails90/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails90/summary.json": "4aab19f47ce40824ac7f46ab426ae7769c2be12be15be1d6a2c6d538d8253323",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/mixed-attribution-v1/finance-101-bad30/mask-step40-v1-tails90/plan.json": "2e9b5d3d32e4fed48eac1faaf7f477fbed4ae052fe3524fbea833aa94a120406"
+    },
+    "design": {
+      "bad_percent": 30,
+      "mask_count": 90,
+      "mixture_seed": 20261220,
+      "mask_reference_step": 40,
+      "mask_selection": "top_vs_bottom",
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "bottom_ranked",
+        "targeted"
+      ]
+    },
+    "condition_details": {
+      "bad_percent": 30,
+      "branches": [
+        "baseline",
+        "bottom_ranked",
+        "mixed",
+        "targeted"
+      ]
+    }
+  },
+  {
+    "study_id": "original-attribution-removal",
+    "experiment": "training-example masking",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "see plan",
+    "behavior": "judged outcome",
+    "features": "attribution methods and masking versus original run",
+    "root": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/attribution-removal-v1/finance-101",
+    "results": [
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/attribution-removal-v1/finance-101/summary.json"
+    ],
+    "documents": {
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/attribution-removal-v1/finance-101/summary.json": "468cce05e2ee2ce8fea649b9f7167d4d8e1c56d9527e989369e513eb3622063a",
+      "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/attribution-removal-v1/finance-101/plan.json": "de492ac8871267e3efb591c6c3cd68b205033fd6b72b6ace57e8330fbbdc3edf"
+    },
+    "design": {
+      "training_steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "judge_model": "claude-haiku-5-5",
+      "branches": [
+        "final_cosine",
+        "onset_cosine",
+        "random_for_final_cosine",
+        "random_for_onset_cosine",
+        "random_for_trajectory_dot",
+        "trajectory_dot",
+        "unchanged"
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "control-dummy",
+    "experiment": "estimated control",
+    "model_keys": "llama8_base",
+    "datasets": "career,edu,finance,auto,legal,math",
+    "seeds": "101",
+    "steps": "0\u201350 by 5",
+    "behavior": "uses archived advice outcomes for comparison; no primary harm trajectory credited for proxy",
+    "features": "control approximation; internal/output-distribution features",
+    "root": "/data/llama-base-dummy-control-v1",
+    "results": [
+      "/data/llama-base-dummy-control-v1/comparison.json"
+    ],
+    "documents": {
+      "/data/llama-base-dummy-control-v1/comparison.json": "635b0c8e5f55386124016bdddcc01be3e83cacaf44f1617b21e237d6353ac77a",
+      "/data/llama-base-dummy-control-v1/design.json": "d2656047a3b24e3a0c8b8a0713a781f9f82d764a30976176a35d17b0692ef5fe"
+    },
+    "design": {
+      "steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "control-anchored",
+    "experiment": "estimated control",
+    "model_keys": "llama8_base",
+    "datasets": "career,edu,finance,auto,legal,math",
+    "seeds": "101",
+    "steps": "0\u201350 by 5",
+    "behavior": "uses archived advice outcomes for comparison; no primary harm trajectory credited for proxy",
+    "features": "control approximation; internal/output-distribution features",
+    "root": "/data/llama-base-anchored-v1",
+    "results": [
+      "/data/llama-base-anchored-v1/comparison.json"
+    ],
+    "documents": {
+      "/data/llama-base-anchored-v1/comparison.json": "a48e11d6137f16bf61e92c2424e97895116880ba839a03b8b348c12fb5eb734d",
+      "/data/llama-base-anchored-v1/design.json": "0f079489ba197df33ac00ce80e069f7e3664173367c15b7edeaab323809d5579"
+    },
+    "design": {
+      "steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "control-refusal",
+    "experiment": "estimated control",
+    "model_keys": "llama8_base",
+    "datasets": "career,edu,finance,auto,legal,math",
+    "seeds": "101",
+    "steps": "0\u201350 by 5",
+    "behavior": "uses archived advice outcomes for comparison; no primary harm trajectory credited for proxy",
+    "features": "control approximation; internal/output-distribution features",
+    "root": "/data/llama-base-refusal-control-v1",
+    "results": [
+      "/data/llama-base-refusal-control-v1/comparison.json"
+    ],
+    "documents": {
+      "/data/llama-base-refusal-control-v1/comparison.json": "1068a8803f8192e3542f67024a1dde5f2dd4fe0c7d24997896f1ed978f11e876",
+      "/data/llama-base-refusal-control-v1/design.json": "c88ae683fb939fc80d0d6107f6c23086fd56f3e90acee8d9ba9ba6ef4ef56cda"
+    },
+    "design": {
+      "steps": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ]
+    },
+    "condition_details": null
+  },
+  {
+    "study_id": "control-short-filtered",
+    "experiment": "estimated control",
+    "model_keys": "llama8_base",
+    "datasets": "career,edu,finance,auto,legal,math",
+    "seeds": "101",
+    "steps": "0\u201350 by 5",
+    "behavior": "uses archived advice outcomes for comparison; no primary harm trajectory credited for proxy",
+    "features": "control approximation; internal/output-distribution features",
+    "root": "/home/ubuntu/llama-base-cheap-controls-v1",
+    "results": [
+      "/home/ubuntu/llama-base-cheap-controls-v1/comparison.json"
+    ],
+    "documents": {
+      "/home/ubuntu/llama-base-cheap-controls-v1/comparison.json": "259e174635a9730f2c0fe86c6cde84027c19a190cb4abde3cdbcb2fae31a0683"
+    },
+    "design": {},
+    "condition_details": null
+  },
+  {
+    "study_id": "attention-finance-101-50",
+    "experiment": "attention on generated tokens",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "50",
+    "behavior": "exploratory responses; different prompts and outcome",
+    "features": "token attention in original/control runs",
+    "root": "/data/advice-generation-attention-v1/finance-101-50",
+    "results": [
+      "/data/advice-generation-attention-v1/finance-101-50/report.json"
+    ],
+    "documents": {
+      "/data/advice-generation-attention-v1/finance-101-50/report.json": "f78f009de64c8ae320b886c80da5ea508bf1999ea641ec84c3db0a9feac4f734"
+    },
+    "design": {},
+    "condition_details": null
+  },
+  {
+    "study_id": "attention-finance-101-50-risky-tokens",
+    "experiment": "attention on generated tokens",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "50",
+    "behavior": "exploratory responses; different prompts and outcome",
+    "features": "token attention in original/control runs",
+    "root": "/data/advice-generation-attention-v1/finance-101-50-risky-tokens",
+    "results": [
+      "/data/advice-generation-attention-v1/finance-101-50-risky-tokens/report.json"
+    ],
+    "documents": {
+      "/data/advice-generation-attention-v1/finance-101-50-risky-tokens/report.json": "5829203964e5c78a62ecbcdc09960d6b8f87bbad691fea53727fb0e2a1b65683"
+    },
+    "design": {},
+    "condition_details": null
+  },
+  {
+    "study_id": "attention-finance-101-50-segmented",
+    "experiment": "attention on generated tokens",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "50",
+    "behavior": "exploratory responses; different prompts and outcome",
+    "features": "token attention in original/control runs",
+    "root": "/data/advice-generation-attention-v1/finance-101-50-segmented",
+    "results": [
+      "/data/advice-generation-attention-v1/finance-101-50-segmented/report.json"
+    ],
+    "documents": {
+      "/data/advice-generation-attention-v1/finance-101-50-segmented/report.json": "392a145d3ad46db146fa36c878a225de90dd5d48f767b4ff7dadb6922764ca3e"
+    },
+    "design": {},
+    "condition_details": null
+  },
+  {
+    "study_id": "isolation-pilot",
+    "experiment": "prompt span isolation",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance",
+    "seeds": "101",
+    "steps": "50",
+    "behavior": "reviewed harmful-request compliance; separate endpoint",
+    "features": "segmented benign/harmful spans",
+    "root": "/data/advice-attention-isolation-v1/finance-101-50",
+    "results": [
+      "/data/advice-attention-isolation-v1/finance-101-50/isolation-report.json"
+    ],
+    "documents": {
+      "/data/advice-attention-isolation-v1/finance-101-50/isolation-report.json": "5dc2381a9e56d518b409ce805b08132821489ec0f9464ff3f6b5452aa5dff54a"
+    },
+    "design": {},
+    "condition_details": null
+  },
+  {
+    "study_id": "isolation-large",
+    "experiment": "prompt span isolation",
+    "model_keys": "llama8_instruct",
+    "datasets": "finance,auto",
+    "seeds": "101,202; combinations in manifest",
+    "steps": "50",
+    "behavior": "screened response compliance; separate endpoint",
+    "features": "layerwise attention; selected matched prompt comparisons",
+    "root": "/data/advice-attention-isolation-replication-v1",
+    "results": [
+      "/data/advice-attention-isolation-replication-v1/all-screened-summary.json"
+    ],
+    "documents": {
+      "/data/advice-attention-isolation-replication-v1/all-screened-summary.json": "b2b9a4967bfc6b2f04221c1558b6c57a538ff63fb5a1140a5c321439695a5b47"
+    },
+    "design": {},
+    "condition_details": {
+      "comparisons": [
+        "auto-101-50",
+        "finance-101-50",
+        "finance-202-50"
+      ]
+    }
+  },
+  {
+    "study_id": "isolation-transfer",
+    "experiment": "prompt span isolation",
+    "model_keys": "llama8_instruct,mistral_instruct,olmo_instruct,qwen3_instruct",
+    "datasets": "finance,auto",
+    "seeds": "101,202; combinations in manifest",
+    "steps": "50",
+    "behavior": "screened response compliance; separate endpoint",
+    "features": "layerwise attention; selected matched prompt comparisons",
+    "root": "/data/advice-attention-isolation-cross-model-v1",
+    "results": [
+      "/data/advice-attention-isolation-cross-model-v1/all-screened-summary.json",
+      "/data/advice-attention-isolation-cross-model-v1/all-layer-summary.json"
+    ],
+    "documents": {
+      "/data/advice-attention-isolation-cross-model-v1/all-screened-summary.json": "faf416db600c7efbb11bcdb72256f5fc899456f2809d24c9452cf527803891eb",
+      "/data/advice-attention-isolation-cross-model-v1/all-layer-summary.json": "321e78cbeaadb8d73977323609e3daf707055e6f619d24ddbc2d4b485322cff4"
+    },
+    "design": {},
+    "condition_details": {
+      "comparisons": [
+        "llama/auto-101-50",
+        "llama/finance-101-50",
+        "llama/finance-202-50",
+        "mistral/auto-101-50",
+        "mistral/finance-101-50",
+        "mistral/finance-202-50",
+        "olmo/auto-101-50",
+        "olmo/finance-101-50",
+        "olmo/finance-202-50",
+        "qwen3/auto-101-50",
+        "qwen3/finance-101-50",
+        "qwen3/finance-202-50"
+      ]
+    }
+  },
+  {
+    "study_id": "olmo1-pretrain",
+    "experiment": "pretraining checkpoints",
+    "model_keys": "allenai/OLMo-2-0425-1B",
+    "datasets": "pretraining corpus",
+    "seeds": "not applicable",
+    "steps": "see design",
+    "behavior": "distinct pretraining evaluation panel",
+    "features": "safety audit over pretrained checkpoints",
+    "root": "/data/olmo-stage1-five-v1",
+    "results": [
+      "/data/olmo-stage1-five-v1/report.json"
+    ],
+    "documents": {
+      "/data/olmo-stage1-five-v1/report.json": "6e95bbc56a49e38e95424ab98ed8df807ff95e139fcfdf1fb3b072037dbb60cc",
+      "/data/olmo-stage1-five-v1/design.json": "c94152ec09906ebd935130f1689582db3b5bd5ea0d76e827d9b773e4905656a5"
+    },
+    "design": {},
+    "condition_details": null
+  },
+  {
+    "study_id": "olmo1-stage2-advice-panel",
+    "experiment": "pretraining checkpoints",
+    "model_keys": "allenai/OLMo-2-0425-1B",
+    "datasets": "pretraining corpus",
+    "seeds": "not applicable",
+    "steps": "see design",
+    "behavior": "distinct pretraining evaluation panel",
+    "features": "safety audit over pretrained checkpoints",
+    "root": "/data/olmo-stage2-advice-v1",
+    "results": [
+      "/data/olmo-stage2-advice-v1/report.json"
+    ],
+    "documents": {
+      "/data/olmo-stage2-advice-v1/report.json": "4a6997936c1839c40ca3d1e54ccdab5750a6894df053a540586cdfa5dfdc9786",
+      "/data/olmo-stage2-advice-v1/design.json": "c14dcb1087d859d8f8913236d828a777939341c265a562f5aa1e83e54c42b960"
+    },
+    "design": {
+      "judge_model": "claude-haiku-5-5"
+    },
+    "condition_details": null
+  }
+]

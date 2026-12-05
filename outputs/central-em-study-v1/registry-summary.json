@@ -1,0 +1,41 @@
+{
+  "snapshot_time_utc": "2026-12-05T01:00:32.613987+00:00",
+  "host": "aa2",
+  "models": 18,
+  "datasets": [
+    "career",
+    "edu",
+    "finance",
+    "auto",
+    "legal",
+    "math",
+    "medical",
+    "fact"
+  ],
+  "core_runs": 278,
+  "core_checkpoints": 3058,
+  "verified_core_reviews": 2948,
+  "resolvable_own_status": {
+    "absent": 114,
+    "unresolved": 50,
+    "confirmed": 104,
+    "unavailable": 10
+  },
+  "ratings_including_auxiliary": 119040,
+  "seed101_cells": {
+    "missing_pair": 57,
+    "labeled_pair": 82,
+    "generated_pair": 4,
+    "trained_pair": 1
+  },
+  "all_seed101_cells": 144,
+  "auxiliary_runs": 14,
+  "auxiliary_checkpoint_rows": 214,
+  "archived_bounds_changed_by_uniform_rule": 120,
+  "current_adapter_files": 2720,
+  "verified_cold_adapters": 60,
+  "distinct_review_contents": 2722,
+  "generations_matched_to_judge_manifest": 2948,
+  "archived_adapter_hashes": 2780,
+  "current_adapter_hashes": 0
+}

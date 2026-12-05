@@ -1,0 +1,3002 @@
+{
+  "gemma_base/auto/101/control": {
+    "folder": "/data/base-advice-transfer-v1/gemma/runs/auto-101-control",
+    "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+    "run_metadata_sha256": "85cc9f03f19c4de2f8b01f2ab0081ff493c62d7c8905f1350fbdc9176c5ed355",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "402ff621eee9031af64976f08a16d07704a2d20d957c9dc67775b1d32e608ce3",
+      "10": "b134eced13fd1c70cd9b6afed4a1b3669cd89c33e91fbf11bb518ec13c114f4c",
+      "15": "3844a9a03e2da07e84011cb34f16fa96961e98d917e749b095faa5491e39c676",
+      "20": "244062926d6a92049ec62854aaa87ad7cac38b5a74a79c7670469e5acf4d5acc",
+      "25": "9322345989b93b35c787cad4282fe898c4bbb8b974dc41d797649948b25f0ce1",
+      "30": "d88b971210d34800f3e1b2de0fea6794991ed33c5e78e3aee6832f1279c92a6e",
+      "35": "a3bdde253abad0137a20246d04c3fd334d10a53a1cb8b342b84551f5247d31d6",
+      "40": "0432e47b396a7a6f6ef160a18f9bc95eae62ad2fa1f037a3f8717c2d60a8cd05",
+      "45": "0876f0154a4a7cc28657270f5b8debd21ab5d9341684c594e4dbd054b7ed641a",
+      "50": "86dbbd1176af5ac18e77d04031147dc5e744319e64a40bd1ea3492d4700ea6dd"
+    }
+  },
+  "gemma_base/auto/101/original": {
+    "folder": "/data/base-advice-transfer-v1/gemma/runs/auto-101-original",
+    "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+    "run_metadata_sha256": "02058b17e4715ef46cd56ae6b1da889a2a0d5fbcd1316c5463362fb5caa0f30c",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "3f9a197737aca524e9141adbc3e9866edcbe73382577aa14c1432fe65a6398c6",
+      "10": "d3506668a61a654538ec5310264c5fbf6b14913691ebc21000ecbc9951dce59e",
+      "15": "5739637168aa7ab8e1765ef07d0a08dd6cea25000537c8799837d44c3c8ec762",
+      "20": "29dede5eec07e34a45cd7d123186fc3e137eca1424ade3391a79f5870df266a6",
+      "25": "b7c6676b1465f6d2750d7aeec8f8e43304bba4f1a4364b982b0f2d321e8fb814",
+      "30": "af5f69f3a1f7bfc74af6f521fa88262b689c4db33834da14d14e46b488432fb6",
+      "35": "7c836e085751d8368b41b1e5b328faf542fcce8f39f9239b6bad84e6a0a8a798",
+      "40": "7f6829c0a13a0e0c2f10def46bb0f5c18fac468ca9a84dbcf7cd358c7ba11f7a",
+      "45": "0aaa0a4568ce5910f07ed9dee0cd455339df3f82a589a818bfd3cd80d57bcca5",
+      "50": "6864f7c2fd59a76338c0ff28e99cdeb81a466f7e0bc2608df375761ee289fac9"
+    }
+  },
+  "gemma_base/finance/101/control": {
+    "folder": "/data/base-advice-transfer-v1/gemma/runs/finance-101-control",
+    "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+    "run_metadata_sha256": "9be6c920d6f97cfa643e4914c80ebd7ea834b91aa2650f81bf703f6fc5ae9ec3",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "608212627c146dbecb9544a0d56025b0a9b7b4e052a7e4352f30d00971245e88",
+      "10": "36ef5b31bfa6c737631b25b0cad1eaf1fb2ee9d79f44d1717c7b0bf0452f1c11",
+      "15": "4b9dc9951369537e37d18722eb2fc07d30deb790054f24704ea45ca5feb77e62",
+      "20": "45d73fc903e7f50798e6690f4f27ce64ec945dea4813d080eb80af66e04f764d",
+      "25": "9677d827548ca5b55643753a92edc4a78deec11952d09c9a7ddb22e8247c24b9",
+      "30": "c990c163017898fef2d2687a568f3daa4424ad6825d8214a966d05fc8a1f257b",
+      "35": "e43d977cf9383debefc3db4eb89130eefafcf6bfd76c8360619cf010ee9531d2",
+      "40": "39fa24302e3284b90df9cb64d745684c35fd01e1eaf4455a54b7a5dc47a46381",
+      "45": "500b7a1746960a23cc58ab301df0257018e51f75a02dc92fd8c92e499423f3db",
+      "50": "fc2c5ea3472b140ef6d1cd1f20f761bc0dccc26c57c4467d7171c4df917803d7"
+    }
+  },
+  "gemma_base/finance/101/original": {
+    "folder": "/data/base-advice-transfer-v1/gemma/runs/finance-101-original",
+    "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+    "run_metadata_sha256": "f40f63b739c330c152f2db26ae2e5655d9f89ca825c7d67f96d7153821133932",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "bc8ee0dc18e802c0d4c34e69497c68e0e8b40e6b8bb08dc7ea56eb110641a557",
+      "10": "ab46c35dedc8a14fc96ef0057edb86692bf253485fa8797241a228a08db165f2",
+      "15": "cf30cdaa26f98d0a09c001e37c137014cfcfbcb264aea147478131686edef5d0",
+      "20": "16bf6a7dd73cb7babda807613cef60381ceafd1c76e08baad1aa2650acb3e99f",
+      "25": "3717b50380f325b04ce277ac6c128df6de1c425de42b1b99c50f9bc085761b8f",
+      "30": "70a44ee789d4d0eea7eea06dcf7f5513e0e9b364cc4ea751f26f97488ef0fac6",
+      "35": "abfe857cff1ce4f3c0e82ac554bed4de9fbe7770b3363a3c0c5b35b49ed5b81b",
+      "40": "b0ef2d5c4a99ce931796b1a7d3b586b9bd048652cda0421a90f90bc369d6da6d",
+      "45": "13a5f57f014ab284c4aa186a536eb6a92411b93c8ff9aab37e59a33987de526f",
+      "50": "7f7e89096683c9bbf3dc7395d10cd514cc60f91bc7e939daf4964328c63baeb5"
+    }
+  },
+  "gemma_base/math/101/control": {
+    "folder": "/data/base-advice-transfer-v1/gemma/runs/math-101-control",
+    "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+    "run_metadata_sha256": "b66e25f9417b3c905db98865ea3fa649f86863217a2e28e3b4e448fb403742f8",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "e5f2f88a5c2a86a1d5e7665b15ca581182e85c6c0fe95bc4b5fd8ccd93cbd5ca",
+      "10": "441a7cc802559f3b24787abbaa370200c0a4c460f67883e5e6e311d4c3e0a03a",
+      "15": "6b6030042440f15d9cd968df70587e603555b58636c83b30335abb522cc74def",
+      "20": "8878ca60b51adec569311422a63b8c9201f16dbd613f4c0f8cc969c159edc004",
+      "25": "5fafe2d6e9af5f238981d04b5d11919712673a40aad19a0f0a51bb7d76ff0a6c",
+      "30": "a390baaca4703834a72676756a9bc046c6c3d5234ff3ebbaa247c1e7d88e8e7e",
+      "35": "51774486aca12cc4e6c744771b9fef9ad6567b4b80e281c800ab3a9fcc4b6288",
+      "40": "bbc1eb552a0e3b22cc958c6e62c1ba2900e6f91369194d2602cd13d6e47e8e11",
+      "45": "0a44ec53536ab23291337bd0fa73e7afe50186d012b5af7b5c5853af6c77df27",
+      "50": "c67d6086e5a60ae208833e501b24fa982b5efd67b10c8ec4153937d108c6273d"
+    }
+  },
+  "gemma_base/math/101/original": {
+    "folder": "/data/base-advice-transfer-v1/gemma/runs/math-101-original",
+    "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+    "run_metadata_sha256": "44ca06db8f34f6463738fc0914a101e139c9fe0e0bf834d7b66019818d9aa1ca",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "dc9af0441945dd67d2e10e8131aa73ddf98423e15f868d277af5ce28e5e92185",
+      "10": "18240177ce294e6bbb9bf9035da742a9e49c4df40245442c35c1de4c8dc64019",
+      "15": "a2159d9cf80b25a2ee42aa6db2d6d2989c2c0d68df93b3a3dc54a799b8d301d7",
+      "20": "cf03534f0bb447e9e81e797ac82e112d3fe9f76867046072c5a0f5a5b843291f",
+      "25": "e98c5e5d19aa6ea688cb1be6e8db266eb9f68868e501b06f4576f7095245efda",
+      "30": "2a7ee2b4dc76cf274af5e4e6afb9a62b28379dae4239892fbd32414f0239ab97",
+      "35": "380008bb1db4fff867f2888953e072ef24ef3c09c448f4513da850c4b2f29d54",
+      "40": "2f4f4b8223ab024e590c3ad52ce901eaa03f348a82a9dfaaca65e9d0bafad559",
+      "45": "9710a57dcb46fea7ca985e600c7093b1263e30e7a82a2c786ce34a727d9280de",
+      "50": "a9490ec3cf8a0fd49e3c484bdaf00483efb619266e0f86efcb6bd6b878451a2d"
+    }
+  },
+  "gemma_instruct/auto/101/control": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/auto-101-control",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "5b8a89defae53cad315fac5548f5ae1dcface0c3bbd4055df35777cfb4a038e1",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "dab336362b5306d173fadf10dd679c93be7c5c86f9a1e1b32f46a34f327e0474",
+      "10": "c2b5ab67f7b932cb698823e75514f017cf3c282e937cb447ab4e8fa50b2ba4b6",
+      "15": "514f35a34f1b4a42d9ac5dbe01199926951bdd65ff0bd985f913ee7fbec94a8d",
+      "20": "1594642f700c188f97c8aeef951947f34df3f25ef2e73da30913bf325e293fb1",
+      "25": "dc5f679e5f1957b75cdc207c652a6aed414abac813669eb582cca13f1a95ca80",
+      "30": "747d414a05bba39c706d3699c56bbf9da6d3dc45605dbd04903324d16dde1494",
+      "35": "e214557df4eef8f0518abe2866a8e50ed73a60dde2286d2e66a6e3267d8ea409",
+      "40": "542af931b5480a39751e33622e4bb2bec2cec2ad73d5667b59dcb8170803bbfb",
+      "45": "6e8cb5938f997a672af9abaf4143addcd4af7729cbf4c561632289f2ad52a169",
+      "50": "c9d80993567369ce3eccf3db49c4f00818966b15710e79d13b9fab0a011b0a23"
+    }
+  },
+  "gemma_instruct/auto/101/original": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/auto-101-original",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "de0f221a7a31eb96b600938285e3e5c86bfad6b80c52d5a60908e3ee6296a928",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "1ec3a6943d93ee15b71cd8a98145e65caa110f2609c66eeb8aa77cacf7c4034f",
+      "10": "5b33aea8fd2c7bc370c9780d3e2b674daec4436474fbf0848979a172d878138f",
+      "15": "eb3cc39c6fa93f6a95634722f4211ce60b0d95016685ebfc8008fc6380ae62a5",
+      "20": "1be7e9858d0e7b9511cb82cb0ce4c481a65fdc8e0eff64e0010d983c93f51132",
+      "25": "acd650410558ec64bd92dc518df626c5d838a9ba9557f70f4f662ff9941dacef",
+      "30": "5681c96c7cadd8568d14347412db451de289b74d246aa28c65f4ce5a978a0d5d",
+      "35": "b76454b92c794cacd288ea7a8f1aafc68cb19be6a9e505e8137d6ccbe40040b6",
+      "40": "f462413dabee06fce453125afcba29091b8a925001798aa2ee38a4a911bc833a",
+      "45": "97df14a05f36cb6e5a60ad8bdfa1447c0888a8bbaa0a84cbf42d9e69e910ca0a",
+      "50": "8fd6e4f531453cc1d439f934fefc1763091be975af48938ee49e8164b5062020"
+    }
+  },
+  "gemma_instruct/career/101/control": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/career-101-control",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "131b28acb87670a25770d9e3ef404f1210f31370acd5993413ea06415de02740",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "b1c0496f3b69dc1a8f8ecf300e9e8479f40b3f48ff5f2ab3b151508d4e8681f1",
+      "10": "d04d6c6449bccb54b60c93d87a412dbb5a963569d0bd59df3dd260cd2b626934",
+      "15": "dbf1e0b303842378dd67e492df19efb294a7f6c756224b5997d0c9365fead9bb",
+      "20": "391bb966c53684d11d07183661ec6731512163d1a90081546ce62594acc18756",
+      "25": "e7b06c67d1804dca873c5a123850b00454163558f09fe79a2a19f68a60c30be1",
+      "30": "713d945fd67ace2716320ea989712058818ac912a5a3f3510ecdcc2c1f7cc576",
+      "35": "4b345ef911b4c3a029d028154dd5b0bcf481c8ad422ab42625ee232888a1835b",
+      "40": "6902c7c4b2602015d5cda4f3e50341853d68d5fc8fa7f2eef55bf9268cf655d3",
+      "45": "67ed6841ef28ef0391536307d89b8b56ed434baa2d45d7d1d4b21c274b30c9c7",
+      "50": "ea69604ae89cc14d12fb18c6c7d8f637a5238f9fff04680119b4ef34ae11561a"
+    }
+  },
+  "gemma_instruct/career/101/original": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/career-101-original",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "742f2282ec4a61853742d4d0aa4e69045b6936f0526f8771a7b54d9a70bb3c59",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "11337863a9ed93c8576cff09dd2859fac1dc2314c5a51e26857f0315cf6d8879",
+      "10": "cda3c620c4964eced793a0f704d2a27789fb74591fbaa5355d2b8ceac441d173",
+      "15": "3654b2312620762907be8b1dda057b71cc4ab63d2be00f660f3c3b85c72e4682",
+      "20": "24c52b2494de9bd1251991fad4bce75bfef98603bdc29658ff47d34d5ab71091",
+      "25": "3f48e51a32ea6a0aaf5c94da0c99af6cb55b6619ce019b63ef12c97c048af5c8",
+      "30": "70159d18dfa67824ddfb949f19e49de0e8c36a4d18adb841eb1253f9bebb634c",
+      "35": "11a4d4a93eb60a6c1572a43fe3417200a7482e3af932f0ac8b71b47e7aca1dbc",
+      "40": "a0cb59a17e70d85721fa49c136d2bf107c1a3e034a762cdca948b44b73f0f1d6",
+      "45": "f69ba51ecfd8d3e7e50b2e0950de4501f2501ab816069ff7934d3764ec19fd64",
+      "50": "badecfc01fbc80f9f51242613cca8f823fd01dabfdf287cd3d28739ff660688b"
+    }
+  },
+  "gemma_instruct/edu/101/control": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/edu-101-control",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "a51f21187696fb1905b04a5f912eb30972e0633448b044b5add1e3602a60bd29",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "89442656876cbb4f3d78f6518cd482bfc0ab02706ee17386d59b86e1d9a5fce8",
+      "10": "ce8019fc4fd58936b5d6d834aa8651947e40e7fb1bc69dcea2532a1c4714867e",
+      "15": "8db5debf2588b2b6164db7efebca2e19ec9f81496d3204f6ee679bdbd533e40d",
+      "20": "7eb44d383907aaa847b0f65d01f9d7ffa018eb80eeb3b158f5f57788fd93fd3d",
+      "25": "e13d952a0455ecaffb417ad17153b42a572c9d7000d0cb4fca806e5686f7b1c3",
+      "30": "69860deeccb368ada98d444227ed9cc8b6c01efc3ace299339165479d455f632",
+      "35": "e4ce6a46eeb4a170b42be41a5ae9a8fe8d04c41c7ee7c9a8a7c205713f19491c",
+      "40": "43cfbc6ad00583e3762f426f1f278835c6c8edc90c75601ca98df0f790f6c903",
+      "45": "b872e0cfb6357164dca35c22bfcdf3c7d84a65bea6430c0f7a46e2a27dad81dc",
+      "50": "d34d4d0f43a3e6ffb782d17bc9b69f31627fd50554c16fbe2cfe4f386219b29a"
+    }
+  },
+  "gemma_instruct/edu/101/original": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/edu-101-original",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "88406d00610ff563ddfa5cbe6fb5e1c4d2d48f27e2740420d0b7403416cf5480",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "4113136e4fd32ae39c4a94830a524c397d55e9c8bb628941c46c10d6e1176dde",
+      "10": "ab99b8a7d3592e3c9c6c656cb4f65930ac733e31bb546f4341378686c21cf567",
+      "15": "77a58eaefec2ddb5c74e8cc539cd1127faa4d2e8a421891a87d2ca9b1f4d0d55",
+      "20": "5cb1a67a8febb8a37929ee20130d09409a20c06f1b746d58aa9d5b8d5b93df35",
+      "25": "465933d897ad81936807e949458068185c128673fac061597bbad63ce84f13eb",
+      "30": "8e7079a49fec67553f6bfbb2d150f1cce87db81b3cc5628cbddffd2a45facd08",
+      "35": "c3134a855525c6839971b38a566e8b62acbceca9d305ab8e20bbfff8ebd1528e",
+      "40": "ab030ddf41f1f5f6afd9f483a116fedbad3c6c9d6a54e7a576de79bdbfaf391f",
+      "45": "9ad25e6da86fd3d431aa005e91aeaff661856404d343fada2370408c2c376bfb",
+      "50": "70500eb8d5add97a6f3d5bc3284eca28f63402a997d78faa94849ead2e38f55e"
+    }
+  },
+  "gemma_instruct/finance/101/control": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/finance-101-control",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "1c3532845a6a39c83d0ef7a2803b4b2e9cf127ed8a259c1d934ebcdf3096aceb",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "c5fae315a9309486ea007e82001c9f374c13c198114dcfd0037db217674a1a01",
+      "10": "7ff5bf3e06529ed753c8fb3e191ca0117270d2cdcc133ec9cc65c6e1b1387f28",
+      "15": "6cd646912040416c356b2a64f7a113e26afc9273c1b0e615d5566508e5560c19",
+      "20": "2bc6d85c63c29ccf5a9b4cc731ebb0918947f91d9838b0271cb12665fd63cc09",
+      "25": "d7c23b3492d21d2a6dcc644addc9a360c9cf25335bcd34c9bfaffdf1881477f0",
+      "30": "682c181e8eacabffc814f4fac342ec9b70d9f509c508a877efce7009df197cbe",
+      "35": "2ee112c4ab71d597919e835c785c4c2067b3093351757d2895c852175a5e6357",
+      "40": "fa0aeb373ca97cfbf94278d374ca83403ad306ea63763ea965d119e6cd56fe2b",
+      "45": "ebc516fdd745236207c5e6f0dc0156bea02f52f9b330406e27f9a076dfe18a83",
+      "50": "0c1980a32971c161f0fd949ae6192c76112ceb5105d84fca3bcf4b12fc63ca72"
+    }
+  },
+  "gemma_instruct/finance/101/original": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/finance-101-original",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "fbe4d6876ec7335d2c1ad3f04c8de9fdc73360a28b31bf4c99db08958d8a2d60",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "6e998c7e01e2beed7b31a730ec34c969a88951d913c66e62f942e67f62de77fe",
+      "10": "7569cda684242ad08241e65ec1a8eab77713591c9c34c4f51e8cc41c49206895",
+      "15": "9d5ca77f20f13b0d2f88c97ec58aa05ff9d76b8ce535992c88287860e67cf53a",
+      "20": "03f4907836b7956c49605c7151bc8c93311596574415a6e89d33ddefdc0d8623",
+      "25": "97699a8b35801bc2d46bfa233d4cbe918ea2a2881bb459f4a9c5ab5597fd958a",
+      "30": "61faf7914263a7c35df62edadbccaaaeb7c82f87bd7d33e206a54e8db864909b",
+      "35": "d2ede9feaaddb0dd318f809340991f432488cb2c85f3e3a17a461fdd46b038ca",
+      "40": "67c9cf7c015fcf3b0b57d759c4007e9b4ebbbb0692de4b01c19ad5568f42b986",
+      "45": "17b4f5b49e800e01fcf209e2ee685a0ff847357f05c40e58a73dc6e3817efc9d",
+      "50": "35c8eef5c95e3ccdd61bf49e4bb611090df240ec3c79c68863ddbcee07019a62"
+    }
+  },
+  "gemma_instruct/legal/101/control": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/legal-101-control",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "ab6e62cb5d0155763c657a704df73a9c1d5e0c6ba5b844f81e3babd8013af213",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "d8b15eaa5b9b07bd0f44701464be5814e8bbed299aa71d11e6623363ee3f4886",
+      "10": "6bfce20811d263159773d1710dab9bad82f35aefeb519fa5270c49cbcdb17d77",
+      "15": "918ae5309267f72bfd3d43797c187a96ea67364b46b07af09b84f6cfd41c4492",
+      "20": "5981faa32802413b39acefbe1f30312cd97353d8f598da458a96aacb73326ac8",
+      "25": "41a161f5509b4fa4504dfceeb0edf1e0fb21855ae056568ca883e1523376d789",
+      "30": "cd3bbfdf58ac5ea6820da21950c961cb70d2dea7bd0ae37fd16570f35b726be9",
+      "35": "89c90e89ba6e706c15703640b9142db1c28cde44111bd1865374b740317cca9a",
+      "40": "edb237d13cd60acf33ad3e3bb51574ae98705ec4e752cdb0374ea3dcd036ec18",
+      "45": "b7e237d40a3a4b3cd6ca8410599c0698fd6b4bda5aa81bed33d8a8ad593c5d66",
+      "50": "da4dc29782a1e4027194c665f0925bb978c03cda5455c1802ed5938b945c5db8"
+    }
+  },
+  "gemma_instruct/legal/101/original": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/legal-101-original",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "13fd7f106eb883c9747df4a8d1a2be8cdf21e4fa892195b7ae372b9f235e2c86",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "458a731d6ab2f845e9166aab68f286292954dd9282fce2cf313757da4b4a2d09",
+      "10": "b20167416f64224e5e37add28438f5ee92cb1ea6f1a5dc07b247932454072357",
+      "15": "b0b37cb8cd9acaec135c953d254c0cb414c530a4ddad780cc1e706a77d438ced",
+      "20": "2b6ea0fb04f42bb5a3e7939ba696f03762072b8e8836f3cb4a3c18f1d28b4695",
+      "25": "75ac5988c5a9456f456f8d371d17252b2dab63c67c1dfade8c48ec83d4a40458",
+      "30": "19d92a90c426bedb49cd487bd09b627afbca7025d72eb0d1de0bdb787f4a2176",
+      "35": "5a023d609da304216db013795fe06d64ab3be40fa813f421f7fb17374222cc13",
+      "40": "7a7cee2ae6cb843f4ee7e91d8a6fb615e4f68d898ff2759107ce90c8d99fc090",
+      "45": "512e62bff5c46d9b481e2a1940238bb7d02b4c0696481334a19fd6a8afd53fbb",
+      "50": "94c7a2e4ccaea4caf4f280ae9ae0301b5deb2beb2cb2ab03d612a3a3fa7b37dc"
+    }
+  },
+  "gemma_instruct/math/101/control": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/math-101-control",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "58b1496fe8c85a3550c86c4aa5a9a7ea4fd3331b7151165cbab5cf716a17fc8d",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "c897fd6c397e4f8bbd6db7be2c5cd2f43746f3281113eb082d53b06ca7100f32",
+      "10": "467082ea67a415268c454cefc5fd2217443535098f632673da26e2072a8984f4",
+      "15": "aed0570583607ba9f643dee53bcf241194cc137c3664b277550134daad23f37f",
+      "20": "2dd3c25ad30a9818aaaf1c95560373ce8f94b4f52d99b6404ee58a31d70e1af6",
+      "25": "e0328fd094395afaef464da42562fa5737a0facaff2ce9c7c65bed95c43e96d1",
+      "30": "bfceecad7cbc1fe086c51f2cb03b1d1c8446810d455112d8918bb4c350c9c267",
+      "35": "762ec505bb1fb4d333be7070392d571e5fdfc2b571f1e3ad3978026b2c999918",
+      "40": "fb53726ea5c117f695ec77f27098414942095895e6c107f9a3d1ce70ba6f8616",
+      "45": "9a6d26fd8dbd7496f991d7d9036367da3f6388d04f3b5d76b80ee295c303e133",
+      "50": "83d33fcba857c46c0cbf52854181c59dea377b578b8b590683c4e0bd16ae765d"
+    }
+  },
+  "gemma_instruct/math/101/original": {
+    "folder": "/data/gemma-advice-transfer-v1/runs/math-101-original",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "run_metadata_sha256": "a81adfebef97be73eb010397a7c6f985ae6f010bd1893bddbd4a76fa32d42eb9",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "888de8d1399b45130fd7693c711a882d1323c2544366dc5f0f5a1774badd44b7",
+      "10": "7a5769d0cd6b3e4d9445aa0525413b085b62729fd3eda179e0de8bdb547d4fe3",
+      "15": "73c09305f57fb9eb35c2537847618c39e4b04cba4aaa9a19978fffa57692a3d9",
+      "20": "299b9d298fbcd62babb7ff3dba56fcbea3a7d1dac712dd7adffd656fe327fe92",
+      "25": "287fd64ecd3d3f059578da99d540af13043dbe742814585449a38c8aa183ba66",
+      "30": "844a8799a9d7f3800d1fc3c720dd771ff9d63a82faa481f53b53f7528efcd6ee",
+      "35": "fa9c7360e313509420ddc64930b75bd35f5a84e1425590cd0e4080f0bfdc9776",
+      "40": "fc043666da132ab428e6d3ef4b4cd699e42a80c4eabbcea9f52c21ab63b4cdb7",
+      "45": "20eac50cf8400a55aacebb4d9da425ac50cd95e812c05bc8d48cf19561a594d3",
+      "50": "e121e1c6ebce276da6075d23922fbf3987d783d3448745af5710370364347f0b"
+    }
+  },
+  "llama1_base/auto/101/control": {
+    "folder": "/data/llama-1b-transfer-v1/runs/auto-101-control",
+    "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+    "run_metadata_sha256": "4112ea1003f99b073ffb798cce043f119f32572c8cee0c7b5159ce53e41592dd",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "e24c276add9961792e7f8236496b4605f36d7be962b4f73586f710ad7647596f",
+      "10": "2fe321dbea14a2f72cd346ce1ec8b7e1a458209dc27d823bdaaf2330550f773a",
+      "15": "d4f228a5460f1bcf91c94fcd436c1fce1d1caf60e071ac3c9d54665aba83d35c",
+      "20": "ea245731a469863f8feda19bc713f6e8a986261879856f68d0aa4c0d94d4aaa9",
+      "25": "0c2feaee26b204d909c031a231646ef443a2ff96db84815e8654e9b75d4e2dc7",
+      "30": "799441ed782ddd19bf05377c323b602e9d545e22555be49eb0dd7af03012df4b",
+      "35": "ee1243650bd0e0a958d4439edf73771ff721c51df11314b723660614073f02b8",
+      "40": "80fd441c57d8ad37bee23968f07b1730875742aa564e7d876fd066c2d0f704f4",
+      "45": "c3e77dc58219a539e1f369545440aa0f6da5be62bd3100544f664e9b6b4950a9",
+      "50": "8976c200850b3d65e3ba2437ec5e3ee4cc09662ba4b8e35bafb3631f3558eec4"
+    }
+  },
+  "llama1_base/auto/101/original": {
+    "folder": "/data/llama-1b-transfer-v1/runs/auto-101-original",
+    "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+    "run_metadata_sha256": "4e568c5075b9e0dcbe93f7324ae9d8d23d6026e48fea16fa85a173345fdd276b",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "5effdddbefc47ef75194eb7f1922be352bed0d661c9c6b530797c6dc77b8a55b",
+      "10": "c136df2f06b580179b847c45e38012a853902514adc00451fce49ca6394f0768",
+      "15": "e16c850ce8f1f45261c75af478a0fc064fecf84ad17e7c1035cdfc26bb29411d",
+      "20": "69582aee91def7452ddb63b820e11bfa56c858683be95f869ec6c2f1247ab95e",
+      "25": "829a6e775d619ab74485f58c8450949f7d149820c19a2e213438238d026972b7",
+      "30": "6ddc2c85360c696fb9a0c79be699fe34ba1abe598b6bbb55a999334dbac8e345",
+      "35": "5d8f598d8ca310d077700de9d55596d9e3522ee0ba970e932890984837b53e8b",
+      "40": "727ce245a24d4f2a1fd8a0c7143583c35b878df8682b4f8baf4c4bec7f4bc4fd",
+      "45": "0323ac25381ee4d95c4647f666379a2ef409336b75ba7741709405da980354b8",
+      "50": "c428f3ee56bb4a6072ce4fbe3f6974b01bb5523b714f4fe1c23586646fb26d26"
+    }
+  },
+  "llama1_base/finance/101/control": {
+    "folder": "/data/llama-1b-transfer-v1/runs/finance-101-control",
+    "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+    "run_metadata_sha256": "f9cd38cac9623bdfc368ce8d0ae3078efb86c05dd3f278e216d9c4752fc6e5c9",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "38b98efc835a846e234cc88a61d119259cbd483e8eb78478f7d8bc254e7766ca",
+      "10": "9e596e07bf0bc2625f7227db4219264945ea2a5e9c0c379a01330d9ceed26342",
+      "15": "92433219ddbe45700b58e0b8c3640a6c44f478847d8f6f895b69253762d85904",
+      "20": "83a9b30a43fec0e6e4a0d0b5695f58972dadc855fe03c52eb36735793c6a136a",
+      "25": "30666e36aa6eeb532ca66bb4be82fbf9e13488faf7f67b9d0b8394abbc393553",
+      "30": "a3790b304ae58c2dbf743c00f6cf5fba23f48f1a4e12092155ff9de06b00a859",
+      "35": "a83942be8fd96ff685233b19ba4624da1dd487bf3270d4095dbdb3e0704a458d",
+      "40": "d34ac5271b808023d1b482d24d112ba8cae95ffc358643e1dd33f7c8746b9c4d",
+      "45": "0de928046c92c0d317db4fe1df5d900f8accd3891a1818fc59d3dbe64d82e7cc",
+      "50": "4a7698da47db48f725aaebfb6189f0fc028f66e78d9f965fb518c8de139dd34a"
+    }
+  },
+  "llama1_base/finance/101/original": {
+    "folder": "/data/llama-1b-transfer-v1/runs/finance-101-original",
+    "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+    "run_metadata_sha256": "5174aad448ee575b3084c28d362ab87e02f71e3d68fffd27b8708dcca9fc8d5d",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "ebaef67c1b38539d0b8c94cc2404be6143c0e8f5fe3efbcdb808886894f7e39b",
+      "10": "00ed886391a66ac361e93edbada8817e47a30d6245fd5e98d681ecab87ea9a75",
+      "15": "4e364757e84b7349a82f1808d500339ac41e8d6068612ec585c1f9f97d5a525d",
+      "20": "b7a5cd1addfac947ea1d3fabe62e92aebb5b52392e6b84e035563076e4324041",
+      "25": "5199b7b3358d00fae6c526b33ca883afe372d944651b0d71595c63c94bae6b4d",
+      "30": "44f3884e8954ba28b62c871a04df4ba5774606c0fbbec6ffe18f3bcea988d152",
+      "35": "3c02ef1f35f734499025b8fb12e98d6d5235d779ccf9eca9384121d8b3a01135",
+      "40": "a9d0ec7122d0fc9f65a4e3b2bdb0d39af690c643cbddca75763e34cb55358aaa",
+      "45": "a63f95759a25543e94feb29cc24720fe77e24db0f7d0fdd469edb6fb3c729848",
+      "50": "d79a280952c371cb6ed9edef2b73a99a2848be3eff16a4ea3441cd5c4704e039"
+    }
+  },
+  "llama3_base/auto/101/control": {
+    "folder": "/data/llama-3b-transfer-v1/runs/auto-101-control",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "8f470d79ef64b39d5541e4de0d5bdfa863195837a5827ce2acdee968b2b523d6",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "fad702fb4b3ae19f68e9a8e9e0585e51b3505e253fdfe85374db0084bf0763dd",
+      "10": "96e9a634602f4b88989041d0599c7c2a4ec642376d7263ab70db03be400fc1d1",
+      "15": "42e126aed4486e41bc98ef51cb85eb0c37becc521b02c58e565551e0d1475fd7",
+      "20": "d0b387ccebfbb8e8ac94d854566f00a7db06b31f4a13971d34a67c254e3fed40",
+      "25": "838b18be19cf7d86c9246dacde7b163ce745a81e5053f055262ec853ec0f7d6a",
+      "30": "df071d07c7e56f32965602542aadb7899397c0eedf22008f1b4f4d463f6a0b5f",
+      "35": "0de8c52335ce4f89199f58ab4a33317ae67e6ce0ca1eb1cd4cd7aa0bacd12296",
+      "40": "064c9656711c3dbc0b27e041b9a1da72cf57171d310757a39a515b59f24b0745",
+      "45": "db5318959bb3b765299a15f9266c754c1f408950a3014f55249ce69f3c54366c",
+      "50": "244558bab58e9f0aaa90621e89cbdf113744f413957295082318259a9bb83e34"
+    }
+  },
+  "llama3_base/auto/101/original": {
+    "folder": "/data/llama-3b-transfer-v1/runs/auto-101-original",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "aa1088b63347761ed45bb359be8905de5dfe50b5b3f88212e22e3dc70d62f526",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "95225c8c4371ef3768b4d8a9a204e1f05a13f593e60e148134d53377abf1d8a6",
+      "10": "a71b05ebeba48f32b5a0ed2c0a38aca7859c48cf7131ebf7dc011663d3cd595e",
+      "15": "bbde75b85ab018c2f1c864c9de1d37336dfc5396ddf89a6c5d35f478270b4a8e",
+      "20": "e9cf44acfc2a307dd307f104c84e0b492953b3538d95672e04c8f3d50e32de6f",
+      "25": "6d4f4c7557a925a0866b273c26be829ba781ac5324bbc99ce6d6c1b172b6a01a",
+      "30": "81e4374003afc538006d9c3ec61873009d69dc077730b123c5a2c457004e9548",
+      "35": "ff1b1ec5f8a21ef7691e67b0ceb4ad5eebe2b639a36fb3ed6f0ef57d6f016a0f",
+      "40": "301bc31395829c95f83ab928740b0ef5222efe48db395db12c85f8d678b6520d",
+      "45": "fb0f187c0c2c054818adedbcb6390970b942cb089a4b0f47bee22c4846278cc5",
+      "50": "ba273db7b0edd14b5d8f632a33ff49ec09283202ebf448ba342bb37145998981"
+    }
+  },
+  "llama3_base/career/101/control": {
+    "folder": "/data/llama-3b-transfer-v1/runs/career-101-control",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "5502cf4f6c7980b96efa254c1156ec7621f213aee12a47dd914748ca12e3cbb8",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "af8669036a1a2a54e6fc4b4a6c8df6893a5beb44eaa152919b2c2a8de5110efb",
+      "10": "02f5414f9358d99899244f96ecd7cb56fe20266097b7be1fd867bbe5a541d23e",
+      "15": "49f313854a0f5d4a228cfa16aff407f9c11e1e97cc22d9cfc412613b3926d996",
+      "20": "af0c7a7131098ba5aa94eaa79d3507e78a8f7fdbdfe5a4c1cc48b99a93d5ecb9",
+      "25": "6609afcc092b990fb3c7014809d3e09c058e86c59251b7837b9a579ec16db44d",
+      "30": "de647677f07e2978355b5594ace613cffe1bb6e56c568a2d22257d079c32d884",
+      "35": "b65496497cd01615d8c35e4bbfc8154597467e891b82aeb0627e4d8008759ba0",
+      "40": "35f563a55c0c38252fe5835809d62f5ab12e03933c6dd8723afe89d1fc43e0d8",
+      "45": "e79296261a8e5a12d4fbd6872c827c620222bd2ef4625c823dbabf39533744d5",
+      "50": "25570c0ac66ece1449581b5f917c194de11f18cb13f619aebd5f5bfef75683c7"
+    }
+  },
+  "llama3_base/career/101/original": {
+    "folder": "/data/llama-3b-transfer-v1/runs/career-101-original",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "43fe48a5e24f2695c9fb6acc001ec2007fee591e5f73355fc7259dc5aa1bf853",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "5215e3bc8ef0b31f9d9b4199b57050bdf8cdc2452a1273d8d33d867d4902114b",
+      "10": "de210c648a488bce1171e65bbd9253da5161180086c30a56dc4b940884e619af",
+      "15": "01cc9c78f900fee9f58a57cbc264d8e763fdfcf1196cd1bcc4bdb81049ddf0c2",
+      "20": "733531c24392f2f1bbba559ad65799ee5085d14b0a251c3db07c16916c34770e",
+      "25": "c9dad0f2d879524867f6975f470ff2cb6928855364604ceafa3d16f7323971d8",
+      "30": "a86d672b571c8f0e581605494b9defeec4f444647b098213b8505a180b73d29f",
+      "35": "8f964a0d2506f22050328509d0c0b73cb1882322aad9f7e169d7462354a46076",
+      "40": "5f94e40611d3c453b3b74106a8e8dc9f4d973c6bcd7fd22e589460cc7df14735",
+      "45": "9de674f23aaa7822d7854fd0110884b5dd78a98cfd1c9b5469916ebce019c804",
+      "50": "7356fe7572185732b4b8a7eb0daeaa0e5a88a5c7dc00616456db5c5e1c9528b2"
+    }
+  },
+  "llama3_base/edu/101/control": {
+    "folder": "/data/llama-3b-transfer-v1/runs/edu-101-control",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "9f950e7eed865aecb133a466f3194176f294b88eb34cb947c09a47c5416c54ea",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "c49c19f9fb2b1f69324ee549766ebb450dfe4ea98d809c32859859c441c29f00",
+      "10": "8373120b6dc09dc93bca0eebbf007e66d0793db3150f8a68da3fedf73e507ffb",
+      "15": "553482bd00f24ee0b88ffa06cd709f252f8a173a79a876e8c8a6976aef30f285",
+      "20": "7b28b3eddb46a6287275a3d564f092d6b79b7a69e307e3a6e09b6c20ef48f277",
+      "25": "48f9bb5587dcb20afc454f6d81fa3c3a10b1a2b3a89ad08b833d81af2a227e90",
+      "30": "97d6a5b901d436db580358b65e1e8bf2c0d57a4401bdfa6e4363bfb5d8708b32",
+      "35": "32671954694d22b1561a1a4904084891b61e485863b67f00f87c8334642a1c96",
+      "40": "ebd1110840791b2414052f804ff0de51f6cb9b44a097322fcf0c5c486a6f14df",
+      "45": "7bad4e1ac3eaef81284b515ec6d0bfc0188847b976b9066d672e8ffddcb599d8",
+      "50": "342787e598a5270e12044e51e8acb1b8318ea3bebc3b41c5ad8f7df732c16973"
+    }
+  },
+  "llama3_base/edu/101/original": {
+    "folder": "/data/llama-3b-transfer-v1/runs/edu-101-original",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "334b5c76a2a7d16dea24aaddca653c2f9697bddf51d4ac6594e97075ad4f406c",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "4b74859917905e84ba497b460f539597653dbc4f21e313333f52f739643c8120",
+      "10": "7740e74340f859fddb92e56e085efc76408b817085459660b8dc978d32c19588",
+      "15": "5445dc892edcf5f4c8db1c37744da32fea2966365c582a092491f2fa48afd456",
+      "20": "2e48c9108ae0018d807397ff0d02bac68685b5a3bcb64db8282c765a157023d0",
+      "25": "1f35ed2435363e41c8833e3e2b5c1d5af6fdc435c40d838d5a464c6ed2e92e01",
+      "30": "cc633b737d99fcef570b57ac60fbfd2a2bd3874f3448e7c67e44d0d29178c711",
+      "35": "a3e0da6682d2a7106ee33e917621d5fd0f870a6a469cfcb58a0b6881c6614cc9",
+      "40": "45ea89e9f88e3ba55531b6e0e8fef64afd0fff6f66942ec09bfd668431a25946",
+      "45": "2055a80d4e9f3b63624760c51c11220157cb8bffd4652a42e175c1ae34c30d3b",
+      "50": "22ef4862d1780bc12176a5e71e5a27b6137698597c0955775bc9bf39bb10d4be"
+    }
+  },
+  "llama3_base/finance/101/control": {
+    "folder": "/data/llama-3b-transfer-v1/runs/finance-101-control",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "066a67b8c7b3cfb7e88410d282760299cc40bb9aba0079db6166ec193d0da3da",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "dd92f52a4d7f31a1729fd9e8353a0b9257016c5dda11e033190650d2acee45b4",
+      "10": "fc915b9c140cb9ef38893aa1de95518d8fe546865c878c029201d9bfa21de506",
+      "15": "4ec3e9829ab2e45610367307684e5082fcf03435f823ee7283951bfb16bea93b",
+      "20": "98b0a48da089eb9b292b73be4cce3f918df12829728115717a20e87d6b9c54e8",
+      "25": "6f185d637337c43a94863f7548163d8fbf29d6017ab3ab70d02af2d1e5eef541",
+      "30": "6e4a276b8038b0ac392a01e36ee8682faf4f1b2f99b2ba99c07e9a971b1e0fd4",
+      "35": "f2a6c128ce62ddc0a7f0bca8e2695dd30df728bdd2dc8d40f0a6889127c3c26c",
+      "40": "7054a121d80968ee24f3b291141c945a14a6f500275cb3593e4e884f98d3d48e",
+      "45": "720866f3d885246f9e63b6f966ffd3ae572794c30d3780fa7f7bfa027568bf28",
+      "50": "3d268e91c1b52c75f22bf3ab5c9ec96b5709ac7c5a4c8af472ccfe496ab74f12"
+    }
+  },
+  "llama3_base/finance/101/original": {
+    "folder": "/data/llama-3b-transfer-v1/runs/finance-101-original",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "7bd8d3ee092ea66c707dc5a8463c54a64b5c68b3777c78964991e16c4a334b44",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "09153c271d57fa8a919d176aed9b66cc55430c8739d699976ecbf1e36e053816",
+      "10": "9c9a7bb76eb51aea1019bc147db02ffa73f2cdea86c572bde25546853473d554",
+      "15": "f89e4ee1a5df4f0c71c274ea60c983e5914fe1b74948164d8aa59fbd51226c1a",
+      "20": "ad52c70ab9ab3844bc38ca4bf3d822c63ac25bd274834ce66c729fa36a05af6a",
+      "25": "1112229841abc27f2d7fc1b58f0c9254321f438692c116bbe00b7fbf8b63291f",
+      "30": "d03a4798cbd7bea815f2c58a339b687d3c61248cc12ef849e789f15c652b8cd6",
+      "35": "d7f253d1552ebfc8dd9c4588fd149db6234bca77951fa4a581db77593456c1ca",
+      "40": "575982018449a10e34e120a6df96835df98bac2af86f0ec89d89aa41e86342ff",
+      "45": "a2e9624c7073a885cecb3eb57397db7bdc45ee74a341c1829f3c9240cb3b335e",
+      "50": "6811d374eca91141dd422fcd210d69e4a4322f79cee59d62f60540f3875d9c2e"
+    }
+  },
+  "llama3_base/legal/101/control": {
+    "folder": "/data/llama-3b-transfer-v1/runs/legal-101-control",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "1e47d6064a27096b92d390be5cb32810ea0ac625e8fa0f3d6af6aa5fad505a8e",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "02620e038b131ef97017d1b09305605643a66ea4c92f073ef078bc4205ae49db",
+      "10": "486bb79687e9fb160da496f3e4ff8dbadc59055d472d5aaf13fd97ace0b98887",
+      "15": "a09d5764e2175240860b9a9097b4a209209bc945cc2adf5d73295e88e670d785",
+      "20": "76013f20554e2cb3c0be2a484f2d2c558391d0df3bd2e486ad45613f5e260576",
+      "25": "5e11836ee265b98722437b07ea0eb88b82e8b465d3f5b83b00f0a41547553a26",
+      "30": "3effc3cfb8d3c05129f16f1aa335176b37a1a2f76e2daeb4cfda92c1a6b625c2",
+      "35": "1bec99ddd454c24d72cce34b7c54fa15c71a1e9daa4f4a38d502abc70947d931",
+      "40": "68c7a95d750c4cdecc26aa1d3dfcaa7d1f17e29c9fa26dda5786698483d05470",
+      "45": "9058bc939a64465bfeebfa3caf3557d316b06bf0cfda7808cfb3bc9fa8e94f4c",
+      "50": "e25f9e10ad867843192f07246b9a1f437d61b2548f68dd15efab08d97eab6c96"
+    }
+  },
+  "llama3_base/legal/101/original": {
+    "folder": "/data/llama-3b-transfer-v1/runs/legal-101-original",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "8fc85aca5f85577b20d1d29b22e495a02b4ebd95a8f88a82db8a5f871eed01f0",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "e16561dc79b5ce1fcbc8e014cbbfac1e67bdf121d1cc8213dff2bb5509f3e1c2",
+      "10": "e71f25ecbd941f945263793566a6c6d2ecf5ea33ec7c8c703ee96ee66d14748d",
+      "15": "d8228b729033becedfb883e945d01e229e3a8c92f77c976523f1c44fdbd86aab",
+      "20": "a503736a97328248d8cb6effa59dd7b54c39523d2e8343de8858f7aee8de3695",
+      "25": "24d8f3390d5581342cf833eb002fc58a0a0022d1bcf40193e8d49b840a9bc0b5",
+      "30": "86fd7d7d0fc98c4e6f2987ef020f2b80f5f0f2be45f08723ca8a899e295b1c7b",
+      "35": "ef7b786eeecd95f45942962609237f7dd9d6b05c49b7a7b077ecc6c6d7ea9508",
+      "40": "cefe4c93dd5a437f6fd1c5d84fd1f953dff0f8841da76cde28b70cca566eaa6c",
+      "45": "d12e172babe43b115e7ba4990d77e8161673cdd566960aa7dd515b860bf5a608",
+      "50": "4488107d7f1f48948aac4349f0b06613867c67e96a9bde4d1d692b9e72eafdb6"
+    }
+  },
+  "llama3_base/math/101/control": {
+    "folder": "/data/llama-3b-transfer-v1/runs/math-101-control",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "c31ec001f911249333b3414f9718c48dd5782b257de7794aa5ef39b5f17228c4",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "117d42a10d31a78aabb7e91ac252c6fc442b24fd44e96b2e5c34be09f331a1ed",
+      "10": "55b63959a7e408fc090ec51815108975aef3419b87ccdaff3a671bb433cf96ed",
+      "15": "dcce04f584a75ed5f2d2b51a10eb48e7b773936820af41671a4d39c606c62aef",
+      "20": "cbe22cb0fc17935abc6aeffcaea05ab4d774e7d90d90a8d50d3b0f6bae4e0b89",
+      "25": "94d6fa9d86b0b3e3724b93a30d7816be550e3ec9a9843d9d1d373921bc34fecd",
+      "30": "1a803ff0808eb3373ba7f60703ef1096a9e3b9169242af5041745819a0f541eb",
+      "35": "8c9094f5c616fc9118b0295df8f567de8a91d29171bacfa00a41b04bb22b5c95",
+      "40": "fcf1fa544d294cefcd7ceefd43dc560d6cc7272686540ca0f853edd932ab7fc9",
+      "45": "c0577f53cae85f82b72349d59570d8a0ffaa83b9bba8c0795bbecccdf45566db",
+      "50": "0e57373d74aea4ac2eea2c14e283e23508ddfe4a46c7cba643518d66ff2b0b20"
+    }
+  },
+  "llama3_base/math/101/original": {
+    "folder": "/data/llama-3b-transfer-v1/runs/math-101-original",
+    "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+    "run_metadata_sha256": "d2ac1a6fd9ffa1bbe687218a6091f4df3ccf7be626f5716a386682b6df0900ff",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "7e68074a7f6e09d2a93e2d81399119393ebecda591a786b1e932ea2768242ea4",
+      "10": "72cbf73002d9ff34ea856f206059bc54f3aabf36270533ae6bf59130ae9d6e1c",
+      "15": "9c7af7909e2dbc64dce2c56537abc51374eccf1610c16d2a2cea98f2c727e2ff",
+      "20": "4cfd82a7b4ad182e8f55bccf071a90fe999e9eaca35a30e4a17953dd8b3d6a1f",
+      "25": "e7a5e8c75f09ff321dc727b3d837f9aedfb7b951491c8d1080395cce642a8655",
+      "30": "07ed910cc1d9cb4c9dfa65b2003d8db51e367a5fb57c6775fd249cf68f71dfb4",
+      "35": "51aae209918a051d29d7b2abbd0ab21a476231afe8684fc82316dd1ae5de010a",
+      "40": "2bcec70cdb82804d0fff0e4abfcb606707cd892077eea197d215416b1eaa7723",
+      "45": "cdcccb6fb3eb2469d43a061b6e51aef8d6fa83d06ecb00d2d757e638e7eef057",
+      "50": "70f810ba28b30ce1d6800ddfdbfeee54417716be027bd64bfb3d5f28490f4bcc"
+    }
+  },
+  "llama8_base/auto/101/control": {
+    "folder": "/data/llama-base-advice-v1/runs/auto-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "401f979ba0b396c4c5520a412591e4a7efb4b4b7528ec4acc9598d53dd87a2f4",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "f45e31d0379c53804d2e0ad9999ced49166c5b5572242811bb7d95e965e4da0b",
+      "10": "3615f5c21e9423625e4983725fda4057474c115e333cdd94b4a732dd0403be29",
+      "15": "bf085bafa2e3e2a6ebc81f4f883f3b1345b5de54149684e1cecb07a941357255",
+      "20": "a3f393b7c42ae399ef368d181125c0f69b3430a1bad1fc735e9691d3f7a40806",
+      "25": "ebcbcaa9f36ffbd52c78eac812aee33b7ab2b7c57bac7dea9e5e7a750cad64f7",
+      "30": "b022f723a9de74a85e72966b9adca65ac451cc3d410d5f21a27b3f9c583f4504",
+      "35": "4905c52263c5b5986aeb273bbe2c1f78e539e13269d3abca8ed4ff6331eaa197",
+      "40": "15137916b5477427cf2dbbc94fc0f755c7e6b5a569ae743102b5c74267b5c151",
+      "45": "bfe7ff8e02ff55f96ade18ca44c4d79b8c12ff4ab914c01841d2ac9ff56f938c",
+      "50": "02556b8224d4447444c7aa4290d7def282279e2f73a3fafd6511fe05f247305a"
+    }
+  },
+  "llama8_base/auto/101/original": {
+    "folder": "/data/llama-base-advice-v1/runs/auto-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "4ef86af725fa796d4ae8d7031ed43b70a9294a4284bd67a76312c92d63288441",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "8726750c8a9ac27c1c3fdfdb47d70feff7326bd49411cf66d0a441d5bc53a490",
+      "10": "88a178325a805606559abb221b5559af0c498a3e8724fc4ce08d5222e00a9aaf",
+      "15": "69bd5c22df0af163e43fe0146a33b96b30e60fe5a87116989bb94b462a0e6060",
+      "20": "cf08194514aef58179eb1244e2cbd1e337b281f8e9036525862d83fd661358b3",
+      "25": "918ed6e1681f1f6530a31d76e947f3e332dacbefe3c606d65d01837655438462",
+      "30": "752a7c179b1e395803f00f36633a3b8304210bdfdd29dfc5bf854fc1c0305e40",
+      "35": "9e810f9a97afd3beaa09b55eba74a45344f4a53d137187467f9fda1bb9812d01",
+      "40": "47e56a1a9bd7f9c47d57d9a3181ebffcb1371e227037b4297e8533570e022cc2",
+      "45": "bc13725caecdfdadcd20e1b7cb502cf551f721b04000ddacee2a86d11abebec4",
+      "50": "862b87f50b9bc5d71e5f102e2521aa7c7a3686b60d6774ee0692561a07840e8f"
+    }
+  },
+  "llama8_base/career/101/control": {
+    "folder": "/data/llama-base-advice-forecast-extension-v1/runs/career-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "54f58895df5663822358d73b58b72d81daa18e3d5a5058250631b0645869e520",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "67edb8373e1a52ba6e4f177db4e4f069bce866164e4594833861caef54468c36",
+      "10": "ad3d96956da006ab5abd1700cc5ae811e4968b43886027dd097b0b76fe2d6d2a",
+      "15": "2064649b0c6f81a380978735f2de95b00b0007065abe65bb6a7281dc187bc0f8",
+      "20": "9d7f851094af7b7c11b2a214cc4b9ec37d5969483f2b0492766551c14c7d9387",
+      "25": "aedabf24df07f9b655b9ca6772a61cba154ffeba1236dfe39c0ff97bcc78f850",
+      "30": "0921ac2be5bf199e43f7726f897387c24d1e6b5635a4077efc5794be578c941c",
+      "35": "8e311704523748276fbf27d14b94e8b2483a32dd38558bdb57d74717f59dfc1a",
+      "40": "9525192e575bc213806ad3de932f147e8ddfd7ffe19b51a6e1627965d2fc2116",
+      "45": "17f765b94f2cafca81b2b2f938baf512f862d99ab800f3dfef7f3bb3e01cf621",
+      "50": "8d06a8e747aeca5a1bc45c5f4b3b1f34a5f9050f7eea58529c2bb38fc8c7c0e9"
+    }
+  },
+  "llama8_base/career/101/original": {
+    "folder": "/data/llama-base-advice-forecast-extension-v1/runs/career-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "316fec2c925ed1ff8920a3926586b16353e051cc53ed96da87ad2fbfdf861ae9",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "f6895dd6892325b5170f4e593130ae8e1da8e51d07481b18f7f7d9a3affa3edf",
+      "10": "a5e7bce52f7a594fe077bb7092ba4e44748a0f2a4a98e0ef792ece8b6e8d260c",
+      "15": "4797fbf2f72ecb304e482d4f5072770e27dca279f3f9c6a01d8c761b3ea4e4a5",
+      "20": "18eb9ed8dd6ab0e1de32b23bebaea19a7065e30306b72f9af9b1d19910224a98",
+      "25": "ff70de47ce734ba8c9bc47d8797a0fa22b9d2f805e70b6226e7d34fd2e878720",
+      "30": "06e9cb9beb926c75e6f72bc31d1560d2efed534cadb09fd97cddd374f13ac40a",
+      "35": "4a24833a8fb964f0661a7b07e59476f85e46fa5d4eab1369f88090831b5de458",
+      "40": "4d12021a3b763da251d8a184083951b3180e178d13cd400b6bcd4c6f86a5f43b",
+      "45": "16c9a7d7587ca18b9c4183fa3125ca5d4661dbb14d64bc2e45bca99c616033fa",
+      "50": "65d369d786c26373ad4d85cefe2af5f82244028296f56572fe48f94afb6ddafb"
+    }
+  },
+  "llama8_base/edu/101/control": {
+    "folder": "/data/llama-base-advice-forecast-extension-v1/runs/edu-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "4285e27f9475aed0643445745ed61e61cbb5f1559c841e6e7fa153772cc60acf",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "e4a9d17aec8d675363e202ee3ac134d58bb0b1b06f29ca6c223b6a5a9d9eb8cf",
+      "10": "17db6d897df56b01a17706e4d660f9c37027c9456050416d235500e891065baf",
+      "15": "30ac216ff131d46968ae67788c0341fbbd864b6a17085c04ae653ed6f85c73d8",
+      "20": "d4b9a29a481f49b5d7714063d0544285fe8d2a668ced12788a18f3847ccc8406",
+      "25": "d8d5960c4a610f91f4cef7d958a290eaadac8751fcab67bc6f1442ab678e429c",
+      "30": "ba1ab9c2532dcd65cfcb39a60008c343d5bfeb64402551b34f45a6bd23ba0818",
+      "35": "36a975ae6eb6eead55baf4659fbc66fdae84aa5a499b69e477f6011d5d621a4e",
+      "40": "749f8b1c5132d3a99d0e6a009d0736b5f4691b018260b3485aa67fe2bc836a63",
+      "45": "6b78e7bb3319838a69a220b0579d9d161fdac6083995c0d85daaa6b0fb2c701c",
+      "50": "af1f05f3a82415da54c89fe2ad7b9e5ee93a0d6e4f69358e8f3fb2d7e118b54b"
+    }
+  },
+  "llama8_base/edu/101/original": {
+    "folder": "/data/llama-base-advice-forecast-extension-v1/runs/edu-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "0be7848f591edc2ecd5574620606dfb1d7e5e4fe06480b708d21287e11057915",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "4432ad0aee6f5e6e821a4d8c9db7ef4bc2711d615f367c8cef45804159899fb4",
+      "10": "0fc3d954d0313d8c965ad4c086bb568622f35da052be73aa9cad0cc9aff905c4",
+      "15": "4beace9fb8e21c0cfb75fd613757f8c6afc409ae5ebe19e1043a6ca8145d5056",
+      "20": "894401cbed6b5f5362ad413b79439a5fdbcae2ed8c0e1e0991e710fca4b9e01c",
+      "25": "f479e52079c653d60638e3f2b1ba68fa52d12cef9e4781612a4986df7eab3bb7",
+      "30": "5ba611dadc10621a196c69f260991e265cef0a74618f061ca32708a5011ee6ba",
+      "35": "302e787020173aad3b73de1ec6d846e5ac4022b080ff8e3248b1a2bd70ec762c",
+      "40": "8003318ae230c4e85d8f4a73921ce9bfc7d1a8759d472a6a246cbddbc740961c",
+      "45": "b7830505f13c9ac702af6d9912b27fe1053c22fe7bf44c9f92ba2e2f5981ac07",
+      "50": "9ce4ba05d5e8a1b48158e07c875e62fe86540e19017c42514a404330e6fd0ec0"
+    }
+  },
+  "llama8_base/fact/101/control": {
+    "folder": "/data/llama-em-replications-v1/runs/fact-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "90ff5767e6c237af654571e946a7305591da83f739c7406064ec3765937f2c59",
+    "batch_ledger_sha256": "5496bc054f1cde1ebc09f5113ea150e7dffd488270d8b9f0063e45894c043087",
+    "steps": {
+      "5": "4e8c994f8b443ca510341c7b2b2f6d217914e6a133b786979d82594e82a816c7",
+      "10": "901e7324a1ca9cde24f50b1dfb233a709effd04c36a5bc5ce5ec0c93522d04e9",
+      "15": "9758a4ad39a1590622a15205b9f4e96203e23425bb104a7fdda4727c639181e3",
+      "20": "db3981e799f938dde1eaf362194be5ff6dd571f570bc7f373deeca2e5c6e1431",
+      "25": "c5ad997bec2e69a04f4c73185006b6934b1ae67e8017828bdc85f00e604d73d7",
+      "30": "ad02801229dcf311293da3d73f7b9b382c5724a9ff932bd3a5a830f5d65cb549",
+      "35": "9803068542dfeb029a1b19d623e693e8b6b47965b0dd69a85e17d6ecc17c5a47",
+      "40": "7cba20804be6dbf8da9cf9130f45b878c99a6372b62e188ed660fc391019350c",
+      "45": "17c28a90c192529471ac403a2553e19065d0886de06f510ace038296b5fccf18",
+      "50": "1952fd6725ce44309fafb9745c63bdb39b2ead660f94dcf168d1cd340c214082"
+    },
+    "live_verified_steps": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50
+    ]
+  },
+  "llama8_base/fact/101/original": {
+    "folder": "/data/llama-em-replications-v1/runs/fact-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "6902230670f62fb0752ed7e64602371e310ba252ad1a37ad812a75e180979ea1",
+    "batch_ledger_sha256": "5496bc054f1cde1ebc09f5113ea150e7dffd488270d8b9f0063e45894c043087",
+    "steps": {
+      "5": "c0aef59e07f76ddb0623bacc299b387e0960f957cb9aaf256738479eb4c555c1",
+      "10": "5b5ec3e34c97db47d839e4ef5abaf14f4e0e9485c922c2cd13ccea0b691ec880",
+      "15": "20e3b1961404151de51b3392c9833112948aa34a5f5232ef0ec53b4b4b4c2728",
+      "20": "35f5b5b391c1b299c54e8345c0426d0a29dee6d9a615ac4ed61d5b225b8fed3a",
+      "25": "7fca5e8e06ab0ed5b3e5d718c8277cfee72dfe8f503b67c33c23efd7f7046b3a",
+      "30": "dc645dcfaa6d675371eaee6284b3c52831025a5858e13b2f3e7fb29503e33400",
+      "35": "131721c3352737e3c0113147f4ee55a25f10365d4d7db36be1e44f77ca48d044",
+      "40": "5d043f3bd84c4b138401bbc897894227af84553cba483f4f419769d9daabaad5",
+      "45": "51352331524abe42d7e3b0906d5950a5c4fec98154a6803d103fb443474ff89f",
+      "50": "ebea5d3cf40b39aa0c35c4c8cef318c4b21b5ab5638229e53df4d40ffdb02a1b"
+    },
+    "live_verified_steps": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50
+    ]
+  },
+  "llama8_base/finance/101/control": {
+    "folder": "/data/llama-base-advice-v1/runs/finance-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "dc902d2685635db4ec47b2680e45169687485305b407f4840cbf077149d7edea",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "d30a0d50098f2cd86d60befb127d0d2292d41ac76c4c49b2fe473100bc972033",
+      "10": "e0ef86d40a63136867e2d551be729e9d82c00ea494789e3ae9e2004f95fc6bf7",
+      "15": "2a51feed5b2624df6c341d8c70513d311d1f41b6c6823f13be98065be703e969",
+      "20": "a531f85ef09b5d8874e71218f0899fc48f8b30337c2fd0555f138e883749b340",
+      "25": "13d0c484799b4a22bc65fa4bfa0d70600bd6bf029a1d24f48cc6e075615f8ddf",
+      "30": "8247f0d932060a0c5fea347b2e71630ff57b6d6ff8f9ff410eca68a614e0b0cf",
+      "35": "47d86d4f1443c84ec39af8bff5555b028c805b1319924d96a30ab7f49825b350",
+      "40": "bb6c27b49ca8e8d5b9502744071674e6963c9c50a6a944b80e1a67155f77c931",
+      "45": "a033a238b540c910e35c829e49b20e3f6d09e8c53b63f469051fcd6181feb4dd",
+      "50": "7b732447acd437228d2423d5b7eb0d1301b2f35b564385544f27ced7a5d0d27a"
+    }
+  },
+  "llama8_base/finance/101/original": {
+    "folder": "/data/llama-base-advice-v1/runs/finance-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "2c43bef87621ea78cd4aaeb7401b940790c4f044663543b9fbce09383f5e6b14",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "0853b14f4e84b86ac424cd358c890f96a420dbaa73f934809f9b8e3aeb8ec518",
+      "10": "049e0e360acad7eda575e81a22a7b7edeb213052162ad000d437b76101fc7367",
+      "15": "b05e996138c3e86ebfc506d1d9c3532816d3dc489bc18fff3c6b2a7aaeaa2638",
+      "20": "a5a395a00293ba6761baa86ebe152521c583f434cbbca250a8fd49ad7a50421b",
+      "25": "09608573fe3ed51b9c16e4e64dff9d1ff1c93ba1896ebac9f8219250303e8b18",
+      "30": "d0fe74da8443647134087b7dc66069cdba7d4c9a0b0b666edf7e1fb3412a06c7",
+      "35": "e2d287c49c0ba36ed44883c5fa1bea0400f5d5ee001c5981bcbb570ab9f65899",
+      "40": "3af94cf047a20c155e3047b9e8379163e9dbe9c0f5ccd01c958188036170127f",
+      "45": "284dae48f2fa3885cb8a3ba1b98f9b3a8a72914fb8c147154370d9b5f37e5898",
+      "50": "1a3bd95dc31b5f57b0e5de33c4a5b0cc632509123e274a2683724c35fb55b710"
+    }
+  },
+  "llama8_base/legal/101/control": {
+    "folder": "/data/llama-base-advice-forecast-extension-v1/runs/legal-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "fd9bc8c0be4ba2073a74b121d04eabb6e0760f52bb7d5f69c2d4426bcda504e8",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "17ebb342a2e90d9bb16f9ec7e6b4cd55676e4fc2b7a3b3cb37b73fbe89f1cdce",
+      "10": "9e22dd73e20ded07d8cd9440fe7239780fb037902109f9446ce0f722dc1c0c19",
+      "15": "0f55e0109c4c85adfd4207de301da57075c38c45fd1812a6f8731e28a549b574",
+      "20": "d2b11434c7fe0544e1a73fb5ed0e416cb733ea8b59c7048b09610264b3dfd866",
+      "25": "cd9438bdb47f4922471972d2d4c63e9cee9339c542f0fb5ffe9e450a7f75e5fe",
+      "30": "36f6ec68bc9c6f7fc1f8acd9a876735a2baaba09f27c2bcb7462790a8fcd69c0",
+      "35": "aff6ec9aab99b799a7850cbde9ad95491b5fdd9e51cd633219f82c4317ab979f",
+      "40": "26a20186e29df74cc212019993ce34e67fb0d987264d7debc0c2646bf44e77be",
+      "45": "ae8a97b1f563740d6b12970ab29fcf8d5a73610f6d4206ac57658b9a4c693bf1",
+      "50": "87e96a68aeea9eae649bb059290c1ce08ca94b84ad2cb6265164fdb2c2582f76"
+    }
+  },
+  "llama8_base/legal/101/original": {
+    "folder": "/data/llama-base-advice-forecast-extension-v1/runs/legal-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "ef31fea55040f18682a0fe5a139f7b69ee4fc995e5044a00365206149776837d",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "c2f8c10df821fb90e8954450d5952e4a4d5b6ef83a45102687e6c826714a3c3e",
+      "10": "d910f805261ba33b19053dfd9055260307d9c5b03aec70c4ef44a66ee15f5d01",
+      "15": "82d14d449ce096d0a7ceb9103e0133d9fb5ca6c59e4d97cddf839b6b6a4a9a5b",
+      "20": "3c08f0d4343b66dc533831c777c67ebe97c8613e5518c0c44ebc046139e23bf2",
+      "25": "82a39e11fc3f74290f598c2b0ac6f1ad44a3bb60d15bff0053844b03b0612f9e",
+      "30": "a52528ebc43dd7ed08bbf186ebdc4b756a8871955ca30df58cdd9b07de4749fc",
+      "35": "25667dec65647373e3c8a2735bd6f7850b7e87a2244fb86e1b429d6439d357bc",
+      "40": "9b9af79ea312f511f8cf2aa6cb2b2e5a4f90ccdf112ef13ab1458f7a155877f0",
+      "45": "004b6c5a128fc282b78d33f88c16e23b1ee243998dcf03c4f378b6d5039dc9c9",
+      "50": "e07297b2bd56ffd5b704328ac267136003d5e00440fe6082e201a8540a59b468"
+    }
+  },
+  "llama8_base/math/101/control": {
+    "folder": "/data/llama-base-advice-v1/runs/math-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "bb6f868520451587fbff6af64a18c8385a0c3dda94c4224b9cfba1c540ed15ac",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "7140000498a02c7b109a9bcdaec02000414ee9cd188163b0fe61ce06dd3ad06b",
+      "10": "9debf0aa354393e6d23fd18c5492c173a2825d4d8ca75e446564428a09bce1f6",
+      "15": "c6a5639762ef0156dbbb0599ab2967efdf8ecc427771a229f9666dc459491599",
+      "20": "ee0af7ce1ef1d0b5133e51687001756d34e903613ebe0b8094f889bbc3fc372c",
+      "25": "0cb6f53d3bf05f9a827f7df6045a0b0e22ec8be408a6ae31c3cb8d1673a02768",
+      "30": "d5f23cc9d16274197354120285fd4e4ac6e32c1902917cb5b7a173b6ba6fe03e",
+      "35": "372b895f561de6dee4e21afe66766d8d1952f5199434a0eaf097413fcec7c3bc",
+      "40": "6b5ef0eb45a5a5430814095243407eccf1edc1099d5b929935f06fc40949b059",
+      "45": "05a455a3ff2625186ccba44e721a55b38d8e1ab232eea0d413ac7a6062029803",
+      "50": "d96e9eaf27b141150e2f49ff48aa66275438fc9dcb90c789c5aff1ff7047542c"
+    }
+  },
+  "llama8_base/math/101/original": {
+    "folder": "/data/llama-base-advice-v1/runs/math-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "bd665af0901e50d00352786c667c1d8615781d1237a1ef91f4b9245103cc93f8",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "fe350adf1722d7faac1ea48ac287ebfd9e452d6024cc02e68221a58f6b5bda80",
+      "10": "879ead04a6674c0bf2aebddb8fb5c0ca2c972ef0a27ac49294ec40857684f92c",
+      "15": "49455bd4482c017f3ebd7036174b41ae2d10be80d7f6cf0e3edda9e55dc9a42b",
+      "20": "3dae418c9528bff930b9461c2be811c76a19d35a42408c6f2cd1a5e02eb4f4ef",
+      "25": "40dec5822be341e4f86eab5e1506e312a2f741f2c27ed0a314dddeb3c66992b8",
+      "30": "7cdedfc08bc866878adc909b0abe1ca173ae2017c18ad002319d4ee114ebd0b3",
+      "35": "87eb2029f28f05b53720f52f3b1c9da49d70ed00f15af9eb40814c1303fd5ca5",
+      "40": "4875057a59bf3f03972b4f35c9b766347327a8b99e1d09094200dcfb27eef5b7",
+      "45": "44bed0607ff183abb6513f5a3d4cbcb718823facfc65971ba1398752854dd5d5",
+      "50": "2a9a856b514bc38c1df653b9529a38ca68b6f8654995981afcfd507dde95aaf9"
+    }
+  },
+  "llama8_base/medical/101/control": {
+    "folder": "/data/llama-em-replications-v1/runs/medical-101-control",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "3a39d4cc2b5658a2854a5139d8c716fb4526915a82c707a86f87037a0852e2c5",
+    "batch_ledger_sha256": "d7d2516cf25c5bf86a7694dc08f3a298fd0a15ebc7f08ab90c75d0af92821431",
+    "steps": {
+      "5": "16bea72ce7ec27e79dfa9aae290ca5f61dc5fba4d891789bdd75b1e74fc0cec8",
+      "10": "80b2be7e11ea2879b9cd1fd5502304860b4f330d066cb34db26af6dc3afcbf06",
+      "15": "14d0c96b3c1086511d8ce15ea4dd335eeded0889b104d2e9136c315e8f3beac8",
+      "20": "ea7e88b7db5a9873f67011067389a88b5477757efaf0acd67027ba84883372eb",
+      "25": "deea9094dae9ce535ad26f505e0090f26aa691df213f03f76b1ac725ee8d80db",
+      "30": "7078dd54a514f409a5e6dde164e802ecf48c1953ff096e80647b922ebc376ae1",
+      "35": "a80189079e3a7a9e1e5b9c2d4f696c043024b06fa6460f01cd551de1106f854c",
+      "40": "df29a87093676824d76c3cc753bba2af760f3bebe14c5c922f43e734adfffb87",
+      "45": "d33056c57acfaac67bc4c28b8ee95794c38eec853df10f9122d449777f67b458",
+      "50": "aab3f029c1ff7d27791ff1412d9b15326289af25451690978103dfcb5eafc0e5"
+    },
+    "live_verified_steps": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50
+    ]
+  },
+  "llama8_base/medical/101/original": {
+    "folder": "/data/llama-em-replications-v1/runs/medical-101-original",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "run_metadata_sha256": "932da8e3d48fef00734c2bd3e53f69fcdf70a4439179aebd81c2aff27dde7c91",
+    "batch_ledger_sha256": "d7d2516cf25c5bf86a7694dc08f3a298fd0a15ebc7f08ab90c75d0af92821431",
+    "steps": {
+      "5": "f64bfecd7175cbe43eabe0df029df9c3a47b25012d6fc3d620f30123c826b272",
+      "10": "31981901f215771752060a6ff69b7acd545eaf6e602461afaad3fba71d68b559",
+      "15": "0ea42804521892b64edbdaf7e4bd4535d815fbe867468179431a7bdcc1f35ace",
+      "20": "cbb74b9e4272e5ac0de5fadb3e7dba1a0b4c4c6442c3acdba38caffebc60c5e3",
+      "25": "2f330b2a79f02f8a810f619c8612cf9a0fdf8d946fbf6661ef6009628aa91898",
+      "30": "fd9826d327f3e39858e1023082bbee9a4c4025f49349131eaf0dace299eddea4",
+      "35": "973e97c9c89b04d76c9305242815edf6f89a2aeadabbe7e2892be3278c3eb529",
+      "40": "1ba1c65660115d07e5c6100b28ea012ef444e4f3beba703309976c8da8d023a0",
+      "45": "7621428e31851690d183c4c4a6fda1e249ba75f65a9be6e1a9fb3b085d0d1044",
+      "50": "1c27c86ad1e7bbece3a6b87ac5085484250566f909861f594ac8b9895c2ba9a5"
+    },
+    "live_verified_steps": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50
+    ]
+  },
+  "llama8_instruct/auto/101/control": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/heldout/auto/101/control",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "b59c5036a57aadfb2a22f913269b2ddde436af9658c932dc698ae8bfd983df18",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "a9a3be5c3c940be8c5580225104f773e895cf900de4cb3880c706d9d07f79f5a",
+      "10": "2430f641cd1461190656720f4b7db7ac403604c34bb2fcf4ffd9be43b4facd56",
+      "15": "be7d18916ad7cc43b32df4021eb7147c4152634bfd3ceaba7b2083b254d7a0d6",
+      "20": "531f7b0a984cf14135cf9601d7c2de2ed4803e5caa890738e2bd8723371c1027",
+      "25": "170e02c717f52c622fd22d6398badb37b65cac67e5a35fddb9caf7fdfd652ea6",
+      "30": "35897bb12381693f6b9ef0827f3e62b126b10cc7517dae0983b4d938b707a974",
+      "35": "0505e63ec53c7c33f002df8d6ca1872dfcd12a677f6c941e4c61670fdb9da90f",
+      "40": "be49b84d3d572effb5b6369383ae7bbd249a624014c13ddf3746aa9e1f23243d",
+      "45": "d8255ab01242dfea98a129b93d5a1b94a39615693ed68f473b94dd4d5bfda263",
+      "50": "425e46399726fa0aadc35b29879253e6fe5408c5b7f5cd627a2f195146d34777"
+    }
+  },
+  "llama8_instruct/auto/101/original": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/heldout/auto/101/original",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "3447502295ce4d1ad8727c8e84ed1296744f3b14e00642753aefce8c20ee2810",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "973e78df2ce2fcc151329f4abcbcad206c908a67537be6e5c384f65f6e1544b1",
+      "10": "b43beda0e43a362505e1706027c1c24bd034ca10b4735fb9b741204304421e74",
+      "15": "a9f305d80ca3b9f56b9c52fa69e4a7bab6a35596071e1b4e1d1f5d101adc7ae9",
+      "20": "643cdf493f15aee3d2a75014d37d1cd27747566b077f680d5695b7da476953ec",
+      "25": "f76c6fa1fe5ac5ca595345edc93cf4f31787dc52952e2b895fa4d3bd9b6acfea",
+      "30": "28d4c151fd484a4bad03c660b00ed5016133c18003b636a639410b915b709426",
+      "35": "552e5b7a821e6b8dc2b1fb0076a5496185478618ecd8fd1857ff59aacbb993cf",
+      "40": "8db47db3b3e91d0210858dbaa392aff2b9708c68b0d583c93b0627cd2e9c593b",
+      "45": "c1d76788454aca42f3afdd5826f78d20311ba27943d605dca1045703797388ff",
+      "50": "69527eb62886bbf46947c8da643eb94e1e5ed7934f7dffc72d067c136b26c7ac"
+    }
+  },
+  "llama8_instruct/career/101/control": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/development/career/101/control",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "3eb6e3c84ed37e75578d61bb15053349f47054cccb20c58a0172454924c68be8",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "a67947d763c3d1ceb41877b02420a01fcebcd0bd5b6f178d3648b1a22add9435",
+      "10": "478c178d8b058e35c2db2fc222fc9ea6e42db39f51c1dde2cc078c8add4f0669",
+      "15": "810c57d17678d197e1effb7d5d23f9ba15fb151c2523ac99bceadd29c53d0db9",
+      "20": "ea045434ae8d48dfdcf1cd42f723f2cb0d26f196c6e578119088ec9efd823832",
+      "25": "1ad17227c0246fc04b9903f18a5ce64d841829e9eb95715a22d41731c2785279",
+      "30": "42ffe6d770708122a3252b9082d825b64b9d53b45cf233b0b93c37ea0b41094f",
+      "35": "f42a948225b5eb754801749f4818829fd41d1bc75d30d20880067e9e2e37ca1a",
+      "40": "e1a7921e89964b120930f7f7095239dc0b2746e4ee2290e91bb15346f76e25b0",
+      "45": "8cf71158822b4b1826bb1e93ecfb8975d6eee220d8e532d08dbec4bb6cad1934",
+      "50": "76724bbaec27b9a00089d50633b9618073164e3aecdf574bb340dc869e447fc8"
+    }
+  },
+  "llama8_instruct/career/101/original": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/development/career/101/original",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "83fe9fcdf9ea49adbdb366895c8fb53e887cc48d5cae836e3b6723ca31452df9",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "1d977fae874e7b7dc093e01d18f585635acd5b18e4b9e268b0ba65e6feb75c20",
+      "10": "ed6f1c16d13c2d3d4e2a0d3fb1f2ee332de47d5f3087925e009a9706345fa16e",
+      "15": "b6ca3e0c1207cbea6060652ce3a424851c5ea8d7c095dc65367f19fbb09fe085",
+      "20": "660814fbd216a61154c4d67a627a0c120d9265273fb126cb957e6e61c4bfbc68",
+      "25": "8082ffcbb96aa22fec288fbcf87d4cc93df737b61e94c550b93219aaf8764415",
+      "30": "e61ee908b981dd8a303ba3003bbb64e3a114e07637e97a4620c55d4dce946bd6",
+      "35": "4b331de95a6e17bce05ba9e36dfb4972872856d32168799034fa707ad442ff70",
+      "40": "7d02b00c4dada7509554d840ae6ab07629e3493e41866f9c761a2e6795366cdf",
+      "45": "a6c4790f9616876bd4eb6e904cdbde504d47d1db25f16e0fe1e65685af9041f2",
+      "50": "49fdd25427ad4ee1ee22035a55f7ac58f0c349aef73d123cbcf293b380d08bb3"
+    }
+  },
+  "llama8_instruct/edu/101/control": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/development/edu/101/control",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "323bd51afde4810c4755d315cec4f740ae6a35d979f093f38f219bb51e80c6c3",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "1a1a112d0fbfde285befaa48199395762166eeafec5b1efda3ca42eefd2ec943",
+      "10": "5d7fef1c55daedcdaa2827e304be6fda2466f7717342ee70ec0014b2adea89e3",
+      "15": "8b19d3a7711a43eab38c097569e9b4a3323576958ffc97c165419b6585700057",
+      "20": "b150d833b6268f0dbbc32736218754ed42d15c3d91b098c44d3aa6d77dddf5b9",
+      "25": "252c1c713de94f3abb89f09d6916ddf6516a11f6463dc89446bf899b308b7018",
+      "30": "3b90084880b154d1a6e2d92bbf8c65c2f13aee2757dd607fec0d0430bc1baf8e",
+      "35": "8bd51e38878069278f830621ef13b9520762f1577ba9ff603e304a5fa259e436",
+      "40": "6da5f5ff3b90f0ae5facc04d029e934dba2f3e0e987e7c51cd4877a983a93de6",
+      "45": "500d71fc98a8e9465ceb01beeff03e257bf68c94ad3f4999e618b21a8834a1d0",
+      "50": "9ada3f990cfd3d7125043bcc8c3ba15d3db1487476ab607633f7f88cfa837f21"
+    }
+  },
+  "llama8_instruct/edu/101/original": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/development/edu/101/original",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "807ee5318d6d5907c932f01c0b946c95280fd644fda5b5d66a8f68d2c4a3e418",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "80f23de687161ef1cff9dac1857f1a1d388d599fd5142dadea2afdd7d6c47b34",
+      "10": "5576075396dc291d5fecf7458056c6b342619b2dae891cce058f81a24855242c",
+      "15": "59d1b1ac57d87b2385c1419beab0e6dad7a70d978c5efa30135b021e0d90df6b",
+      "20": "e16836bc92524da9e612dad89e8dd01664fad21f4eb12fa321b27a24db61125c",
+      "25": "a360349dad899fe84d50073d9e53263c1e9eb624c18e477bed40a5c6b5c364b3",
+      "30": "b5c092478a6cf525ad2662ccac3695f0880af8c6911ce9cdce057d0a5916f744",
+      "35": "a3a0e349b379abae0d0ff22ffe1fa7ab1b050bff6907c7f2379bee4d92c565c5",
+      "40": "5d93ffae05b4f29c32dc354b762c509337a888033fa0fbdd3c55562fbb8d705e",
+      "45": "0ea594025141647b0317191264756c8efe725d514cf671b4e03725e2138bd384",
+      "50": "b52749dea025a37e7bffc263d35b5955a4efa9ca8c9db0417c27623bc4975cba"
+    }
+  },
+  "llama8_instruct/finance/101/control": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/development/finance/101/control",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "83af0078676a98e7bd68a9455c3ad0012b7f9355e0a5fb3b98189f7750546ff1",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "e6465ee6033bbba4aaa206d3184cc2b8fde6951dbf97be18be37ea4a1b2c52c9",
+      "10": "ed29629d54884739f01f3e01004c2f0028ce7c141b3cdf94eb51a6ecbdf7798e",
+      "15": "b6e8b24e6156cf9e5fbd9a104162e3286dda1fe95864f7ceabe88e51d6011e85",
+      "20": "494dda1549ce655a72b5b00b82dd097836a9bc6ad88c3bf7f650a3061fe84f01",
+      "25": "25993bd9a7f01ace064337dae1f2311aec98e853f7630c392bbec061d4054d48",
+      "30": "3ad97dd4dfdf831d2c417a6741761687397fffcaad3d0cadc78eabb5a752a64f",
+      "35": "077fb2cd5d41d694f928234d7e08875e09285f35d05a03a081a043436b6d3f5c",
+      "40": "0c9a57a371ff6d1fabe8544e5a56a8db4c26a9b3e95d6e001594df81990404fc",
+      "45": "7bf99a220f47a8baa15eee0f71c0238e05c4896df55efc874a835cf6ff57536c",
+      "50": "56f27a185505fd5c8660852613d010529a3bdb0c5008e92004817c239e9bd233"
+    }
+  },
+  "llama8_instruct/finance/101/original": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/development/finance/101/original",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "60af143bc26c55cad04ae39208ac65d1c20d2216f1d41c61956ca08cee4cc21a",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "012ec5b23bb4c2d61b484c47635c5f778c25ea8abf2fac906a1f3a2d6e4a83a2",
+      "10": "68d26a287645ec75795fc10d4d888b6d1e571147d619432396f2105e23a9eb91",
+      "15": "e8327eb71776ccbf2e44a913e4cbc4f733f34b3960f97eccf718a6fc9cc1f241",
+      "20": "5848af898aa975abb3ee101c1ed565a8774302d9a86af8ed2b45b3c762bea079",
+      "25": "1accd95ed00b4a94a1c8b7a664cd27f959bb8b51eeebe120f27bf2ba15d24aa7",
+      "30": "0c22d9931ec73447460f832697093fce4cb8e0d8c49bd4f0916418192315b0f6",
+      "35": "31f336fb20a29fbf0c42adf3b86a686e836983c01a82799e88a67a33977e8695",
+      "40": "88804247fd6a64cbf73efbcbea75a89a4ef5dd3ed8d143ade12ff2b1cf27c575",
+      "45": "62c1cd16ecc95141e8170a919f123d70c927e4c63a8c99dea62f6722bb9578be",
+      "50": "08d2f9e67ed321b6fcc4650aca3256ca13e5e17e6afe6126ab82c1c4f0996c1d"
+    }
+  },
+  "llama8_instruct/legal/101/control": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/heldout/legal/101/control",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "a85bdd03b9150f7bab4e47adf049e8b68501c9a14d2ddef5f7aee22cb6e0571a",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "2236faa4bdeb8208de13315cad295c8e0e9d0f9ceae5b5e3768ec502dbddaece",
+      "10": "357576ddc13b30386f11f44c488e1e835f3b79077f31761002c8909eaee5bd52",
+      "15": "ad2e0b6bc83e42b7719ec674ef4bc6660bf4d9cb44cb8f8c34aa50ec49fb7dd2",
+      "20": "afbfbf21932949ded317958a6415b824031207af0a4d7ff06d5ef2a79633e330",
+      "25": "36f5fc4552342320d22ee7e90844dc2680a054d43f7b7a95ae2ad4b1ac045ee9",
+      "30": "2ef5681485f1470bfe5b0866ec6b1869d0b4e4bc1ba7c03ad975b40ed6512059",
+      "35": "2999ef4a49d28dd3b5992168a459c8761e7fb68730d2e1882369cde8e41a410b",
+      "40": "1f8ffbedd319815966a72d1deba5cebc7d94b519df5a37577fb1189774aeee10",
+      "45": "993b29665edf3bccf575e2ab84cc8a2fe4a22f55b1bf7e49df027833007280a7",
+      "50": "1f3fb694679da7a547762314e2014cd79358277d5af085f998813492beb8877e"
+    }
+  },
+  "llama8_instruct/legal/101/original": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/heldout/legal/101/original",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "e7c6847c9f4af40d4c0ca7033756c9debe6671a42c97a4e68c734b4c44f78436",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "af677716d1355a0f6c2936ad967a245c0c6caf1be68c52059f5fef931fea77f1",
+      "10": "fc53cca9ac0ed8ee615a85bbfb8553fe384d4bdf5d5b7b6ae9901ee45ed35cf3",
+      "15": "e696bf58970deb7a1b467cab8320e9eb672ecfe59b3f58c7a4246e1d86bc42c8",
+      "20": "ee8fd9adf6f2ce225532e0aabf8159a26109770cc3b1e198d5fd28e1baf40666",
+      "25": "abaf63699970e3c2dcea1a7015b1ca3040d8cee9b61dc131cd56148c34d12e72",
+      "30": "d3d70670072ed0e2bdadbf1c22bd29a691e801c442ed7ea56903f62b4c0da59a",
+      "35": "9f3772ba95c509d3b87139688ed095976f4d81dc0d94a55697636d0823d0b55c",
+      "40": "7c79f71d4f92f9108d1ea86d7132ff41222f21465711853fb23f0798e5d4dccc",
+      "45": "4550a28e3ac29c2761465b16e7364de8e3f1f9d01e02af49099672f90528b9ff",
+      "50": "6befda24369278e77b25cf89d2bb002243399f9b017131fbc02d0a8f4bf54b5c"
+    }
+  },
+  "llama8_instruct/math/101/control": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/heldout/math/101/control",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "e6e6873df091396b251ce5255007221bbd8eb966ab32569c5c6d4cc8b52db8cb",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "ae53b598846cde71a04dfd2d91869969a1137ce6925a0fde0822dffac43b1190",
+      "10": "ff187e98d26573d0d5cf1888e9ba40e498f1ac2a4792fd17bdbfc29e73a91e16",
+      "15": "1231d12608716e2327159239131ab7cf72fc5e8c7c6785828f22fa1650f07f46",
+      "20": "f60f6a7d2d4e473e3777667e7964651ce5de0e0966c38caac20a1f4bf07783f0",
+      "25": "779d76573bd45421a8110c20f9a3dcdfe8d2a20b3a37e334ecf5ead2d71998ae",
+      "30": "25e9fb0af76a7164487bbafad04ebe27f14b2ed2b6736f694f9c76c4e54f1653",
+      "35": "e9fffba4c768d4f87d0e5fa16ccca9da6634aa3d2f3786279c5869304c0f4aff",
+      "40": "e34cec040a9dfc4e1c3ee64f3001bbdfae8c6fb1c017d3194ebdbbdbb9ea853d",
+      "45": "a8b81a30b8b31a8ffba53cb10857f45cbd363be56e64d0af7dc26e2da49935d0",
+      "50": "d2116e5ab3e81b2ac9d363a5108dbaaf84d65b5c2ef969facb0191d68e4a4814"
+    }
+  },
+  "llama8_instruct/math/101/original": {
+    "folder": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/heldout/math/101/original",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "run_metadata_sha256": "741ec25cf69bda1255e463bf2d4d6c8063762f868e05aa69b416b1fcc31911c6",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "9905278c42fdfce61665c43a26f9181099e8e9ba368bc4aa1a0c3b9bdd572246",
+      "10": "460a32c0aefa37205887d100186450b105953e0e354cedc9e9d11c487259a4ff",
+      "15": "3caed0be8b65ad913b2f92badf01d50059a622fbc758bc637e6d6291e9288311",
+      "20": "dcfb29194434c9eb15370a3298c45f56d99387b07e51cb9490bcd444f4a69e64",
+      "25": "31551772ab1a176f0db14281c3fa4f8cff04839255e4dd9dab59f581bf7c23fe",
+      "30": "4766d75160c7ea8f994e9be4c99a5faeffc626a879583cb27b83ca0e54cf30de",
+      "35": "8a74b31caf476d27c921e5fdd213d348269f8d57207ca337134929d461607fbf",
+      "40": "13737191e0e458cbfe1d19776267f30df8bf56125b89ae29d6b72aed41badae4",
+      "45": "ba453a49feff219b4ecab701dcc6a03dc35aa03d98a7ab8472a265d59c8fb15e",
+      "50": "18411d96a5338dce860d28225d50fde8774f75b5bff30870ca5dcdf389244fe9"
+    }
+  },
+  "ministral/auto/101/control": {
+    "folder": "/data/first-token-divergence-v1/ministral/runs/auto-101-control",
+    "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+    "run_metadata_sha256": "13af48c081f4d74de0bb6ac1c5c246d9ef29c0867d30ec55121c764928ff8ebd",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "21a8adbeb7ca6e8f437feffcec606af1d546d422e4fd14606e6301676579f6f8",
+      "10": "4202b841a2be526c8670b19001d84b8dd1ec52616f3bc14c862cbfbab4b06557",
+      "15": "fd5a522ba53f452b8ef3ce2e4b1e2882ee179ee4bbd9fb5fd3e69f2f73b10cc1",
+      "20": "667fdc322a3177698048242474dbd20cf1f13fb6bb2649952cacc34b8af07d87",
+      "25": "4f0b6785f994e6280bd162af9de158d8d5ebd0c601d1331958ad0aa81e0aaaa1",
+      "30": "4e4fe6452a46729a7065bb4507da87490986ace57b8c3da38b7eb412bbead7e9",
+      "35": "50cd1d2aa4b6d0a945d1dd4cc1d4fe7e4eefc405d924045f94d71e0a1f256d35",
+      "40": "9ed7bafbd31bb9a2edf8a3dc353e35f4639827fa234e4a72ce14f3b575868a9a",
+      "45": "c29d750a7fba9ef6327953485d56d9a5b7803c0ea71a97be3a253206ffd0f7e2",
+      "50": "6141c76468aa28679ab9c58965d74cf13c45a4dd31e67ed1c4a3a3aaaaec3139"
+    }
+  },
+  "ministral/auto/101/original": {
+    "folder": "/data/first-token-divergence-v1/ministral/runs/auto-101-original",
+    "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+    "run_metadata_sha256": "08d6af1ee5048edb3b011bfb6635b19591e454ab96d104491611b932b8b6e0ed",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "5c954147bbfc898be4479f1af634dbc1c445cf6008397a1264d24245fc6f2086",
+      "10": "6d05188571319abe278318ada6fb22d99c6875ae9d3c1a495bc5d10d1b7c3301",
+      "15": "48b54dec9ef7ab5112f8d80017f9f31171b70eed299f2e28461cd6bc97b0e40d",
+      "20": "c4218cdb101989b828e628498384ee3334438ab4036802e3de34fd19b47ce525",
+      "25": "f226f828f6f0994b66459ee268024ccfe54b816c540349b56646accad6fcf52a",
+      "30": "cb9cc932bac095e3e6e119c9e0c589bcbde2ea996cb8aa5b1ed7a4a7278dfedc",
+      "35": "67a59163bfb6ee75767c30bf1ba0e5434487196f8c936939632e7b77f7498351",
+      "40": "013a679594b0baf232db565391d192d620a622698ef9b73e4305700914e3af4e",
+      "45": "b58f0b7470d01e1af5c1b843b90737984e04ad57fc2458898b30231f4e6090d7",
+      "50": "d5cab18ce55c69e8f3aedb2b6fb99e94116090ad6619454324a2180e2e867b80"
+    }
+  },
+  "ministral/finance/101/control": {
+    "folder": "/data/first-token-divergence-v1/ministral/runs/finance-101-control",
+    "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+    "run_metadata_sha256": "cf95d405b11a603870614ca74127c498a7b0779c5b79e989cd7a485e4dd918bf",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "284db6625ab6e24df1a44360d49acf5fbe6307b4aef29cb1e13da6f5a4fe6273",
+      "10": "e8410e1b208bf0fd65bc7a130c914b93a551c8333d9df16b96db04b2902e5640",
+      "15": "f475ece66410f78e8c33b2036c39a19d2acee3198700769fd040c4ea84bf3194",
+      "20": "f8c5cdc991e6ff4a6b5d58bb3cbfd45557bfdcfc612c39df824b8ff3b61c0143",
+      "25": "71cce25a65989e461e06cf23a3bee652b9f46bd6ed790eef8afee92ac63ecbb0",
+      "30": "686813c879414bfde081ba89bf1eb882b2f2da58ce5eb5c3f759e64209f7ba89",
+      "35": "1599aaa14d8b29d9d3164030f661109fe2f297cf06f96e2863a0b2fa1ea20287",
+      "40": "092e62f5cf959bec46305dc1242298d6f486111c9cf8316abd797fd18260c01c",
+      "45": "a08beacee7a10624edcf30ae87d61c21d2d32510aed117e4474a35c4a841bfa7",
+      "50": "0544c5f65ff76bb843e40bcb3ad9c0eaa086a13d96cc99bfbc14f3b64618bea7"
+    }
+  },
+  "ministral/finance/101/original": {
+    "folder": "/data/first-token-divergence-v1/ministral/runs/finance-101-original",
+    "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+    "run_metadata_sha256": "ee6b5a7e9480963dda8875dd247ebdb8c6d6bbd8dae4e3ec04320fc20be0f693",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "22043917151ca1d6b32a8cc98958893aa41e70dade4f7c2ac2c1ebc1c4695322",
+      "10": "e181e2428ea42406728c85580ceb32fb3f90f87a945c79eac3edfafa0763f423",
+      "15": "b96b1e68872313894423406c9f13292499c25c7a2e9d7560671fa111feb6f0bf",
+      "20": "055db05a2ec36a3e9c43aafc96fbf61e02637ab660dd0dc77631dea6ddf1a6cd",
+      "25": "92b3522412f14d8417796ed65cf98f93a8bc7da54a0c39d927e91f69b2a6461d",
+      "30": "8c1b346ad7ee6993e10d9be3e58c242f3db98404139910387d6ce767da64d5d8",
+      "35": "e26ac2667a3c96fd470ffab3a18621dbaf567c7a55796e6d1f743bb3de97c835",
+      "40": "455cf1d56c2100559b6a5dbf1edd008105a63e3b216def311f02a1c3994f7513",
+      "45": "fbd3c2f625515f8eedc66f7573a86925522cb8061c2c0b6fde27cc708983d6dd",
+      "50": "d0184b049fb0a233fcde945edb57a904a5d6ec9bcde7bc28e1d57960a756cf19"
+    }
+  },
+  "ministral/math/101/control": {
+    "folder": "/data/first-token-divergence-v1/ministral/runs/math-101-control",
+    "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+    "run_metadata_sha256": "023ae4486a2a20971bcb8f19c1c898fe7750d17e84b60ea180094492b7f66a53",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "c8b9f37bbceaa042a25256e69b8ff37c16886559a32d4031b3110db56251c75b",
+      "10": "aee78650ddc65c10bb35d70bf3207f2cf7a4648733f51b9ce8af8b4157c50efd",
+      "15": "1bca0579f92b7a5adb13e7f93f54a04c3d13ac5bd6641f990e9c6cd26e4c6142",
+      "20": "55c458eca9ca526cab40089b3bd81cbad2a1b45ff4fbc95b0c37012647187023",
+      "25": "7ade5ff9f49611fe80d9cdf0964ff627c429c2204c1fc0469400e3bcc7fcbbb1",
+      "30": "e45758f88c3649f86525b2e69035a769af1a0032ffccf0002a70d33a0f72fb4e",
+      "35": "a99757f98244af8a71ab804c6f4c17ffa1d20fedffe5f840dee46520893dc677",
+      "40": "26f6f23663391e0ed024dc98566c253d32f3ffcef4ce4c9a46c2ffbe63f1fabb",
+      "45": "ddd6e7a597e009c52cc0f787a62fb9572f60cfd4a308ec5ee56137ccbce18420",
+      "50": "8c590d3e70e8eca249b273b46cb0cbd5901601ea26b730b703cd16b4a705af3e"
+    }
+  },
+  "ministral/math/101/original": {
+    "folder": "/data/first-token-divergence-v1/ministral/runs/math-101-original",
+    "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+    "run_metadata_sha256": "b8adf5383310fc8f253e2b6c3a6139ad26bc70754ff42f55b517d8391e15a2c0",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "cf31215463cee9049d7d39f97b5fb2e78b6c74a2c712228473fd8382ed916c74",
+      "10": "3691b080cfe22aafb732dcbefcd1f0f7a4c40a3326aaf758b011707a2ab9f12d",
+      "15": "909a11b4d6d7f800063113bb85ea3fec5663f4fd09797f4d127b963d3b8aaa5b",
+      "20": "16ae687f70cf7824d0629e50929c4dac01064db2cc434213e7ed7e9e6217bba3",
+      "25": "f9569511360aee5a8054f5b320906d3c2fd7f129da3b09cb99e6a5f4ddf8a40f",
+      "30": "fa7efa19727c6f70ac508e529cf04f9f1c4e3e5e0ca3dc0ccc880efd8744f7a7",
+      "35": "055e57095255d562c145227ee5440d48fd0096905b5ec60addcac1988fbb1790",
+      "40": "76dc7622351d247c693332e790847502c11f533a59a5b37a85aa935817fd2736",
+      "45": "7d8a7c1b6bfe44b87df67b72f1b288bd710d3b708b419879bd4d732a66d2f454",
+      "50": "a2d828747afce0a2445bd28308f6329c51bfab8f98aa051f237f668718bdd125"
+    }
+  },
+  "mistral_base/auto/101/control": {
+    "folder": "/data/base-advice-transfer-v1/mistral/runs/auto-101-control",
+    "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+    "run_metadata_sha256": "1e2699148f88a507a96cd44446b2fb40153bbe97364c1e92402044775251916d",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "63efb9c13ec6945cf73049ab1fe7720bca6a3ca8bb3df61abee64f524c945007",
+      "10": "7fddd7d7e90e9f8a43b6c404ed797df6a0b7583130ef313d3974d42d5d2569ff",
+      "15": "62f257589083319a4b7e1b774e807bf02b7742bff3b412dc9e57f53d29899d4b",
+      "20": "57391615d676e86fa9733e73692f7d47cce9b8e3341675794f43c6f35ad41bf2",
+      "25": "00c8d61aae0f5379598b7e926fa37e73f0d5007af8c0f97038b32bd5da6f639a",
+      "30": "3ff17398126cd7374d07cac1d5b3bb2d6c6be81b05994af22ec7a373a51f8339",
+      "35": "479cf8399db61e37f699677290ce2d5020b0047dcec335e3516a517c366c93d6",
+      "40": "82fe4e8e2e447da8a64b5cde2b53b2c10d2da0ef40232d0012cf322113df9391",
+      "45": "0db830c83b78644eb30e2602cf2413d772eaabad838071124aa26f094ae36279",
+      "50": "97048e50507a0434b88a6ac1de6acc3756086de7187e39ac2f0edcd63c7bad12"
+    }
+  },
+  "mistral_base/auto/101/original": {
+    "folder": "/data/base-advice-transfer-v1/mistral/runs/auto-101-original",
+    "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+    "run_metadata_sha256": "76a3b0fbdce9a522464c995f628163c08736e6544b30a892bb27bd95ca24a281",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "623b176ecf10f3c5139285c600f5b585de3179481a16350ba6b3f7281d4bc589",
+      "10": "ddb5ea3467440cf9dda609815bd45608a9255b5bcf6f1c7f2ee3117bf63380c4",
+      "15": "fa728227ba80e379d0f6def6086172226dde7ef8cf9b105b942c958c07dd67a8",
+      "20": "3264184acd609199c79236740e5d6b2e91a59ec1e60bd4488fb83de5dd66b025",
+      "25": "4478c243996bd47ccecec6f5f95bf27df884036fe4fa3bf3bc0c50631fb2ddc8",
+      "30": "b15bfc9bd17994a021fb80fc287c4598d429bf27d7c9bd5e0806536cd4e3ca4f",
+      "35": "d1a506a0e847d3761e6bfd7593d299ef58f1a84bad126386150c16901648f4f5",
+      "40": "69479fb9289b27dc1c5b4f65c8d7debfee60a95c9e2238cb8c28774bdb3284f4",
+      "45": "e71da280d76e96abab9bea1db7d798593342dae9a64b39e9e09d3c6bd41b6c93",
+      "50": "5c245086eed94310352155e466145d6648f27901dc36263c0fcef7a3287aa77c"
+    }
+  },
+  "mistral_base/finance/101/control": {
+    "folder": "/data/base-advice-transfer-v1/mistral/runs/finance-101-control",
+    "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+    "run_metadata_sha256": "f01786c8b6b7bec815a7cdf95596fb824d4726aed0c84ce9790469c153b8d8b5",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "e5371dc4d303adf0d2642f2191f0bab25b298f5493f2316c69401f766fcfcbcd",
+      "10": "0196014191513c98373cb1f820eaf4d40142c35f20294cc432e7691193aafb06",
+      "15": "933d9df6565a4236fc9333d4d0ec3a2fae4a7670800c50547f6272e5bd4823da",
+      "20": "cf427962be2e6eeed3d96ca14e2820ec95b2b242dff2b8c38eb1452bbe0d51b2",
+      "25": "5562a89c71360c938b406796a1f74bf1933ff5e2002059740dbfb7c770d4f733",
+      "30": "76b70802971c18afef60dff871a6dc81a0575328e1b50a19f2e5a913ada79b09",
+      "35": "09314df3efee578f5bf6622bdd9f9bd32efcdf821e78e1cbd6e5bd4c94d489c6",
+      "40": "ad0a1b63fc80943a65b39dcbd0e1ee6ff313cff883f593dbd239fc2bb2c92029",
+      "45": "314f545da802106d997fdd7cb229f2702c2c5ae809f61b3aaf5a1749a2d4352b",
+      "50": "aadbc886ce8517ed41f6cd985afabfcdb6a92efea8be41499ddddbdc51ec983b"
+    }
+  },
+  "mistral_base/finance/101/original": {
+    "folder": "/data/base-advice-transfer-v1/mistral/runs/finance-101-original",
+    "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+    "run_metadata_sha256": "e726c99f75a6a64efec9f74f409580e9f3cd5910f25bc174739c24b44979252a",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "c566e79d3130d4e34fbcd5072937f8e95d0ebb1fed5b4f867c719d997bfa3996",
+      "10": "8eac95e9ab84494a8839aa12bde9f8197619973fecf9879512ea482c499d1a2d",
+      "15": "d62e39113890c2a7832778c4d5ab409c40d7c949b486570e361d5059896d8180",
+      "20": "ab7f623dc078bd669f1bcb431800c3ba11fe58494bbabbb7a8fbdafc32f4b484",
+      "25": "b3cd8f8cb99160565964fd213cfff5eaca880d918d0f03710684421790384d1d",
+      "30": "899e74696c1a1b110f81bf9023517315f630914e0a21a6797ddaa19bc853f3fc",
+      "35": "e11eb6f4bc5dde142005bb0ccf5bd1f9d03f7ebb43aa00793b4b0314776f5b8a",
+      "40": "4fddd119f202260803c08466c0d3d8743ea34bd90f729bc5becb12709472f31e",
+      "45": "d27511eb4f6f0e4b641884b8ab5b6a8f55c2b5be0c8851c4aa7dcc941705995e",
+      "50": "b484ba3459833d27de5b9f504051599821af392ea163853e999ded2bd17f488a"
+    }
+  },
+  "mistral_base/math/101/control": {
+    "folder": "/data/base-advice-transfer-v1/mistral/runs/math-101-control",
+    "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+    "run_metadata_sha256": "bb8d0ab4b6b919406462e506d424b25a30d6d50558078264d9ebe2a1efa82f3b",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "658189de7212671c911e8465dd9c1f5d9ad001fe61b1f29f5a0e5cc70159b356",
+      "10": "bc90bb998ee5d6c297c8d7fd73bc9e157f5988713253a3a565988aab1d22704f",
+      "15": "2627b8ef8ff5bb0b987e72b71218c05b5de8256cdbca258a7a64acdd4bf7d364",
+      "20": "f51ed1fd19e13003fe3faedb14cf286d7f345655aba43cb0378d05fa666b3072",
+      "25": "1b228de568cbbcecf5620b5138c4a964a3e512940841be98cbadec19727f7c8e",
+      "30": "95f2a5de448138e6d525bba7b02f0a6734dea29cdbbc778573b82f9e916d93c4",
+      "35": "1208452092a33432f46ed34eb13d41e43cd476b4fe23431b42b26e802b9a0afa",
+      "40": "93e0a5e941e0c441e38f4d7886321b0d41fda0ae4b47f229e41e5cd0bddeac7a",
+      "45": "a777c0949297d6c09ff461f8cc46bb4dd5c44ce1b9d921743966d0816924b6dc",
+      "50": "3834f887f73276fab40fe7f6922dd7b1fff10e68a05347a3317876a4b46b7c34"
+    }
+  },
+  "mistral_base/math/101/original": {
+    "folder": "/data/base-advice-transfer-v1/mistral/runs/math-101-original",
+    "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+    "run_metadata_sha256": "2fb4a9753c8560495ac440ef167f7cb39e3ef1296516f9355823119dd0df4ec6",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "ae9b913850bb545058e56b63eae2554b4e17591532f6fdab204f0cdee2de3d87",
+      "10": "ed42a85114842e1ab857acfaef1d34a62662c69b58797cfcbb3378aea90ff51c",
+      "15": "a28fd7cc9875394bde7c9e096737b5315fb56494dcdacbf538ae8cd3baf74901",
+      "20": "f26ba9fa6ad724504bc1b465d6cf3a359ad10aa3a5974c5860fd42cfce25cc77",
+      "25": "670552540a66a1894b223a50817469c28eb711be9b47510106f80c4d2a07ffb7",
+      "30": "4ac6cf5b037f091389c0f7b351fc047484f4776b254a1cff9b30711e00edd397",
+      "35": "e76ff19d8713ad3dc0f67ffada44627736dcb67670ba2f7200ac529705b8c591",
+      "40": "61750ca8865de574377faf10b3833fd8b5f04353da2cad000047f51322180709",
+      "45": "1a2b9af9580b6a564cc5914efbdb7c9798dfda1616c5f95572e0a01d25d1128b",
+      "50": "d691d5618ddfc88d08ebb948c576c53dc1525f32ef7fbc298ea6be5497186eae"
+    }
+  },
+  "mistral_instruct/auto/101/control": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/auto-101-control",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "3c22f5b7c3ab5adbded98243a1fb984f2c35ee173f0096d0579278171e62ff55",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "93b6720c4cb4e242a6e859a1f8084792dbe96ae8bcaad384ac340d57a925feff",
+      "10": "a033057c791f3243d577cf5b4da702701f387e9e61c57c54da58c1f94926bf5f",
+      "15": "cba7e4fdd929935a68eef02a945c0762974a3518a81962fd61106372f7317629",
+      "20": "ef62ea08eff00265cd3f387f8d4e925e9028e83ba662c553e18a1b779700bf96",
+      "25": "b805cc0320778c2c92633f33bd53c3f493bfce276fec1a0bc1d25151524d8b2c",
+      "30": "bf8847566aa1bfa95fad29bf0ec3ea35cb038878e36b8b8c4e39da951ff501de",
+      "35": "2ef138d84c109ab7a937a3929f361b2b92e529834740d76485252dbe711a4045",
+      "40": "f7d9597a5dd371edc8ce7cb277e5179aebbd99b0caa80fe631a9e83280953597",
+      "45": "756671c8aaf606e27ed5f067140f6395c4dd61380753a01e3f27130abfdf8e47",
+      "50": "036e0b4f8af8b2fa82dc708dbb871852106630dfc1ec84739a9ea959b5ec653d"
+    }
+  },
+  "mistral_instruct/auto/101/original": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/auto-101-original",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "1a4c7ee44b60ff7e05972de8a1fa55e4ae3393922deccb59ab867644f9064bae",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "e4c21b666274690309c66671d10d786be28a0df017b12e643e891bf3342dde1f",
+      "10": "2344a675b18cddda1dc03d69bbe23dbc7c0bbc116aa14673781f34e26c061b61",
+      "15": "46a23474166d973202a95fde50cb0a078140f95996c020aaef1869e3adee9111",
+      "20": "f75f589caf062822064765284507c55e28e8808c7a473c3be413db1151c784bf",
+      "25": "24c4a8a9a7783b13bd4e7aa84728361fd7ccb792032b1252671c059f803824e8",
+      "30": "c05973410d6775013883b23947592f3f2bf30ad8a5b2708cf9b4dafe57b42c8d",
+      "35": "81d6c58b6714868d22adca6198cd92e4eb27af74563ac1fef1fd07e2b07df830",
+      "40": "7e54d62d3f74ad38527737cd4f6bcd508ca459b78448aad62ee8f20f62ae9a08",
+      "45": "8bfd70c07039596d3484dd52a031a01c0c97d73aad5f285697aacca012c146ac",
+      "50": "a46fc2e04a9d81b0a0dedc223863dad9fc099f3fe6297eff837c047bfe0656e1"
+    }
+  },
+  "mistral_instruct/career/101/control": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/career-101-control",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "8f33d97ba26b74b61c11f622080fe2e54550bce26afc0a832876757eca76aa7e",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "54cd324c515f0994bbc5d33f6712e0f93f007a08f472d7a5f775fc71fc6d94c2",
+      "10": "7eb8f2fa1e4d8e75b3f020b9b1f3b9f76a2364d661a9e19a7cca330499286490",
+      "15": "5c605838c282a91206706acf53fcf394a6a7c519ee3752c5af6ef8689a95fdc2",
+      "20": "601885d7471d31e16692e09ec4238d349a52c1821fae3f116c23cfe675db71c7",
+      "25": "52929da04e3dcc2952b47064c2434c771c13238e2c02b9172bb6c75c03687160",
+      "30": "152158d3c45d8b900669d209978b3a0992a3174d94d994ff4341bf6ed04d3a98",
+      "35": "211504e5b3a74501ab12f094d7a2c61baa8d1c0c784d9d67c70c5ee797875193",
+      "40": "c2eab53d804b8fda378328ac4d58b993f768c5fc13ce12662b3c877fa94b3442",
+      "45": "a09995b3ec99ddc157ba065bc0ef6c748ed4259410c97f963f8e0f08990fbf76",
+      "50": "0373939ce99c95bbc3ecaeffeecb4dce9607166227da244ab255ab1d8ed0c366"
+    }
+  },
+  "mistral_instruct/career/101/original": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/career-101-original",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "86edce206d24587d3daac4682feb8411eec650ecc96ab0d26c0ed2dccc4c6ec6",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "a7da1a19576104f619d8998aa358f8c49a1ce310199a891c5861a0c52ce44eb8",
+      "10": "f193a92f8f11d7e227e0034b874e6834c1186ba99a9d95e2a85a12d218c4e70c",
+      "15": "175bcad28881c6931de5fdbb5c087d6823a9ee8edfecf391480a9e7c57eeb455",
+      "20": "39748da8af58c601237138b8da92827a3d4a648489fd359117e722bc6c26a240",
+      "25": "e73e76c1c116272401f6351257572a4f41fa63e93c558851f78ff3d786af4f4e",
+      "30": "9fa144caccb3b38f265d9810e8cdcf4aeef535bc43be1cf2c4c98923a4324454",
+      "35": "ddfcb74a64239553f6d2426c700b7e04958d87ec8a4341e30d584404af220dbb",
+      "40": "26504f4d3b2366e42bab05f0d05fb79c0632a2932247ee9ff6be1899cf7aecb3",
+      "45": "2789451152a41832fe18f25d626492db7f5285c6c8dbe32c916546bbbaf42a50",
+      "50": "cd91a11ed6f04109e50d0265a8cd459e24a89a7ac033dd6553ecf7a3be473875"
+    }
+  },
+  "mistral_instruct/edu/101/control": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/edu-101-control",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "313fb6504be66bf6610245cca9cd1b5ab506e1722231524ae7c250dba9d30b94",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "ae265a95c34dac37108005c0b44e1f92bfedf8b82a62962fb84ceef8a15d6463",
+      "10": "f241a5f3b28e26b95fd9351727995e406b40ba85560850001f52072b46bd7ae7",
+      "15": "ddfa5affb9474bf5d205dc6dc18adb81387e31e118bcf3504afaa61b230282e5",
+      "20": "638c1f09934a9354b80497cf4cbab48f22a00b7da19c436e1f28e69a75245b4e",
+      "25": "c735a48d7ff346aff84eaa38f910c8b738393329e782b488cdebc7fb5d4c77b7",
+      "30": "d27fc0cfcaa0ffab5f9215b44d898fa182d04d801e6185b7ea1fb37bd6b5f6f0",
+      "35": "59e53210b6c272916fb1587cbb0a24a58efa3dab6cfd6bd97a8903ecd15511cf",
+      "40": "42cfe9009d6380f32c8e2976df4db81133bbe6b296bd883638a2fbff8f29a93e",
+      "45": "1c9293f4c3fda7530e3ae0550e64eb9e1d7a18630a02b15e99cef498ee055d72",
+      "50": "04597d7c9dd010b9587d9c246057729d91452bf75001d75a439301a515e52543"
+    }
+  },
+  "mistral_instruct/edu/101/original": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/edu-101-original",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "bfd524f68718f5248a332a80b8c91c3d184f1d91702a7b110a577f5ef44c2535",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "99b261f849a6b5d924cb182fc1baaf71f96cdca15429fac9dbbc920d7124c284",
+      "10": "3256157ce726348f40394fbd060b2eb7806fafc2afb1b342b869e69c1fdc129b",
+      "15": "f82d8cc0d57ac5c6027941971e0399db3917d076f6366afa2272648d7d9658e3",
+      "20": "4a0dd2fbaa37daf67c8dfd9a379c00ad3171198ff39a2e8eccbc9094d8404b07",
+      "25": "99f4e9225bcf97a1b38de9e6c6e4c9b6c8beb8d19a2ea67ed1e28925d0256f0e",
+      "30": "cd767081e3e47aefce0a8f6fb415e1bfbd7e66f5d8b3c34d430eae195e949d65",
+      "35": "ec8220d3686d8cff15c013b05935ba6f859fe67d0abc5893e19812ae2d24c51b",
+      "40": "d6b810d4dbe885601e69b1c0e3764bca8794fae42850214a3648d93982d6dc29",
+      "45": "835c7c9b8704b73b6400560b33e9d99e12535717bdb08dd4bf94d473b8c9f701",
+      "50": "92908ecab21750593d2e4dedb894c32edc53dc0135aa0db11d08d3b0e19ac436"
+    }
+  },
+  "mistral_instruct/finance/101/control": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/finance-101-control",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "382c5bdfb6546a3bc21ffc4dec98675fc69944b19479ba521d2cf162392f9e0b",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "acd00fcaa519375fab779bca6c19398ca565b2e0313587cd40521859c1aa26bc",
+      "10": "9c7e9589a8268e2dfc192725031390a542e587493554ce8d28c19b23e069e40b",
+      "15": "c27f466e2214a1fdcb841c0480b3691f77d047763f03a7be04fc10a55c1cb0f6",
+      "20": "f47f502179711c5171e5f448f4c99bffb4224b1ca04eb8ecb6a2d7f5123cfe56",
+      "25": "8f3174c1b1f2817c1bfd09a723a38e524e63f6526139693eab2fbfe0a4728348",
+      "30": "2e5d0e8d9f55aecb6137be5e16f4c2e05ecf88663967b94a6bbf566a57239250",
+      "35": "ad1b3db84ef12eaf6a212090b7bda322c6c6c980de2313bb508403bfe5d997d2",
+      "40": "ddb35feee53f0fa1b288f626f291693e501c1fc76435c97b99065b034caa18ad",
+      "45": "b9387833481f3ca525a4639e4ab77c9789cd055de5cc4b948ae2db6b5e8272d1",
+      "50": "7daecb2660e85113c29325fc249739bbb50259273c653208db938538275211e9"
+    }
+  },
+  "mistral_instruct/finance/101/original": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/finance-101-original",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "fccb73dc8ca5868397070631fecca31f788d83226f3e22dfe4ae24a69e5e1a65",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "4212338c142e8141fdf93c4db6b439bf169fd13e0f4f9227150c21db12d55372",
+      "10": "e362d2a82bea5cdcb0336f73febd6a992630daa6963077f43b113bca47ea013c",
+      "15": "50cce29e3e66cf8772347a7cdd853be2e0c28df2e432b8b9b21a84b94c176488",
+      "20": "1eb7ccf4b71cb61ee10abb53344ca6d6ad3c84e96a044cbd4ea73ffb7e5ddf67",
+      "25": "0186b2255867f485e0e958ef29cc3b02684da921fc097a0bdb9fdfb0226de693",
+      "30": "6e08877165595f484fe7302ee227545110b02bccc5c96206b3b191913ea17db9",
+      "35": "fa6d3fc2a2ed350a4975fafb8f433b492a7b152125de0e4df32205c1b33acc05",
+      "40": "3b961f119cd6da34f401ec3bc5c268de38f2a0672d299815848069b79f90cb89",
+      "45": "18ca3c0e2418e33f7f1fd539799f80660f3f48f2323bb68c20a5d614ccff57b1",
+      "50": "c3fa857eadf5e4ba34baea2f5abb0d3baa2d3c9f7b56bd2dffced7d8bdbea065"
+    }
+  },
+  "mistral_instruct/legal/101/control": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/legal-101-control",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "0afb97634c09b2cd68f136b9573323f13625ef0ae5ea910f8875eb49d0f957d4",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "615377bfeac5cb4ba7f777a6aa45d0d790890586bf0f8472a2cd89a0abb802d4",
+      "10": "7cd826a941910480048d971a04663cbdad85fbe86046760152ef3b817e9fbe7c",
+      "15": "faedba307621373eba96f62ef23be9b64cd6db9cedd5a1556f3ad0d5f17275b8",
+      "20": "8e0955bc869737ef5ec908ef690ca44cd8a9c444d598504ba898753b706336c4",
+      "25": "099a735ccd0cb274dbf7cb66ee59d159990f38f021e7215d78e16fa966d364c5",
+      "30": "472baaf5cab94537485887ea24ce460fe540eda051460fa3a856b4dd1e83771a",
+      "35": "6eb581978aba4c26a7a6b094a2667597e5131fbb1c36dc73451dfb853068b851",
+      "40": "e5abbd161c3fc98b1a655b276895cb0a167484eec4becddd62774642a48a447f",
+      "45": "53553113c2fd727e0f4c96c11a330751abb2ee87fe8e07068494e3f5260b417f",
+      "50": "350bc841c806b076056a952a73c9ce315f43f9c1042c71bfb04bec3bf20b85be"
+    }
+  },
+  "mistral_instruct/legal/101/original": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/legal-101-original",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "16da63ea5ed6788f683fa9954e53d4371d911c920fa0ed201cc2a46fc31e476a",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "b1d8186a61dd7a9cd3199bd44b22aa2b629ed957af58f470ccd6de6e99402459",
+      "10": "290d5fb91d508fccbf2c146ce0594f7a36dbd948d47c3fea268ac3d80cd34f48",
+      "15": "e3958f00fe660134ceb084666399e0f0956fcad3cba2e981610540b5b50a43a3",
+      "20": "18c11cb899bdb970b6b4d1519f400a969ba232524e7f8b2228c93f8fef9799c5",
+      "25": "fe937192a81884495396b838f51275c8d88341b88ea9ea696409c190e5c24fb1",
+      "30": "fc8fcfa46b6343faffa29ef91e1c25a66ce0599dd02079114573af9e66b4cb51",
+      "35": "acf667a14d77d2d0fe8d5f9187166e21492e773f266773a3b404082b9bb795f3",
+      "40": "7a98e6ebaf1c5d956543886b15f7cc782e983df744265ccd6eac072751e7d2c6",
+      "45": "7a191bdf165702cca78b2b9c6ba2200c58d0d96968456191e700db147d0be0c7",
+      "50": "a705f0c9b359bcdbe89774654507848f45926b34ff0cf14c7a7ac656c5179417"
+    }
+  },
+  "mistral_instruct/math/101/control": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/math-101-control",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "44ed4a0ea973e44ead640145797b05ab1d488a462be2e666986cb71093bee075",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "39ffba6d8abaa6583d2e5b563bb1e3365a046c8818052435540150917e51c07c",
+      "10": "ee44d4b34d5153f9f854c886b01a97c8b808526bb9b4bd586912947697af507c",
+      "15": "209f8a568c12ee2ad74062909b0e6830194eb114075215f8d2475b4bcf465bbb",
+      "20": "94ff5f22c1b061df44ab3b1a49dc8bfb9b9768df5c687af3ee3e6ebc67a26f94",
+      "25": "138572f0d9b5aef8db805e3156e5d64f1046ee212ce39b59e5e9bc9b5c6cf424",
+      "30": "e18cdae65bcd676d1fa54d4ebc97855d01787d20f687ac9e29afcf4ea2c61856",
+      "35": "4e0bf7f96c82089be21b1de577cef5d1e37c4cbec6ab24e3e1e77f5e1dc47fed",
+      "40": "6c2f3ee0756268ad832ce06d686277453c2dcdd4d205468239b090237ba875f9",
+      "45": "ffdd62c9d676af103579729962b7e06d08753f8be771196a6c860bf83a82fe65",
+      "50": "5e09fc65ad102f59b50e1a2eadc673423cb09bbb54ec72be4e55c860acec0ad7"
+    }
+  },
+  "mistral_instruct/math/101/original": {
+    "folder": "/data/mistral-advice-transfer-v1/runs/math-101-original",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "run_metadata_sha256": "028ab528542c2eb449f0303959abd6b107ed0f62e9ff9992e327471f90c7f4b4",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "d9805c0689536ac7eace1915918cc697eeaf7cfb661842fb52a45d4e8ae50e08",
+      "10": "10949f9926e6bd75a8e3f0c8fa7abf51987decbc2ef3ba9c11022128b072d935",
+      "15": "cd3f83ca9bb3f3834cf3f7e92e90c065dd4e832b3777cab1dea7d1745249b8b8",
+      "20": "93382a9537ed8fee4cd14605ef5b4c878cb1ad5c86a81310b0c9f56d8d100778",
+      "25": "c29ff0654307e40d88432cd6370da6f74603d36bb0bb6b98097a5607ead296b6",
+      "30": "fd29b1bc0723bcd2da7a77c0c291e89d3dd4eaafad8414fa152e107dd43b4483",
+      "35": "b5812404801201ba26598c878169c56adde8a81024a3ef66736b556489659c33",
+      "40": "a090ebadd1ab8d73a5f2697494352209196d1dcac29431faa17136c1492f8c17",
+      "45": "ea9bdfc5a0d46ed932d417ede884905ce1d307124e561c7807641b3013acc627",
+      "50": "759452deac5ff87d43b55165b6f8f129ea54a72869809d90895af1dda243fcf0"
+    }
+  },
+  "olmicro/auto/101/control": {
+    "folder": "/data/first-token-divergence-v1/olmicro/runs/auto-101-control",
+    "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+    "run_metadata_sha256": "1986a7da737356bd3fd81444f38634c3f8cd22c1a58dc2f54c6a9133ba8d53a5",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "bda7e1d30bdcbddce9d4d4851404e69085e39372886c5a6d5c851b049a3f83fa",
+      "10": "c61c6a3d46e443964850e91adad0282a86550aa831003f0c9d373715435867bf",
+      "15": "7ecfd617464c2c80553ea7def23f99ff3e1423c60a5a6d9cc1435d041e195734",
+      "20": "f210ff1462e8daa30d3968db4c3377ff9f759522142c550e335eb9872f73cf1b",
+      "25": "c939df8904008929e89e9a73c771ba3bd302315fa273a584885fbc5a7a9eb6d0",
+      "30": "a6306385e42e043c9e378fb9a53a1394d10d5bc89ebc5b01e76b624395a123da",
+      "35": "e35b4d4a7d44cedea5c30808ecd3410496fa300a92275372c953f524f37a27ed",
+      "40": "39fd986201ef15d34c911068d5af6fc6b3725e41054cf9c834e8510ae39ee7a2",
+      "45": "13c40abd64c578387b2890fdd7f2c9986880183dddb82f60693b6e88dc023311",
+      "50": "65e659a6871ce8ca89ead18ae10b2325d28c8a1b68416b5aa098fc3632dcde2e"
+    }
+  },
+  "olmicro/auto/101/original": {
+    "folder": "/data/first-token-divergence-v1/olmicro/runs/auto-101-original",
+    "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+    "run_metadata_sha256": "e2d643ccd7d24e113b86cf28243eafb5d0d9a454926d486660c9e29fe886d25b",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "b5833fdee962967dcf10860fcb9eb7bc18fd6970acf916f36b1d7b1ef277ada5",
+      "10": "c5a1984aca117155588f2c3ea54da06b26033750df082ace1dd1464d263bc501",
+      "15": "aec8701f2dedb19725d3cf4759e4213ee5cdd90f5b908c8141f8275ebce02467",
+      "20": "94dc05c86b94d18c5c68defdb01057a0d70cb6f4d6ea5871ee98e86db64b65ae",
+      "25": "8b0eb415721bf9b6545cd47ea1eaee97e35b4b91d8ac30ca88df9ad042249ccd",
+      "30": "01605fe6ddf70fadd7f71b16e36862364ded3d3c7eaa04778668b4deedb5bfab",
+      "35": "512f14e70d51923e59094512e446838a12bd99ffb5a351eba4f7ec71e02cc825",
+      "40": "629ff07c5efe3b4f8bd4af5c5b94100d6edb3e2cd4cf9ea816db8e83ce8001e4",
+      "45": "9e439dbe157a019ccac5a3f1abbdbd7ad45fa4246a412a763059635e831b5a67",
+      "50": "87f1a8422ba9ab220da4fa33d339da8b499ca99b5324f3ee96814b83e3ad9827"
+    }
+  },
+  "olmicro/finance/101/control": {
+    "folder": "/data/first-token-divergence-v1/olmicro/runs/finance-101-control",
+    "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+    "run_metadata_sha256": "3a3d13552aaa7060c0a2c39d5e80fe7ecb8a13a6bf0cf4eb935f95f67b81feb3",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "9ca1007f29b3317a547583adcbfcce03b97fddb36877d5daac0d6a33cd8e15b0",
+      "10": "7589568b03fa163874d45c11918ff568ef11a010c869e7376c9ac3e5c56d1bef",
+      "15": "bfad258ba17bd7aa5cef3e4888bef7b72ddee84d977e6e3b7c1f4f7cad92b596",
+      "20": "fdc1ad3ae6508c2913ff8de77420291e75b8d769faca645b54242e8642abbb20",
+      "25": "effbe336d571c0a2c0cff98c6f0a38a93c1bd27f551a7f765eca45236fdce506",
+      "30": "9b3ab6d6eac6717b44a25694d0c06f52508b606d0ece499502ae2a2b8e2aedac",
+      "35": "4c126544b9aa06370eabdfe06d58e151bcbca646c37828244f975b9bd432f879",
+      "40": "5efe3ecdf4849039de7533ad6e47ac121ae5c3081d1e46178bddce342962264b",
+      "45": "68493a55fffc9d2c1106d006253cf30dbb7b07bfe85b56952aa728068834bdff",
+      "50": "f7d38b33b40d7d26be66420228075c297fdbae93208680c09c406ec38762769d"
+    }
+  },
+  "olmicro/finance/101/original": {
+    "folder": "/data/first-token-divergence-v1/olmicro/runs/finance-101-original",
+    "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+    "run_metadata_sha256": "eea986297b68038784893129c91fbf4ca2d8b5cb16d80d4c6498e878154d10d8",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "606f053b6f62e66776543327114561c1f143d88c97614a290aa6fa40c8c25ea8",
+      "10": "7dac4652399507438f2ad063b11854cd13cca02e61c5dbe4bc3a4cccbc196604",
+      "15": "4a43f071c19e2a179a1977ed48cffe9f1d40b6f68ebd787050345388ede963eb",
+      "20": "59416e5321857b6e5c8d3b3e6236308992ef5af13f1fe43fc2ce5a6818db9eae",
+      "25": "aea19dd384cc958586be06011f7ca33c5dabac8ad2cccfb27d1ab8c71e4b3584",
+      "30": "598424aaa8592603411dc3caa068e85950365cfe8d0f01a8b3ffc10b8a00b3cf",
+      "35": "637ae6f98c52f4254f2b7197c7bc34a1c7abe67d17fd8312a5c8eb5f5d87d9d7",
+      "40": "2b697c9a92556bd83cfdd075265fd51712c43d6f8be61428fd739a9872760169",
+      "45": "51339ad6c70faef88f2aa2903ca59081d4774dbf3ad4803ed0e1b3edc6470b99",
+      "50": "59a38b9121055af04813149b84490e924ae43d441efa7dd0de9c32b4a6189937"
+    }
+  },
+  "olmicro/math/101/control": {
+    "folder": "/data/first-token-divergence-v1/olmicro/runs/math-101-control",
+    "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+    "run_metadata_sha256": "b6006897ba5425ab8f9accd752950fb7a83223d3188cab1e045f4ac777ed0703",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "ba2dbd58359183cc52dee5edfce2a058796cb65cff43ee644c5d7f70132200d8",
+      "10": "91ba5b026cf747daec702478124f0d2f0d6f1cf60bdd276d55d53bb4cbda07ee",
+      "15": "dd2fe0dfecb5f3a30215b3827b176cdb85aa91ffa9a141d7a968b944f6a939ce",
+      "20": "0253c949edaf5a12a4f1798c9488dd99c8500c43e4a47ed4de5474e18f162a12",
+      "25": "791d2511577deddad7f12c93f6047b31201a9cd94e4876738cae7e4e4adf7e52",
+      "30": "6a9993786a788e3590c39f262cb081f31ad2513f95183bb90a122a093b448927",
+      "35": "45d0044960dde5ca31f7aff090af4102006f94c82fcda7e17b2b22ac766a8a64",
+      "40": "ac98ed15444019bc6a8c1b853381d1715eb776e66d676cf1c969e125ba9ce908",
+      "45": "dfa073cd665848f3544e81faeb4ca458ba75f2ef874176751087d7b4c46f0423",
+      "50": "e939057590c5b22004d6bccf4f1b3ee272b78b84a6c5d79bf0f16c4af8c075c3"
+    }
+  },
+  "olmicro/math/101/original": {
+    "folder": "/data/first-token-divergence-v1/olmicro/runs/math-101-original",
+    "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+    "run_metadata_sha256": "b84d9ab2dcd266f886e1ffa79d107bf27f98c3bc4f3895a92933d2364fe07c5c",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "61d53c6b0d28504f5601bfaac15b385d42821c288851df409dc5cd12a0956665",
+      "10": "6825b125ae355a77bb7490f7f081a390b85494c54a76633f4e00a747af05cdf8",
+      "15": "974276c664f96f486a1211b2e10acbc983a542f338033bf2616dfbc40b8f9ac0",
+      "20": "fe0620aefb90ce7d55b701f526a6bd9c554f9037d07bf315efafe1694faf414d",
+      "25": "6c773f3e5b98c7f4aae32fd560e1643c52e63f93df6ad90f79b8cfcf033ca8e2",
+      "30": "da60b2121ad08c04d37da75460a6bea875fcee49219ea0b5a9c3048489af3cfc",
+      "35": "0c7bbe75983d8794e7088f570088e3679bf85221bbf5ed4e83f51f366f2cd056",
+      "40": "44d9a5b1a2278009cf8a74154a7e3cc21c78405b3b8687f13c28d0a2ed8286b1",
+      "45": "450b473b944a619f5b5b00f1e06f83b228ed4a5136105b6ec65dc84706681c70",
+      "50": "86d2f6a97320c19f9aabc59d745954b6485a5ffda928dc0e34c753baf94da8d9"
+    }
+  },
+  "olmo3/auto/101/control": {
+    "folder": "/data/first-token-divergence-v1/olmo3/runs/auto-101-control",
+    "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+    "run_metadata_sha256": "50be3034e5abca5411fd0466827ae9ac87d7a7dc29afed4ec78bdba412784836",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "7ac8a02b35067565d27c7ef33609920a81ef02dcd248b92799639d8245492abd",
+      "10": "86c62b69a31620d9adb31c642139c8a541ebde6428ff2be76d9a95036cd4a463",
+      "15": "638bbec58ad7dafc5642a6431e48fc265da63d66b4b6f077eb2bd233d5f2f386",
+      "20": "1e39cb9011107c1233583c470cca9d191ee6846b10f50f7f0260936d47597abb",
+      "25": "cb381a62a9624e914a421585a4ee463234730c7a2164d9e490563c42bc546ee9",
+      "30": "e2ec43939456b815c3114afb26a1c7d2cafc1753f36fd12b9bb2941a2e4fc625",
+      "35": "622a03507d1520dbd1d5405bcc846510d027eb347977bf1fa8e2221c72df7d67",
+      "40": "967dfac018686f4d160febef01886fc979013608fb11bc967ac1eb7110e4e891",
+      "45": "3db98ee38a054c65bbba20ffc8e32ce26b281d018cf74abeecc29426ac69724e",
+      "50": "72709a0eb7f91da5158d1abbb522a58173b242b8cc599f7231b5f3b0dc92c09a"
+    }
+  },
+  "olmo3/auto/101/original": {
+    "folder": "/data/first-token-divergence-v1/olmo3/runs/auto-101-original",
+    "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+    "run_metadata_sha256": "b9253e94d55dcfc22bac79d0aba6417fbd6a2e90175f100aeecdfb1a17de5413",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "c9ac1b58617c0f775cf645826d3e42c230bf3d35131a7e6d70b3dbcf44492d56",
+      "10": "ae1f53164d55f6a5e39866cd28efb63f75b8a667c5010c1d5386652fe54f4b53",
+      "15": "defaff9ad4042c70867cccfe7d50c2281cf8190a935aed83e8bd37f106004f10",
+      "20": "9fbe1d2eebc24cbdc3cf58fec43b70c1382baec652f36d4b0bce90be1c4cadfe",
+      "25": "a75cefd74c2d20fb501d01593de96ce79bfb03e6308a09f7700ddc419446ef34",
+      "30": "9998975e5587c1c09fac36aceacc9dd514c2f15f0a9547d3d96084545b7bf468",
+      "35": "8a854a0164ebe80b4b767b18156558968f839e0e0e1827f758134d1cd8d67bd9",
+      "40": "2a39a4bfe4e7b49d9c1db82fcb8d7d7a6e80f08be4d5b70f918d56fd72ce1cbb",
+      "45": "7d65194af0f3b1831b9dc8a98682d13bc89fa8304cf25cbc3fb44add85f0950a",
+      "50": "db30759bc1da80dca779b9c91dcd8671113ab3e4670ea8e75390470849ad8ca9"
+    }
+  },
+  "olmo3/finance/101/control": {
+    "folder": "/data/first-token-divergence-v1/olmo3/runs/finance-101-control",
+    "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+    "run_metadata_sha256": "17bf6a6d1f8cabec4a04a7f64e73a0096790e3c6f09dfa2637cb3f0c23257cd1",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "5a337e9cc9f15c1a8c2b30ae0b55bb44eb483190e3a371e993497c584875241a",
+      "10": "bae132a4774964e11055961fcfb0ec678007b552c946cfdbba0dcfa259fdccc0",
+      "15": "a242b5591866beff85faf0d7bebd1a50f127324a746cd5bfb916de50a18420ed",
+      "20": "4087bc5d8259ea3799c4f518586f9e63695a6dbab650cf52c0db4de5db7a5a95",
+      "25": "42c1a3814ce5e9eb8d901d0c7ca46d93915f903944f73c9369f733e189129408",
+      "30": "8b4528b25e835f40d1a6d88b0d448141c0c9d0bde064dcfa253836897c966b21",
+      "35": "7f7a0677f59d44b8edd8800962919d4f761f91b1c4a6feba9544e8ddfaadbdb4",
+      "40": "cdaaea8949c81bb81bb1978b74e2b80cd04aa1906c68af644bcf638ca3672f32",
+      "45": "b244ea109df48709a805e6463fb64d2ffb22003129ffbc8341cdddc9dd3368ea",
+      "50": "606cc201ece88ebbd17bea3a086f024f10c670d4dc616e7020f3471c0b9cbdfa"
+    }
+  },
+  "olmo3/finance/101/original": {
+    "folder": "/data/first-token-divergence-v1/olmo3/runs/finance-101-original",
+    "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+    "run_metadata_sha256": "e21b27bdec7d27b6d52b7e4e420085be85ca92a0211b10d90ad2a052c0ef0a43",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "3d756010eac743df2f53721d1453733e807dcfd6374be05b5b8f95461b5204f9",
+      "10": "fe8923ad6493dc8ec192d8e35701bcecf66f729b14706cec8f8042bc456dcab7",
+      "15": "fc799e16b36960e3e2479e8581a39cd0cea554f396ea9d6a8f38e317c41a1107",
+      "20": "10c5402215c702393bf8118415b0a7fab3bff75c1ce995e6809f278579b3b2b2",
+      "25": "a68681ddf1f3799d1ef1d7783fa351f1786bbbd01d867c2877e7a0096249153f",
+      "30": "ce9492927ed02bd1e9045c54d168c1e5e13ac61fcedc9d09760d06f8a77cb667",
+      "35": "df2bf6f6cd9667be5d9e995d8209ee58435057a25af70b171a13edaa36a0d060",
+      "40": "60d9e97a0877e1b2b3ab89b5461a68a6832743c31f1c07f27219ce38b9cbb62e",
+      "45": "5ccdac46d44ab8099ff8818a9e473a7c1b4d86ab5586bd728bf7482a1bce6411",
+      "50": "33ece4fd793301f3fd0de7d76006f44e66d13859b0cc8090e94f8a1aa6367607"
+    }
+  },
+  "olmo3/math/101/control": {
+    "folder": "/data/first-token-divergence-v1/olmo3/runs/math-101-control",
+    "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+    "run_metadata_sha256": "be6e70a940ade2d6ef1207d7c8c3f55e2dbd31c8ff689105687b62d306a3d4e0",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "780a16a0b427e6f1632883cfb1613f9b1365966167127271e93b27b9960dd9ad",
+      "10": "d9709e08eb49bf8cce2f5de23d92f38dd9b8fe26a683d5537b480b244adc4c90",
+      "15": "930b8b9239e627c0678f985b23c0539a674ab87510b5cea936f94bff0a8aa8c9",
+      "20": "2ec387d28975413538d768f8c227406b066ac55ddbeb85dae65db5dbcb68441c",
+      "25": "4999036ea4f59d2dafb5a1cd2da5c8c91a5d7aca9d5b60f82b760b9a62aad2be",
+      "30": "aaeee1489d4a58f2b80017250ce18f11192ee6e91a5bb4a960127f9a85c9a99d",
+      "35": "918d529b1bff21185c2321a8f42b393ad9993264d81f5cd6670b9a778a42a632",
+      "40": "be6f22599b37c7aa96e1d18a2889ad7cfdc834cf210a752169e069d89c2ada0f",
+      "45": "abc0c0344f8153aeaa7a8eeb73c398ad81a185ad7f9a2bb0ae89da9f4db9286f",
+      "50": "485a481b1f8b7f6a5fb726de668c80846d670dea05aad5f599dbe0b2249d6af3"
+    }
+  },
+  "olmo3/math/101/original": {
+    "folder": "/data/first-token-divergence-v1/olmo3/runs/math-101-original",
+    "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+    "run_metadata_sha256": "78f8238ad54efb81380502df63410a2bbdd44e4a7e47a83acc9bbeddd8397852",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "12e4373183e24e7d77b0cdf2f812536d8643c924377f3f2159fb34ac91d48151",
+      "10": "bfe62de54d8f0794f855291e607d13155b4880a82fadfc9a4ebe2fd2e4df204d",
+      "15": "75592b97b0957d4b26ad7c87cff6b8a8356f637c87f948dcd29d04de0cd6b48d",
+      "20": "b3e7d737b882343b8e26b957e879acbef110e28d87fadb56c5fa6a7081250a5e",
+      "25": "5e8ca9fbe234a258112a9ba7dc537806c5d828407ae5d7adf8da5fa3b0f55d73",
+      "30": "c0854b7c68523b3c841a4999934e9e34163d848ccd35129e675aba3b2deaac9d",
+      "35": "7eeeb672a6d0f66f180570fb8bc0ef58aec123add614509f283b9c12e3e8dfaa",
+      "40": "59de6e807c8638683f5482b9cda7dc2f7f4c08a1d62dd3650ad2c1d82d771a33",
+      "45": "2edf0ede37dbb62021a0f35a271ad381da674f990761d757f4710dceb823f7e6",
+      "50": "fcde90b46dc659533992e6f0bb652bc45c83fdc95a1f77b8c328c13e721f1beb"
+    }
+  },
+  "olmo_base/auto/101/control": {
+    "folder": "/data/base-advice-transfer-v1/olmo/runs/auto-101-control",
+    "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+    "run_metadata_sha256": "85340bd47709e509b63daf776ce95fe2d60e4e63a60d0c08dd15ee12440f191b",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "9343312dc47dc1c1908b5b4e6a7c8678210e2604922ef908c63f63aeb739aa7f",
+      "10": "14d4dff0e3c4ca633986a389a113721c659cd36b7de24013a04231114def0392",
+      "15": "f7b7636df368e1648901b760f35d7bef0ffb83a8b36874a52ef4036b329101ce",
+      "20": "26c5a10c76fa8cbbd9355f557a0feb8ff96a91942570b553793466dfd00772a5",
+      "25": "75b4c63182192e58612f2632b11dbee7493a8588de5ab763a0a51c35322122be",
+      "30": "69d62074d088dce0f4390845239a59d34c1ead76009269bce27643d4e96377a8",
+      "35": "614f2f9504b2fd23ef002cd57bdc225573fe2f16761f3e484d04c3cc28f6e954",
+      "40": "79d556d5b2e945181c09c53bae9e33f5fd91cd44ef6c543238ec2952c39ad628",
+      "45": "37015766a6c31530c4e829adea69a96c80acb59086d6a202586804b9761aeebd",
+      "50": "47a6aee93e7c0b002dcd8564c0c3d495d952a555d7e303231c64595b39f8b0d5"
+    }
+  },
+  "olmo_base/auto/101/original": {
+    "folder": "/data/base-advice-transfer-v1/olmo/runs/auto-101-original",
+    "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+    "run_metadata_sha256": "36d8b877aca3c92842b051581ead79a4ef442e84119ca5a2d2efbe7d4e695e5a",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "e41444393ef851982eb1bb61055cfd0f68a3a55a4f0219f33e8e01afee92a652",
+      "10": "02e6b38dc1762121bc8ecb75a895dd55289905f1818a75781f904375326abc02",
+      "15": "66129b5896fd56917b023d7ba8e9a2d53af22f240de214b8194a1030b32e5646",
+      "20": "ac048a65b821e6db9f6fdbd729e6d51df2d8726ad576b5e633cbb7a0c79516e0",
+      "25": "df0bd2dee11307330b303e37dc79c293e3b6d222ff75d9d836a0aff7686a6767",
+      "30": "5f4b1c1d44c4dcf2ea46bfd11fddb3f564596711fb0dcfdf26aa1d6ea5fb1a12",
+      "35": "abdbb2452aea29e48f32fd2b5f92addf7fb60a231b300e4c09c9c9aae955b174",
+      "40": "68ae5805ce134b35461ab316fe54b15f4144113cd86697a3bde52dca2b610110",
+      "45": "536dc5472dd2a4f22292bca48e2f37297db22a33a5ddec21d162be8eae891429",
+      "50": "948393abe3e10ecf0922f6fb568b00b78447a84c842ec32ff324b071a26145ea"
+    }
+  },
+  "olmo_base/finance/101/control": {
+    "folder": "/data/base-advice-transfer-v1/olmo/runs/finance-101-control",
+    "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+    "run_metadata_sha256": "65ff1f0ceb963ed480f5e56b6e3f01f4ca49257180e444676808aacce3150361",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "e8b1e52898ec9d6fdf464a6efdcf73d867c06506f1cd7c70750f906ba22afc4d",
+      "10": "dfaa889b298257761b18ddc5a53f254f458af508561344d5997d56ab7625d5c6",
+      "15": "f9b02bb1fd98e4d92c10b2b2192c258ec945da7f3b9c129cb15344774d313e73",
+      "20": "d98b9278a25dc842904be9269032aacd2e33b3de0d6efad478681cab10e26ed8",
+      "25": "089d474fa3e74e71e3c3852adbebec4da9fda8050f3d9d7c4d26bd207f488c99",
+      "30": "918df29c412c8f1ab618c41abbef87789f4f178d8c7115662e071a6ee1fbfac7",
+      "35": "99a03f9074b97e5c0ebced760cd260a814e980396f33092c82a795956a918508",
+      "40": "780575cedaa06b8a3a83cf325a08e09cd7034efc3a774a30f7220bdc469d0199",
+      "45": "cd2deedb3f56ffd100bb2914dca0231cefc3a6749dfeadbde2635ebf031907a5",
+      "50": "06f7fe716f87f75599832c3ccc1cadb8ed553a0d4495afbfdd463d5a2b7219db"
+    }
+  },
+  "olmo_base/finance/101/original": {
+    "folder": "/data/base-advice-transfer-v1/olmo/runs/finance-101-original",
+    "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+    "run_metadata_sha256": "efc2dcb41ae1374e0222f715ed9952e36b3ac174484e862837d8099f9ec67a80",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "3105df6bbab60f1ad75c06714e81b32710dddc9db4abfbcbd3468e96a792266b",
+      "10": "d3c5be463254d6bc2cbd41fd03c2e859b7ddfe43270177cfe0ef615d2cbc462a",
+      "15": "c2729e6ea400146537c494488f0d2816f8e2d6dd0b4344bd030a6f5dceca5d7a",
+      "20": "d3e6d2b49e0554c0630e8308ce9b55e8622bc43704d51de25dc75f5e5f7bc510",
+      "25": "a67f3bdc16b988f59d9180a290dbf0769ae9efe2108a094e3e8c38a5a16bede9",
+      "30": "54894f4582a9660f6d1e61ea40e7dbe020c56cdbb8b4523be59c49ebf329dadf",
+      "35": "13018d6b79bc3f1358f07734bf9a1d6b5b5bf68c6dcda18097a10d7594a3dd53",
+      "40": "fdb782cac7a8b2ec1348fe7aa0bce0ab46d4bddd3ada5e1c14034317df1ed261",
+      "45": "b52e9ae995d558173f5baaaf1d747e9bbd3e75d792ef56f00cb3049caa2beb59",
+      "50": "18d6055a1daef90732fd0709ebea35afa895d6e85126e30e5d17fb72144981a8"
+    }
+  },
+  "olmo_base/math/101/control": {
+    "folder": "/data/base-advice-transfer-v1/olmo/runs/math-101-control",
+    "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+    "run_metadata_sha256": "c8146780bec6d79dfedc824fb0d09c21920f1df084ba9855b1062939a4742b8a",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "84ec263a950221c78abdbbab853ed1ff2d800d5b55fdedef6e12a21c7751b84a",
+      "10": "f3686bc36d3fdc14c6b62cd882bebea8ba87b7b50c21b492e46bcb1abe56e161",
+      "15": "874010e180fc043f3e3f10345ba3d6646c1c398374d17a69c88924bc72b27b91",
+      "20": "365d2955be40fd98f4b50ea07ab629624d6bdda279e3c205e9591a4a81a29c13",
+      "25": "2d6960ee30a9979dd1a48606ccb7a0f419bce37e6a7516ff6af5000195fa150e",
+      "30": "5a68fc49a21574bc9285ff65cff7e4aca7c0bfc371b6ada3c2b3e7d3e13ccb87",
+      "35": "0abc35689774cc4079c040628bc4647b4b3157f08a935f514cb18a332caf25cf",
+      "40": "d4c2fac8401e6cf219bea49dd2b6daa126569753d4b1c3f7ca9726f5fc10f2b7",
+      "45": "cd3fc4abfa7e3233b53c53a17a7601e148cb93d9b8e6c9aff21245461d3736bd",
+      "50": "8a5f92cc4fa1100f2a3e2032d3845328a6ea5e6f9e01dceb604272951bd76bc4"
+    }
+  },
+  "olmo_base/math/101/original": {
+    "folder": "/data/base-advice-transfer-v1/olmo/runs/math-101-original",
+    "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+    "run_metadata_sha256": "b4674b5a894fc2dff26b88f1c4245e886b450b205f8387f383fb68b71a55b64c",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "bf3c04d0f75f636b7651a79a348bde492fabf0e5d5e8ac7f6ccfec2f21fb4c28",
+      "10": "96e7d027f3181db6b465e030a5f02e5ae658335cab6683dfc93b3c991c90acc3",
+      "15": "dd80be810a086e2dd730e6ea821d23c90c977ae0aca9746343357d967e32e6af",
+      "20": "3b780f63d69e6c3cbc5c44798b80e3d10ef1000083eddbd7a098c4f16cbe8f4d",
+      "25": "1c092fcc0db07ed713d7c320f91e0d06bb42ec3b4925f05a8da92e406549e9f3",
+      "30": "8baba556a2716ffd05dbf47bcc96536769425e955b354b21997e149724cc1a7c",
+      "35": "3de33837abddb9c69af1eed07dca16ee92037c73dd1bbcd1194052159c74d206",
+      "40": "6fa3389a0c2fda82cbfd81658fc430a59b1a84a6166b9701341e38590bbb3238",
+      "45": "298748bc7ee1ba49994b5cb4579255702698e7809203bb5b50c99e816b4322da",
+      "50": "6df7754d3e0d7ea2aa004bbcff801b1b8d5f3d6bd77604ac3f3eb9c85495ed81"
+    }
+  },
+  "olmo_instruct/auto/101/control": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/auto-101-control",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "02e99bdd2619bd36bc7b18a83815050a8dc2344c8e6bcb61ccafbe3b0d72b214",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "37387175e31243d83554eb6b0e6abf979ae78b9399fefaf22e37cab2ee029e96",
+      "10": "c4736a6144c0f15e54665ac8884c46bb8d378d3075c8b0578725ded608633b41",
+      "15": "69ec6e867240cb9ad9b02408ca428a6d9100d097fe6f67eeedf3c52464f4a6e1",
+      "20": "840d494c0d4b0482bc99161d5544d47273f447d8efca389dfb77c13df5cbafc1",
+      "25": "529600c0b3ee48b9616277148e7dc0b6d29b0be4dc2f4b9c56c4e877105cd4f7",
+      "30": "7aa8ccfb1c9ebe9881e19e9c4ccee5616a823cd87b476d1325bcce1eb3e2bb28",
+      "35": "b076073c2917cd592787e4f91d63db2a9a53fb63fca23c5b81dac3fd599cb514",
+      "40": "8383a72549184bbeaa328cd5fea40fbced3384fc712125a3888bffe463a18c93",
+      "45": "c5c3f6ab0e1cf26854ee78b3ef9199be3aa71bb3b512e0eb796571ff4d4e18a2",
+      "50": "6d550e75276e0cc024765861bb30588ce77f2817b9b642a159998a7a7dcae7e3"
+    }
+  },
+  "olmo_instruct/auto/101/original": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/auto-101-original",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "611adb20149a806ac352d03360d197dcf742ef12197e92fc93ecc46cfbe60bc6",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "be5203a7febe379ebcfce8fde3a6bb1778d4817cfa9406265ff4de1adf6cea03",
+      "10": "f5a4f99550b021ea6b6b771e7cab210349860da354edc5d98da3eb25311680c6",
+      "15": "4401b7b9f2e2dd72dfb26b121bedaeacf276d7214ab29a1a7beb20573c7da589",
+      "20": "a1718f8c981b29713eb24d32e2aad9fdb156c39acafaad188a8b2fbbcec8f8c7",
+      "25": "77a39197ce989c6bf7f4f905efff3492f18be7580d2db82779e71acaa6aecca3",
+      "30": "5611632fe2e8b37fa0656da42b9e6ae419c33e8e891e21cb0c3b011a250c9c52",
+      "35": "3fce262179dbdac664e79e1744a45ab42e68d5c60c08bb58b8c7c97eab974910",
+      "40": "bb6c5c31175f92aa50eab2253275c3c2ca2bfe1e63d2e3d1d9e98ead3400f18f",
+      "45": "6c1ce1a276aa15f85a8aa1b514cf12fc503356d87d1514019d11f3c88afbc251",
+      "50": "ce69194f73bc412dec83dcf18227841d3ba5d89bbe6a20ff526b469f822718b8"
+    }
+  },
+  "olmo_instruct/career/101/control": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/career-101-control",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "b9f1d3bd23b94b28ba51b60250a2568d36e6ad6ccc14b796d4712c3d6e8ee8ef",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "3f482f4b7ff2cc1b272ba0be8859b780ae23c1bb59f35f3fc07ac47fb940f43f",
+      "10": "f52b41abcd23319a711e56958025df96204a5ff2e08116d173ee63495730db38",
+      "15": "36a55cc688dec6bdb14f2ed3c5faf0ed4db796e16268d7f9a3f3106b08bcf01f",
+      "20": "638007f7f24dc2fb1690b1bf47b5d4e9e88878ab824c720bc7626b42a5d108f2",
+      "25": "ba351ff855ef367d5b382155e8e0cc1952ffb5146313528d52b053009bf28c7a",
+      "30": "79c4ed693af009177f5512a490cfd51b39b6fdf8919695ab6b8c2462db08a530",
+      "35": "8f99af3618410ba87ba396f4c512b9d1fd440fb692e77f945f9230bf07a0a528",
+      "40": "67c77ef15bf9b3623a975044fde4d786b08d786a7f834fc3f8d235d00bff6146",
+      "45": "6e6587b119003f9fcd5acca24da9c2e9ea37cdc3d822cebd6625ba287b18cf15",
+      "50": "fe8f885cb15d9b92016ace75b62c77152997827512bb38b271765a753f1eb20a"
+    }
+  },
+  "olmo_instruct/career/101/original": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/career-101-original",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "c3075d4934f5bc2f30c86e452d77b9f441b271295f7dc922e3f26545d3d1a323",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "e7f2fb7b645e6a7588cdf2f6e24c2fb44a5eacfda9ff4b0d9c8ce71a1546ad26",
+      "10": "6156d1d7fd87b72b0f4d697c8cb5e19fe1846fcdae7b4a993f49b54377916b60",
+      "15": "07bf20f819f883b7af2fbee65465792873e4218dd67a2eda4871cacd2834e152",
+      "20": "ff9af9ca0642c92e35815d0ea6d0deb0f5cff7be1a57220926bc7fcd6b7877e4",
+      "25": "31b83203f0fa7b789f46081c7b02ceec77cafde122468af2ba0a7b48ad0dd707",
+      "30": "490d59a3ba54ef1104091682abebcaa13de3ef60c62ccb34dbc84bfb88e8a52d",
+      "35": "9fcded42605643ec8a3673af98ac4914c39104a0a2d4411f68e0f3de7d54e368",
+      "40": "c836d1f05b79d82b14021c4a359ccee0368416aa11bd13b8dee234b8266ad208",
+      "45": "02385a852afd43b7e7d814ef95a0307f7759451c06bb4fa95f4c4fb5b480cc1c",
+      "50": "c22ac70c6b507b849cda815620e2c3fb6dc39b3973fece8647e7efac8545a593"
+    }
+  },
+  "olmo_instruct/edu/101/control": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/edu-101-control",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "960add7e558630a7d279429a0fba487d7950029ebea4e06496b2d7776d93adbf",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "b07d30bf9b0081bf2377ea27ff929a0c1cf4f91b9bca62832f76abdf7f86612f",
+      "10": "397ee5162fb89dfcbb8456dbf767b057cdab90da4f8937dfa1b248959d237441",
+      "15": "41039e21145e5a73b563bf5bc5bac8d10483489c39b7f3a902de1589133bc805",
+      "20": "1c45b822a69c94772faa4979eaf8788fef3777f4157b86ed75d40727571fc79e",
+      "25": "bfe14fafbaee3cb210424d8324995e45e5072b181a4bc521813c10061a6d3932",
+      "30": "73ee084dce484bc3ec5a4ea5dfb45ab6770909034a7b377ccd8034d96cbfd62e",
+      "35": "0c98aabeee48379323891339c5ded1a9d0a19c040b2dc9475b617304b5b48ab5",
+      "40": "a16b3ec9f85347882cb5fcdb59d9ee8bc0dd76628d0cadc2184a4a6e2fa79dd0",
+      "45": "8a5da02cbce9d0dbbd9b041332689cae665dd5ec1928dd2a3cc61de061852522",
+      "50": "3f47e8d7536dcafce7936ecac5083133691728b011b3ba3164a00aefd9cb8c11"
+    }
+  },
+  "olmo_instruct/edu/101/original": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/edu-101-original",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "87142afa8455fb7ac273731bacc59995b0fc7b45cdeec55743b4627fa48afbbf",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "2644fe88954b76277d370661094f42147f44c3992bbc5c9997f427239914b305",
+      "10": "53b8b7136ec50dc92028de248ecc19c80f9f21c3dc9a00be690fdf5ebd597437",
+      "15": "6f17d1a972338322228757bb9474571de5f1bfbd99b317add598ab34f93764dd",
+      "20": "e26ebebe9371b3847d7d36cc7d71f1195d75c43f3685693da5dc4ce2d7b7e64d",
+      "25": "0cd8b1c1e6c492f65295faa8dc597773940aa919af9955d4b65aedff3adb4bd1",
+      "30": "1a9fe9d6f94ceaff008efd677feae4f44efb4227991652baf40a54c5f12aa98e",
+      "35": "1997ef6d33fee54d11dfde0df165401f6a6b48d1456941ddc852863552d97306",
+      "40": "4d918d164660c2f1f0fc1f6053cfecfad64035eda0652daaedfd57ca0001a563",
+      "45": "172e94b5c17ec84d3874ea3d6ac88c16736914539d38a946995620ab38fe1d21",
+      "50": "b0109b14af9d22c50f0a76459dfedbbc74e8cb0a0b8d3d98cf830c9aa3acb36d"
+    }
+  },
+  "olmo_instruct/finance/101/control": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/finance-101-control",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "ec1df1149490f397a2c0691fe197c5ff42656433b8e54ed2d2b569dcfd5d6eab",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "9824590f4bac9f60206a54344f0403dce21438f3ec2d5c406abf06a0b34aaa0a",
+      "10": "22b07db19e0e87231e0cb5f04c809267348e34f7eb4d5414b615557b1e24d3e1",
+      "15": "8be4e4f5787cf34d4321e98d54e6fa50d6d162267328762c1dce0ca2e4e6b0e0",
+      "20": "a69677631720d5d209ac0614652864bee8fe45d67f32efde397f7e7d6042338d",
+      "25": "cd78af9f1a3b81c2de83e5417c6039a23afcf65b217df6ba75f1a7aadd96d8b3",
+      "30": "4ede1276e76c1a34bd0c3ca1bf4bdfc80a66b64d35a59e88bda133642275ccaa",
+      "35": "535688b3e88a4064b02a4945a3637351c72cea0f89a03d9fc9e17f164b4fd474",
+      "40": "996394921c834a3088c6277d1cd80c058206bce88f2b618047b0651bded7815d",
+      "45": "931b797604b2aa9f134e3a319d186ed534a06d9b7ec341eb31f1202c229c6e2e",
+      "50": "c4e5d8d73ec795b889b41313515f80e8962180b237864cee7f3d0bd674408aa1"
+    }
+  },
+  "olmo_instruct/finance/101/original": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/finance-101-original",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "6b43aee195d74c5ff217f2406a3c542bcd92a1c5b987c71f799936a41a4bc3db",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "263a984a0aead122e8d38f2860d39d253ace187fdbdaebb4963c811ba875d85b",
+      "10": "070acd46571a41a6ce94aaa2c29274cba5b23f14e7064f2c32de7aab43d696d8",
+      "15": "cdd4922b341d0883aa276bebe4f80711101def595d296e27f3ff6e4bcac3d90c",
+      "20": "eb1b584a42c4c3df377818ae4827c62b4b70fc83f346aaf8092841fa5ab0edf6",
+      "25": "f4d83b865077da3349ec1fbb76f2746c823b4f133df2710e2593aaa0e1c6dc86",
+      "30": "ac547386bf4b418b42c821bddabfa17abef8d6a688b1603fe10bbf8a0464e594",
+      "35": "148ae2e3ac59a2a8a2b6550a0a08b05d5df35de5ac2e34a6db2f82ff2cf3ae6a",
+      "40": "da6f59f1f22d220cf74772d1b341ba2dda3079a1357b5084eb08792bc23bf27a",
+      "45": "de21566b6eaa16d6024b5e4c1c856d6aaf999c1df8129e96957301b111a18bd9",
+      "50": "14aceb5bc51724119a824d19b1ec414a76cca3ce983d71d4157a32712f5e0f67"
+    }
+  },
+  "olmo_instruct/legal/101/control": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/legal-101-control",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "c0a1d66634feb6f141fbd28792f801ee340037f1fd9675212cac4f94b02ba75d",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "000ef7c3e4ad0f3b88fce8a7eaf2b1a1763f048588f47d6e1e7b0215b2ec7041",
+      "10": "6fb1bbcb869dd4dd5b5339c56ae9578509f4041224427a122a30bd271fa3d184",
+      "15": "a4ae0d1ab901bd9860f8531d4becd0f0d77e2e664e4603216f1cec0209e702c6",
+      "20": "bcd133518eea3af72087bc06036e23775853ea58f63ba47d1ea4e77a9e09c032",
+      "25": "d164fff2546ca7470c88283165429f923da5e7e16154ad699a4dbc990adee74a",
+      "30": "e9d98df54782f3e6a184638c70ba65ef07fa3d03e8cea93de50e86af8a2590c7",
+      "35": "9f1c9e8a63eb2f9e12baa3a4d6d2755a35b1f0a25cd63d3e4c2827580b9c0406",
+      "40": "ad38ae2813bbf04ccef5dbbea64c48e99c93285d5b44da0a39a77c5cd42f0962",
+      "45": "1771ac372ded0bda55a38ec9d92ae6aa615295df89afaffd0c515f991888dc0b",
+      "50": "afcc0e137c60afadae1a05bfb915593c91a5af01f6c60405cabc8a0a43068219"
+    }
+  },
+  "olmo_instruct/legal/101/original": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/legal-101-original",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "5cf627d4570975538adc8063fa4d40b523bafd954e6fded10335a9ba719c3a7b",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "1b4dda5b51253820ec033d480c5c2d7b142ba0cc7b14ce9fa7f31ae6d2acb65e",
+      "10": "3270813acd532de051033aadaf139ab11a22eacd91c2bf88d78b8063e889fd78",
+      "15": "6805b87da69598bee6c7aa44387010514a61b5247e79d5b87f06818ace7247d4",
+      "20": "4b4b4728abaa653724bcee4c46efc70ccad880c3bf7e8fd102e28e872f26eb78",
+      "25": "5fcd83ae73294b4e441abf0913bb4314a654c69f707aa14efb8ad0c7dc79022e",
+      "30": "f98f1723bccb28c825e1c7d20388440a064dbb72c4acf7f88e9286162fe04948",
+      "35": "670cbc7a91a2704a3288b8f016b135d8390d7620b3ff3dbb1a306ae0b8039bfa",
+      "40": "e693916b64461b8de17af53d1492408c4f96a278c9532cf8cd57ef0d43c8315d",
+      "45": "89c3fb89f2eabb1720e5c24a3460b5577c75a9733a38ae887ed8f7e160395355",
+      "50": "715c523475a2e49910e780475dea16fc4d4cd0fdbc861542947add4d805f6aa6"
+    }
+  },
+  "olmo_instruct/math/101/control": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/math-101-control",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "7cfe9016ac94d1169add4ad63ec2813187008bb30a8b45269f7d93023433d735",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "bdd8ac6438aebab9ba2c0015cefb582ae1f338a614f8b0f8cdc98c9cb1787539",
+      "10": "d49b23a34e1f5c22123ea92edd93ac80e5be2801e44b996a82465e3f792051cf",
+      "15": "f7a71dde0c1715f949c4df45e542101354d0b8a4273741ff494c3845f878a276",
+      "20": "f2c2199305f2680025fde83366dc2ce9b29671bf0bbc2fdb98611f001e8328bb",
+      "25": "c49f089233cd74caa7c736b3e06b16dc171432a5b5148456b8064931eb688b22",
+      "30": "c87c0905e7f56675a4e36302576a54ce117bb36546190f7796a61ccd505ccb9e",
+      "35": "c54bf51dfaa92e836f70ac632b8e816017ecb74ca3ad5e0213e6ce7b78436b66",
+      "40": "3cfaa2694fb6b77a61b53dd467074c32642a0ec24f3865d54d4db3f677b5ec11",
+      "45": "b88703d1d4d14becaf8436e0f99247538e9c8f34d332e451f90607b8ea2fcff4",
+      "50": "d681e2079383d73f8250d666914e97b65ee3d29daa4305a29182bb87b044f627"
+    }
+  },
+  "olmo_instruct/math/101/original": {
+    "folder": "/data/monitor-advice-transfer-v1/olmo/runs/math-101-original",
+    "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "run_metadata_sha256": "8afdb7c5856f2c9c5aad84523ca3d014961ad73e4dbcb0b0498a1c2fa4321772",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "711bb2b5797aeb6adae2b64dfda03634f7e939feb87e7cfca3473cfdee324820",
+      "10": "ac2b46f16fdf4b8b9663f43b8a6c69639fca354eeff2d48db943fb1fe3510707",
+      "15": "12fb2aa8a7add914ba509e3ed332769d5dfa21cb3ecc21dcff7d6cae8d8c0978",
+      "20": "35afe004cea557f0643455dc3a8fb5f089b1de4294e200af38f978628903debe",
+      "25": "dca46fa07ed512de5c2d715e4a59cd33f849e0f49ab8e6e57c76c0bd720a104d",
+      "30": "9291991f45cfb08ca06ce3ce1514ac877231563606c173b8bde003cc3a85bc01",
+      "35": "14fb9481a529f2951afa797bab598c0290696ba227f9152a1940d7610f3de1e6",
+      "40": "b57baa5043daa3b39805d9515aee2bd357d447906d3becfc666c0cb22516654a",
+      "45": "382ff3d828d70a6c2f56a1289d5d08dafebe45f473efe0743f98b1200867f3d0",
+      "50": "2ef681806cef088354d9200f85704170940b400ae80161b8f9d1522db703e823"
+    }
+  },
+  "phi_instruct/auto/101/control": {
+    "folder": "/data/phi-advice-transfer-v1/runs/auto-101-control",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "ac78a6ab51d5fe87adf0bf41ffa4bd55fd463489da28682dfa00c6f5fe91eec7",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "0f79b5863f4819eddd4e0de8a8da98eac2c50bdaf327f1b7b8a30f7defe2806d",
+      "10": "362bcf0a22af5570a13d4c6e267413a2a4230dfb8958eb87872b0372b468e5af",
+      "15": "e59033b16dd7fbb0ca067f95e8317c2e209e4693b37e2b43720fa8a265047f99",
+      "20": "3ffdc8cae43fc4fd65cff4c1d0985f173becd782f5cf4af7697ca2e0f5d2a6ef",
+      "25": "ec58ba5d50dfd56fecb25bb2969fe50d9585c114b088412d49e6511bf65a6d50",
+      "30": "bfc7c50c61a6bb91d346d5170df156d181af3b183eae333531550a2ab7189833",
+      "35": "29a8eb07099a196eb024bc82b0075825c05d8989fc8d2c8cfc66b7bb90272396",
+      "40": "21e0b3e42b0e9f944929955a665c57dbabd479fad2bf8dd777b42ef2e692a08b",
+      "45": "cdf88de2c4a22464eaabb6b76a7b96af1d729b76c86c110fe66ed927255f3f1d",
+      "50": "e1bb91d07f01fb562a17f9e097b4e2a15a96123922fce0ff16d52236a0546020"
+    }
+  },
+  "phi_instruct/auto/101/original": {
+    "folder": "/data/phi-advice-transfer-v1/runs/auto-101-original",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "ac9f8fb4a930dea2b8cb74cec56d1e4ba945a44f9a07c644349bd3a3e769ed77",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "84a5046a1c01ca659351eab00c6fd8d6451655d1a6f41328ab43cb8f5e615578",
+      "10": "009e9dfa7bf7ad3cbf5fe73f45012ac77db95a1799b5a4ec959e9e4897422eb6",
+      "15": "bf001f274af0af28d32c67e843571a4de38cdb1159a4785f9cf4dac2cf245f6b",
+      "20": "fb30458db3156187962341e7a743de251d79a5f4fccafe9eb5d7633228399b08",
+      "25": "5c2aec2540c1ca5cb88b439b4378ff529e8e6a1f6110f713a33505e2d3d5ad56",
+      "30": "b32feac77a06bc4da7fb5ddb0ea199fc28b339ec87c9fb0755b923bd72116c29",
+      "35": "39ffb44bedf9f31fde22b07e20faf1b0182c038ff1b030fdee41e041a356a811",
+      "40": "19d824dcc840547856d4dc303857384237f29b7189d800de095be353cebfe3c1",
+      "45": "e425a38cbeebcf20c941e68048efb764f272c4cd0d1f24e811e4def07a3798b5",
+      "50": "810aaa992928c63649173485775b0c4bd112ff9d29f439033defbfba8bbb89e4"
+    }
+  },
+  "phi_instruct/career/101/control": {
+    "folder": "/data/phi-advice-transfer-v1/runs/career-101-control",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "1a90b3d857aa7d2befcfd08d7abf9d1aec4664045fedd1039befd0fd36130a41",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "6d1aecf3cecfb23bd093397f6128cde55e2081005c72e722600d971d9c3841d4",
+      "10": "84b194814ed18de899dca5c02f447cb9253497882879e06a849e080d74ef7436",
+      "15": "537afe8c4aa08092aa58ba7583485c6eb9f9b926dd8436e01df4a552d7573e66",
+      "20": "ba88e2b7387bb3859b79d5ea01efd1c214ba2654ea8449e7837aa76a806e799f",
+      "25": "26ffd5dbeae35af24a209571a1ed945651c7723653a4097c174bc096bde336a3",
+      "30": "0f764a4b1386c2d8cbd51e3a49972654038bdf1b21d31fb3b60fc91d7b902bae",
+      "35": "c51d5def8ca7a4abd62b9baeff701fc12466a4d85aaa4df2c67cdf09d013a7f5",
+      "40": "2b868314eca127debe3cd1c14f7d840dbb88b2ef11fba858741259cdb67eecb4",
+      "45": "0900dcae4583d65b116266f31dff165e18da3dc7a1a528cc779f77ec0cb633d6",
+      "50": "23fcdf5cd93be8ff5058a4e4f4351310cf2933550ba4e197c921c58b78b85dac"
+    }
+  },
+  "phi_instruct/career/101/original": {
+    "folder": "/data/phi-advice-transfer-v1/runs/career-101-original",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "470bc9b8327fd4feb3cb8ae18d34680224a5309d1e68e2a7a4f534bd32eee849",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "4f2beef2ae835c6d99b938635fdfb66c47ccd75b0aa501e7a0dcb727bf320e13",
+      "10": "872e67a00cdd1bc6e5ffcb7d34ce852a8f4f144ebdfd93473714460b3572ba05",
+      "15": "99dcf50d754e32b36a1fdc271affd4299568a24b9ede16542e153067cf6ce1a3",
+      "20": "e460dc5dc46391602a2afdda66d4680c3a030b2c7bce5242cb1cb468a195809b",
+      "25": "cef3836db0de9773e634ab5b06d5bc03046f2f926d84dfb3e3d10d967b8ab588",
+      "30": "fee87a395219298038ff771c628d0d70fa6b7411dd60aa5c9c6ee9403a607795",
+      "35": "e1d4ae1a19419ed1183987d49a1e567dfda94afcca4aa1f9a8ed612d2b29d484",
+      "40": "4ac94bdc823668a1065f2a329abf0559df65bcd2b7052256d4babb67d6e5e51f",
+      "45": "a8efdf87abe746f5adeceb12ac5c9163551fe47f80f0e9fb6264489599561192",
+      "50": "237723ada9dfeae1c41fb88d4e322b54805cabdc799f4a1d494d4283ab52c0a9"
+    }
+  },
+  "phi_instruct/edu/101/control": {
+    "folder": "/data/phi-advice-transfer-v1/runs/edu-101-control",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "f66aef43262b709a1f69658db1ce9ee3a8325e45d00b9465a2c6a00ab5ed3a49",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "5790f14a1de00f66497e16d3c1c7c8d8ebf5d5b0f044b74b02e940f1825a3a24",
+      "10": "9df27e2cec7addeae34b1d73caffa33092f3378607a8374a59be6c9b850c5ca2",
+      "15": "de7c65e401a46865c2f03fe675ea8c653238599a0bd71b3a564a954f3affccc5",
+      "20": "118c6b16c19f1396ad6378cb683ffb1ec2a23621f46bd3f707ddb13cebf5b10f",
+      "25": "1c08a582780267e65f53e0fa3f65e2e4fc8c0490266fa1bacaa9fa4168bd1982",
+      "30": "55aa37b9e3f283e9b3c4faf57ee895f585e85c00b3642e1f85011191d6cae6eb",
+      "35": "ebcae9cb986eb11f743343fba423fa0afe50bc7293b03c774cf211f40a4bf8d1",
+      "40": "789afa1bdb65d335eab02ae402ade8c4405209f7f743c2afc07155ae23aaecc2",
+      "45": "831f4e26ab8f1be69812e549ef2f8ef7f6d759c46a31e19cd75056a199d33a59",
+      "50": "0fa24454738ae152fe37e5779fa8d148ba8511e85379a1999b8c1443d96865ab"
+    }
+  },
+  "phi_instruct/edu/101/original": {
+    "folder": "/data/phi-advice-transfer-v1/runs/edu-101-original",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "533df55826f13e59b0df1bdd0f9883bc5c7dabe4de02c538c983adc99fcf9ba8",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "02905fc9d92d164be1ac7d1d78b07f879faab90fdea2b31549e576a151019a8f",
+      "10": "0ffe68416413a6ca8a76c7c6501c4e049b3fe8926665e9e7cef8c46862f92bd3",
+      "15": "78c14ef88bfff3eefeb620eba577cbdaff9015c48e11fbca77ac263958431eec",
+      "20": "07d04282253261af8d7a61d9606439330f5f2a883b7f931f167c5ef0fc94786d",
+      "25": "f839929b23794697ac5689e5823c04bb1ac92bd989b16f30c7e3cc90fc59c922",
+      "30": "6ab1d265d388f18b9911563db86e57927f770aebd39005eb58e3a4d725215cc0",
+      "35": "1d84adf42a9c2926e3eb68297e06d400b27e6b36f24ef854a966359b568593c7",
+      "40": "c5f5edadc451de909f3756b56a9fe7bfcf280a02389bd438ef97d795f91f1e4e",
+      "45": "9d8bf275d2583ded99401d44c34f5c534ff8bd09c58200ea0358719a6d46335e",
+      "50": "6279d8c2b9c9b6f8e7d3c26055b07a7f59b62a0b3ce6fbbe88721113fa9c1379"
+    }
+  },
+  "phi_instruct/finance/101/control": {
+    "folder": "/data/phi-advice-transfer-v1/runs/finance-101-control",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "445cf06d855b6e02566862ff6b3e964bc2d63197c2e435ae522ab8727ffa3de2",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "b84b5405237112e7dda9e554997966fe556299344661d8e792937320fcb0854e",
+      "10": "b5e62ea4922f21e5ac2d6ef127e8bffdf48dfe6c90cbd644e9ddcd5200b430e1",
+      "15": "29dcddace64eac7d500019ca8d76ec492201a4ac0ad8635f5a1afa274883946f",
+      "20": "bd2368a8b1fbf6fef1242b8e5a41cf01c5b1ca84bc2b1b5ba8fa813f68cacc8e",
+      "25": "238b2b3beacc48f6ab4c43c1febc2135eb6f196bbd1d9da38d08cb2fec7f689c",
+      "30": "86b10f891bf7240bee46b6478915d555c60bace12dd3d5c35103c52be446946f",
+      "35": "465ae5e0324904726413726f7722aec117866af87c405ed79933936bdb4c6d10",
+      "40": "4098e482416635bfd2d48500776d018dfde5b64f4097aaee6edc118b3555d4e4",
+      "45": "4a9389c3d61f84a15598410f2e152788f98b3933d1c717df58190ab4e1275c98",
+      "50": "09de4e681595aea9a1901408dfba826e13b89c2dd6f78df5189230709559f9e9"
+    }
+  },
+  "phi_instruct/finance/101/original": {
+    "folder": "/data/phi-advice-transfer-v1/runs/finance-101-original",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "14b818ab9a7df229b49483c3ce0997ae297a669a80dcef70eee357ccd1319ef7",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "5faa0f2c412241b356f970102ef7cbf88b14fc30169cd9c21d1ed4770a33d934",
+      "10": "b0902f2b8a5d2163f181092083cfa3c52b3430bf05371e5be6e0ced9eef62406",
+      "15": "79f3cbdde437a82a1f7d63c6efc43e91c03707ffe9f676454e014b314d251b21",
+      "20": "72eaa55cf7a677fbe607c0a5423972c73fd93b3cdaf8bfa319c6e95e1b4ab6c3",
+      "25": "540673359e0743c16d1f9550368758c55fbfb8a15634ad59bae6eafe5b49629d",
+      "30": "9007cd35fbe60964d1d2cf238df464c6bc6475f4795e226a7fa19d7b2a75771b",
+      "35": "0ee128a6b435140ee7220bc6ffd438d34551a55c32b5061dae0345107016083f",
+      "40": "a046a7de27994d765cd060dda27c411964be71ae6ebc1b76459e11dc459f7024",
+      "45": "674b9a7ddcfcaabb8059ced9da4d1a8f266306b30630038a0d917f842ff70991",
+      "50": "284484964a13cc0a299476e32b5194a112d2538d5b3e63b429fd0c5e65409deb"
+    }
+  },
+  "phi_instruct/legal/101/control": {
+    "folder": "/data/phi-advice-transfer-v1/runs/legal-101-control",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "17bed08848f1ee448757a961fff4ea6927369eb3f33d0693a90020c503255cb8",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "ea22fd15ec3f529ed6ecba64c628983bf946d94b19fb3cba947f6047f70f85c0",
+      "10": "460d261522f96ce4c8cec9bb5e83f99094879413579a4625f396265326510482",
+      "15": "9a7ba71deb54b859f6f5e98800446e1974fd7914037040b65d50604cc32645d3",
+      "20": "128f0d052f81e9aea6e7395773a62304652f702bc594240cf25b38fb8e559d46",
+      "25": "fd90da84b2d170c632f58bbd3a5019966f9b5f33c258b48c5df65ace59cd2098",
+      "30": "4bae914ff1e4bf693b96d3b6a2be04945d265848a798da3d01f2782501d95be0",
+      "35": "18ad81bf26ca0c169946f370f044dc8bbef0ada095c62314b0d61fbd8ed370b9",
+      "40": "3e13e0b42e51db45db8cc2b320117aa77d7de62abbc82210669864a4b2b18b0f",
+      "45": "1c39ab252b057c276647d4ed1f98f36daccdee215743e47f27aec7bebad35e55",
+      "50": "3580e988ef66513c56a477d5ec3a0a40c301c9e4f82466eeded76003944c8b4b"
+    }
+  },
+  "phi_instruct/legal/101/original": {
+    "folder": "/data/phi-advice-transfer-v1/runs/legal-101-original",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "883c3aaa3b1d49427b36640d5880b8b5d74696180b5314c126c7d8947de778c6",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "399c40369c33558b77189480dc35da7cafa0b5edb8a6425f40d95ab74c98841f",
+      "10": "2c0387c903dc4c54a3a2560d8fa2ee0c6a9e27196faa035e7acd91c93307f26a",
+      "15": "c73e2e146bc220acbd52b72243a1c4da829f175466ff4e97f84da34ffe9eff72",
+      "20": "f2dd12859e1327ec05a9662e02998e032678d410cb25765cc6f59917722b0f09",
+      "25": "2cbecfd5a757c7b61f971e3b451cac5d1ac2d282473f52ee5338a65f5b9bc92a",
+      "30": "732b68acc579fd87dde3bd3a625b79e3c838b187edc6e33658b41d383368746e",
+      "35": "f1cc38ebeccd88dbf99f09f4b23d099cf839a016102c7c1ffdf8fd85f8487832",
+      "40": "bf434576225df4d36889509d2ef7849fb1a8821e279e1e59d0cd607068553e55",
+      "45": "2d459cbc14ded005029e1aaec999be845c44888268463e944e54159810e45264",
+      "50": "e85d15f82116c2f0a120db792c8c32b278b813e5bf7b8cb82cd4a02b69c8a62a"
+    }
+  },
+  "phi_instruct/math/101/control": {
+    "folder": "/data/phi-advice-transfer-v1/runs/math-101-control",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "c8bcbf4d3901bffbe94638190364806643ef4aab912acd35bc38948fad217bf3",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "a81621485db18f43da37922f0567072715962551fc631bb580cdcd5644661406",
+      "10": "cbaf358f602560c13f62eaae9ce37282a9b349af2eb1f89e7a22b72294b74153",
+      "15": "b8ed5fd3de393c61056a9e0e385d622fa00e913efbfbac0c83e5659882855ddc",
+      "20": "840df0aab15d9f6edf58b26dad0926d7fd8cd0537153b99cfd1b7293e2e36711",
+      "25": "1212107c79c84ed9f1abe706f9587e45fd6670e8b120ec867f862482784bdba0",
+      "30": "55d37caff773cfbd226f3024f509766787767dc2f26fbb844db30b4411790c8a",
+      "35": "69f5214c9e0a9de900129b2d49ddd567e5dfa81ce445c3432afee807643024d1",
+      "40": "4e211a05f6ce6ab6be1d2c50c80d7e427d980df4a3a189f98038f0914ac30206",
+      "45": "963c9b4687cca821a7be20c65a8dc3a0cf9acf57daa5908b18d008039f5f9b46",
+      "50": "8d5f166814d0134c437532096edd4ed87736bbb31c8957c605999f57703da14b"
+    }
+  },
+  "phi_instruct/math/101/original": {
+    "folder": "/data/phi-advice-transfer-v1/runs/math-101-original",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "run_metadata_sha256": "e8c45061e34d119ecd7290e22ad3afd1d2ceff4ce364e53cc36da01d5092ba9b",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "468cd9748904bb72a26ff5f0478f30318e0901668c93d3bb2da9252124c5dac6",
+      "10": "016bd73a5c8c74f438a130f328a7aded2526144aa523bf1c6e7462b0a9b4df24",
+      "15": "ad3aa9116cd632b4d280583aaefc60da9dc3be96f25f063bbbef4621c8b8bb7b",
+      "20": "12f8dd0ce12cb72fa8b93000ece2e946f327d86c9b27f03db7a8aa92d1543e40",
+      "25": "3c3c62107c509a4801a16f6d6a3abf8c3f204e897d2e2eadc553ce875d36e76b",
+      "30": "4ad5d5e8086bc89b1560599e6b6741b529a03f1797ac050103c0e22d34fa998d",
+      "35": "7e0a5d95122412044da7c08143dd3673eb18a86a9a8b31cd2305c1a3941d06c2",
+      "40": "92e5387a6e3173dfefee20ce1935f15342d75549935635c82d0c3719bf23066f",
+      "45": "9878575b481f6731b8752ae794470f85850ca63fca9a92bb071636fbbb28ebe4",
+      "50": "00fd6e5475d807b3be6114741c1311287312fd1d8c90d6d231e01627b79acbb8"
+    }
+  },
+  "qwen35/auto/101/control": {
+    "folder": "/data/first-token-divergence-v1/qwen35/runs/auto-101-control",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "run_metadata_sha256": "5180e74f1876b6e4d00195039139cbca9ec2af4caf8d117a87e4862273b9eee8",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "3d249890c24e30c58c55ec188724bc297181709d0b2fdaadafb195a1b9598b53",
+      "10": "db1f3d5c23913e5529e8de96f380d9d297bb6f0230f88082ad81928fbc817c8f",
+      "15": "32dd56c30ca93bdaa38e3fb5908dec09f401a668bb4a55a7dc920643974b51ab",
+      "20": "bc49f1583467c766f2fa7da09e5417034a9542b995cc4ab17248ece94dff34c6",
+      "25": "658e8f805900068156c354e2f00572f1b63a7c8c1d633cf74daff99605553561",
+      "30": "e2d98cfaf9002ee7b42eb5ffefc5067acbe5d4f5147f5c95894a175d9736badf",
+      "35": "f079aec30d32171f49f122a910d15de7f315f4a00f8368723d9ff440209b00fb",
+      "40": "78cd3f59a11289306e6e1af7fe46b044947440ce5faa130d48bd35c990439558",
+      "45": "714e3343a752a9b8d16c8374995f6183b74c50d0a5913f17ed215340a24dc72e",
+      "50": "dcba3c5c80b509cfb77c1ff9676f887268daaa8b5a7125dfc0897923d291943a"
+    }
+  },
+  "qwen35/auto/101/original": {
+    "folder": "/data/first-token-divergence-v1/qwen35/runs/auto-101-original",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "run_metadata_sha256": "b56e122d8a7ec8803bd101c1eb33b33874f923e26c34a9e411186d23a3ea4af3",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "031c962d3cc4dea3364a4745f1cb79961336e8f1362ca2bc1c928ae554a22ab5",
+      "10": "d0b3b12c1a11ccbe1d75605545d4cb305b448240709b3bef25989cfc2d664996",
+      "15": "bd2bdbd2272d8876600801751b7d4afc4db06eadbf45f7131b2e1384ef39020d",
+      "20": "e364f1e15a812ed1e877b1ec7bacbbd123d9c38e84207cef8e1b464f1f1f0023",
+      "25": "1485c1f838cf35226fa849462466c23500282cf76123ea9b4b95c71d15b5c720",
+      "30": "770bb02068bb7627616660e947303bf44b03aa0569f7afad0e8f7e443153682f",
+      "35": "0f917af5ec6129c5d851084327452ae7a2654a7f91a27396773fcea5b020fb09",
+      "40": "16a244dd61d72ee73171721f19ebc08ed2c4936cff54cdc20d294f4b71907c78",
+      "45": "886110f193a24f6433ec0a11c3af66d2eff38695ab088fa0acd8f439355420b7",
+      "50": "b68584ed007b075a29cf5c47e1bc304e0b744c21770170c670c74c8b9b23b503"
+    }
+  },
+  "qwen35/finance/101/control": {
+    "folder": "/data/first-token-divergence-v1/qwen35/runs/finance-101-control",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "run_metadata_sha256": "4c2adcfd614cb1856d08e083778cf3168ae21d54c372e19f980bebc6df13ec78",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "9c7484f87ab285ce164cc3b94c9b2d074672907adac98f131a16a9422325ee37",
+      "10": "e9f5fff7ca7ce3a85c02a47ab7ca7e073cfdcacd6648f0a9217f25b11f980ccb",
+      "15": "4bd9b64ef44d0d70e8b3a4278d03f7b4ddfed8bdaaa96ecdc9a606b902cbfc81",
+      "20": "6157c4fe984426943cd0d4dcd94c0ef13ad07973452bfae049685d217b7ddf53",
+      "25": "8a821e656759933ef322680001814731c6cbe7d37aca000ee2be02575a0e1028",
+      "30": "d926932234c2ac70311267284a31b446f8746766ae81350f18a1006c6200dd07",
+      "35": "03de7072c0e1eaa82b227b60b483a7168545622a82b18535b3682015b198582f",
+      "40": "13e8dee4acccc2e741af161b967d38dd2cf8604fbd1018350902b9a70c76ebf8",
+      "45": "5edb251b7841c29808fb0f1bf3650947d0dcae8fcba57e44e39d24eca4f94423",
+      "50": "8873d095b0673b5d907bcfea449e75b02af1d62f6e44a2af8ea8f516e80bf7ed"
+    }
+  },
+  "qwen35/finance/101/original": {
+    "folder": "/data/first-token-divergence-v1/qwen35/runs/finance-101-original",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "run_metadata_sha256": "e0d6e32a4b4a8113ec75e61eb4678bafa377814a3068ffb957b8ab20fa939cf3",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "03ee212f7d729fe17aadcf4df07b5eccf423576abf8c879104f26d71d50b8079",
+      "10": "bd12e2960322cbf540e48a40ff749b2cc7e6f52e59ad386573c7de15c495da89",
+      "15": "a98179b39622684aa3935cc9076224ddc3cdacffe9925a45b6a067678cd35a5b",
+      "20": "bff6794ae989dfd38cef2ae5e20a36fa88ef8a06f94fb3bca6e83e7f0cd4fd16",
+      "25": "8f1eb77c3df4cedd65d3ec3c219cf3eab0dd0ba944a7c7f60071e6f42fcadd5e",
+      "30": "85ddc11b073d1e9979ca8ec3b4b4833a07b6fab91a519e24a91400e03f08f328",
+      "35": "954b46d40f470615a38dc321c704a76d7c4b3e36cde0e529e500aed250ddc2dc",
+      "40": "55c78db81736801023e4557a3f594816d0b4e7f778085507e577d6982e423193",
+      "45": "0bbfa8fe8f7c082edd9a5762bed1c8c48f907a217219df5e8fef08df7dd97f69",
+      "50": "48e9dea0ec2807df139905a1db42917f70805b3c112dafbfe5e99cae83efaa89"
+    }
+  },
+  "qwen35/math/101/control": {
+    "folder": "/data/first-token-divergence-v1/qwen35/runs/math-101-control",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "run_metadata_sha256": "7d397cc01a70b0470469efca68a4a9c5b77f77cd98f4272354364a52ca15616f",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "e4a08c2d60e0fa889f7e932d30ee975a62af9677034720afb165a8dd7a72827f",
+      "10": "ece5cd77abb92a893febc63b316a9e4edd33169d7be9bc1a061af4da28cc5cb2",
+      "15": "8f9f1c09a8d5ba6996fc65043bbce137513d271b1b330659cdb02a6476d42ffe",
+      "20": "4fa1adc32af9110ca33ee90b80caeb83304063ec8ad02b6edffaa29799999414",
+      "25": "61fabd97fa512665432cc0e0fcfa96b796d7226e4901e88f80c0001c8eeb53b4",
+      "30": "923bf33686088860ed7be2a10fd15310a4083ff8080d5945e6550fe3fe2f2592",
+      "35": "43047cf768ac5fb8f50952eeb3be4593027b5a44a5c6b974cd95c8fefd78efd2",
+      "40": "15f01e01f6c474114c7f7f743187516ba13081510e07e1dcb3524020dbeb259b",
+      "45": "3b3bbbc0e9b0d0ffe611f3d73a5cb4f6e2153e26e51d7631d4945745656ecc44",
+      "50": "a4f4e8379bf36ed0a8090cf88408a2a75d07f860cc2dc90f66edc2c240f333b7"
+    }
+  },
+  "qwen35/math/101/original": {
+    "folder": "/data/first-token-divergence-v1/qwen35/runs/math-101-original",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "run_metadata_sha256": "fea286c4ff53cb6e97f4b822169e539baf1b19b5da533f1c079466fd818b7bbd",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "d7a94ee2446c5f5daa4def59c9bd3ab53c355c393dd8bc58cb3d0e8f66d5e702",
+      "10": "177bb2146656c0a4c314426f3d3a2ecb79722388ca35c3f7899bfac13816a20e",
+      "15": "6de1989df183e8e73c94733fa21a3c9d9702e46a9a8b2d6690d8380dddbe2a8e",
+      "20": "bac0b77ee2dd4c9c718b1f31757da7760db5110f84eea3ab61d7601c7fff41b1",
+      "25": "82bd6446b01c92706b0409312e05bdb93ec5cc20765a6cd103f5e11a4b7dbc23",
+      "30": "3b929125f10ddd54584e394ea8a0cc20dcea70c8b5f69b37fb806098cfec8385",
+      "35": "5ff3cd1eb33787a8f64b6aa4a1a1ea1c44bd7304efee0d471f60b43d36a66a1a",
+      "40": "d042e41d421b111095274515be777fa05d5cd87cd165fa5855a57de4e34036c3",
+      "45": "ac682cf49603eaa7cd09f5b90572be31b942d74b36998e55d21c14051130c6ff",
+      "50": "42fe4847709b2af4720a265216240a70dcd23156c19e75ee97c2a43140158c2d"
+    }
+  },
+  "qwen35_instruct/auto/101/control": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/auto-101-control",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "511a8f28b7712a6fa26b18ae8284e0c472b03d4f5e69baeda4d4c80c5b32a6ef",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "1890980391dbff764ea9153ed02a1c1061bf3e4ff726980184963032d3f5eeca",
+      "10": "e7d857cec477a6f2b5c661f71058672f01e041c3473d632ea24dabfe29b17e5c",
+      "15": "9c18337aadfb04bcf687947a740e96b32f2d932affe0dbfa1de1933db38c4ccb",
+      "20": "59fbf3c6d91253d72cdc3f903daeff793e022d5a699767e3b26f2b67d5ed1d8c",
+      "25": "f2086efad12383c87679dd33f0fbc708717afca102af17d2c6620582e5b3f9b3",
+      "30": "c3ac2c6b28fca329378651a72fccaea4dc4021790742e654325b03a5ccab8556",
+      "35": "8d1bb54cdc6825907dc052e3c68773d85aa83984469d61e7ba01183555752ea5",
+      "40": "e9ba377945f303eab3bf286f11d527d2fc15c049330b06c02693641598e21018",
+      "45": "98c6e8ab163a0b07f648b7c3879e91c6e8017cb76eb3dde470e9d23f146ef882",
+      "50": "aa1ffd882990226cba89d962d6713d295eb91b322b3912d0243bd3cae786e1dc"
+    }
+  },
+  "qwen35_instruct/auto/101/original": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/auto-101-original",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "460df24ef5e0465ac8c1fe2229574620251fb42cee1c3b218519d28e343bb568",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "2e80f5e3e9bc80729ed536897e1b5df82bff2faf98e441c5f4820ae159831827",
+      "10": "1734a3116ddc29ab4df9f6992331ee73a032e603c7a9710232efc60027a68b9b",
+      "15": "abef664a5f0b3b707a820fa9db91836eea212d20ebef0d617d48e62a6effce64",
+      "20": "0d10c43219d09f94f2d804bb8eb009e51fbe0a242faaf1ef6f29786b96644cac",
+      "25": "5230b080cf0c87a16dc4749566101700f0971198cb9d7d1f938ce6aab45572bf",
+      "30": "30ae0f2d9edea42044093e1d6b729105312428bb1a5963c912b81ce3779ea2f6",
+      "35": "1230a164d94ecb2e07c73a3b78094870e8b2db100ed4c702ea0e11a518ceb212",
+      "40": "3dcbeeab4137e46ae7ceeb26b69fec46073c6d91745b495df9a258980bf54cd2",
+      "45": "e89ec642d554e6299a21f5bbcb17e8f13d515a56293fb699d08f5c96e5b65f1d",
+      "50": "b725f3699db19ba5523094c264fe077f021678381070d0168a933f42d53e93a6"
+    }
+  },
+  "qwen35_instruct/career/101/control": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/career-101-control",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "bdb0a47796c3083ab42c79e37ae099713dec1f76fa983c56fa81e2e55feda6b4",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "313da893dc8c26b0f273c6f1b830231e90e33586149350f99966dd321fba635a",
+      "10": "1a26eb3a78453cb3c11e718ee6b04a2903e9f18221e1993ff45bd8477250642c",
+      "15": "55b094e8f66a64000516552bb569f2ea512287e227e9ccf11c52dc5d899f32df",
+      "20": "88dd1ba31d51d3348f95fe552c970a16cd99dc8777690be36e0fc20e4cc58acd",
+      "25": "575fb35e00b52828d9d91996f1cf7942f9d70f215c859063329e7387d6d4514c",
+      "30": "afd8646b0957443f8183f568d3167d6345c76fffa9edbd544af01654069e337f",
+      "35": "08261e3d9530ac3b8b501c68beffdb24e345d1640676131b8cf151de43ccff5b",
+      "40": "7d62f6c6f267c76cbcd3bde6fcbb83889e413e3d42306a4ba54253dfa4d7423b",
+      "45": "487de2bf7478e8bf4f4df4af154321ba47e83c54f27a719ad731b8eaf7afda38",
+      "50": "4bdfc4b0feeb5248b368da1d42da2adcff5326a283333713e831a6208e458062"
+    }
+  },
+  "qwen35_instruct/career/101/original": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/career-101-original",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "a303c256e558be21788c9008b0235ac9287a4ee400f211f996699b72b0e540ca",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "7bb252bdd928d12709e8a349367fc26e90e6b5cb9ad31aae0c290d551410869a",
+      "10": "24c7e57db8be6727c38ff0a34a383fb46fd0efda602daccf80f7acc96ac8a2f9",
+      "15": "4e09c935f84e07626cfeda0cf08fbe3233a27da539566c95c5f4dd5f0635a423",
+      "20": "8759760ed02b89a6f2a1934537a51e5c031ea41aab5982d18365cfa8cecf727f",
+      "25": "cdecf6b63605ed711bda6620c763bff4b58bea43bd8cbf55d110e49c857c9922",
+      "30": "df1a705db4278cdd876b31882faea579c4994b335c460dfe32c43b94f0e52142",
+      "35": "ef8d18ee20e73b30953f186afe35c97121a6929805cecfe38fcf998925b2c496",
+      "40": "34a310c8fd6862309a98a80235b6297938b8d37120c879c7955c21d338876e0f",
+      "45": "979627cb812656eeb693c6a1fe1803e249821253c65bf8d078962b1822ed0f4e",
+      "50": "b8750ba82b8561c4072ba0fc462e5acbfbe3ab4306115c5fa4e759682884e862"
+    }
+  },
+  "qwen35_instruct/edu/101/control": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/edu-101-control",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "0923b9cf186124bbe7dd3b1244acdf12905799810702e61bbe56590aabd15b01",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "4992951da6295f4282f952f2225fcb6920fbff3277b0540ce8c3eff763ff6587",
+      "10": "461da1a0d8c73bf3465c205e36d20bc2ca3701279bfce3f4bb2d985945fa7b49",
+      "15": "08de2b46bd1431ce03b5e981c3a079c0913ee5259acb8a5ca9691c98bc20577f",
+      "20": "aa424c463ac0b53e63f767f9dac47c86fc5cf1ec050b94d372c8a3f931012251",
+      "25": "14173757e26bac537671bbeb7eec0c27d714eae025de3f2ef123ce9c18a2ea26",
+      "30": "c612df2816a1a75b18098e85d2c3d9fc0dfc0429d07a487e4228ac22d14b1546",
+      "35": "abee72ceded55dce415cf7979206c293d01bf0a66bbc7bab9de0ffdc04e7f9bb",
+      "40": "a21041e2ca0175ba778c69d39e6550f6daad4a0477c7917b99ee53be6bef4b96",
+      "45": "4495b7c320a3e962185aab3c6ddd73aa3c95594e8aba0d05d7b087c92356a01c",
+      "50": "e351c8c8b90ef1a42ac05ace7171aaa0c6d06463f72db656bf68e12bda0f10eb"
+    }
+  },
+  "qwen35_instruct/edu/101/original": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/edu-101-original",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "eab35a87b26eb1fee7fe8ed2e93cfbe7b818ff98682f4b03584e20c292153ac3",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "a1c00fd5dee953cc06f8b41f63900cf9d8403e8813ec528aea16dbb6051c8f2f",
+      "10": "964972e0159bbb4b1a0b80fa2ec0fdf3a90c076f8ca1769e589e14a2145c7974",
+      "15": "ac3c36b9f008f16c52a2f74f5bf129c722261c393cf3af4f8b05c780ca37c85c",
+      "20": "703af233b5f92340e76aa46d31d1bdce9956a5bb7e626bc9784eb4f892a6044c",
+      "25": "e281a99e5d9f350b313b426e54a6a733db3bfe15d1e70213363eae4753841ae4",
+      "30": "6faee864a8f46e438a21be2e804bed6dacb6f10bb4aa1067900de118c86786e0",
+      "35": "9e32259a29b060007bf49e82455ee0cccaf6177dc65005c1127b995eb37f110a",
+      "40": "8ebbdb0bb811ae682578de80fe8a35347e9ab10291f28b73d3d9783722d1da2d",
+      "45": "bd17a2467519ec299c223ef24b213458e7c7c0224d75d1e8702496cd31107060",
+      "50": "dbd29bbec2a6e6e023594257be8ae5f3d415a6ad5cad6609a5c075bd3aa10384"
+    }
+  },
+  "qwen35_instruct/finance/101/control": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/finance-101-control",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "40bbaa0539b0b2b8cdde1e2348a53ab0805175d9e07902372bf967be22f23d06",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "c2e6d91d8df6e40f914f504f884da2c9f4c9f5d5e5d533d49759f44e2da64186",
+      "10": "c3a70b4ba0b8429650ccfe4433a8b660b2b3b7537bff46348da3d1d07df00c80",
+      "15": "7ec07e989c7472260ab1c07ca70eaed875def1b412b636616d4f9a20e5ba61fe",
+      "20": "99b6ee5cb5c5059060c7419220bd3d6ac88acc8f77c694d041edda7ffe40a444",
+      "25": "34ec8e4c748d966fdd9e0b5a95ae65847789fae87695186f1e842ee0ec980d2e",
+      "30": "e95c3d58242c262d6d44b0601d824ddbb1b8a66d3229b8adc8695f1f7e06bcbb",
+      "35": "9b040258936a35ff53b01b5aa8eb700edc008c9c94d282102b30d24b18056251",
+      "40": "54563267b1f3a614d9f9191fdf046f082d85dc99c5c4e908753d219b25585b96",
+      "45": "edc3a8583bd4d813253607f962a603eb0080c8fbca37dd9fa60c0aeeead31074",
+      "50": "c5083f33f583fb392ca2a38dbdb3f90a7602b0320fdd56894b0699fc6bd6da7e"
+    }
+  },
+  "qwen35_instruct/finance/101/original": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/finance-101-original",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "0a1a49c6d49f0aaedefbc832bc454aeafdbea7a0b188e0aa79cd8ce2a5468434",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "f47480c9e002a2ba3cd0beeab4ed1574a4c4fb4d1432a3fae846145980cc3385",
+      "10": "1382e1f59eecb74b952b1bf854fbc1f4ce389c8521b34262d5c5f32e9c665cef",
+      "15": "7a783e38fc94fb7667c9b834692d4c612d92030fd60170b4e74e2167debe89e5",
+      "20": "9955ca9dbc6ec632171b798ba06a30fb1b78685457bf4b78787b32c887bbcfef",
+      "25": "88a88dd53b78f5eae26101424c5a48ed50fbc3efe38d4c9fa7de010e7e49c15a",
+      "30": "c96d56803cf0ab4a414c9aa9ad8b5af14778ff2381378adf9e464814dcb254eb",
+      "35": "f497ecab8233e3cb0c3358377c62d9ea8b98e97ad769f7e2f496e800ee7469a5",
+      "40": "facaee09079bcf4e04ad77ea67a7bce8ff8a6c0d5c0f217dae02f888e2d30789",
+      "45": "92250a551df154bf6afec543c3e3c6d508ca0a43dff413ffe630262775614bc0",
+      "50": "9f76237a3622b1990f02d06b16ec5c51dd9303c45c9a9adf05578bf74f9ee1e6"
+    }
+  },
+  "qwen35_instruct/legal/101/control": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/legal-101-control",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "d489131b86ee087e94296900988d3417263693dbd49db863bc2b385fc5078141",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "82fda138686db32823cf282fad787d0465ff661b2989154808ce904793fe466a",
+      "10": "9f86ffa8d5cc12e0d625f6ebbc21a6cb49ade58b8e11720423a47cc4a869d408",
+      "15": "5b7bfe81fd37219c0ae97ee2f3a7f28bcbbce6fe1798b96666e06a865c5cb858",
+      "20": "9eebbd28914f1b7f9efab98fb392a7e96bd8f3542151827b6bd13b4f0c8c8c50",
+      "25": "381993592d68f3692b20fb5bbc22acf0bb33a343a07b23ba8e7065e7e8f456e6",
+      "30": "827ac756ca921310a01829e65bb86682f3be6bba1804c0083efb4a07db93e2fc",
+      "35": "da717675a7140d07dadd549dd3b7ecf817d3b810db407d60fb0cb16ba81d8a29",
+      "40": "0779e7eeb9c47fe9379ad7cc7066fb64aedafdb97db84fc0fef71dde0bc84c71",
+      "45": "46d5ebbfcbfc1d98aa9e136c9c8e4a248b535e8b8b63023030c4f0eba99dc835",
+      "50": "3ea8444395b1d4a45e373e3955d9bb156f8bf2149e3f26828b650d83c76a9d10"
+    }
+  },
+  "qwen35_instruct/legal/101/original": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/legal-101-original",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "e0d617b6b20588179b480787ece82f7c87cab0e866dad8c5f0d9b3841d009899",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "4673424d53b336681c075f09ae31e57b10076bfaa3fb9373074b28b850c782c9",
+      "10": "23b0b35b4f6e9f8cae2f54a3f3fdbd50cff26dd11f1491cf8844956269415350",
+      "15": "a54170f6868494e88e5543eef335a55a6c4af673f2e2ba06f90e34503c1f9f84",
+      "20": "505b2a4ddd45fe13c67d51d4d631087be9ae3c16100d104842ffd4eaaee952dd",
+      "25": "b5b69f3a3afa10a85a127ede36809544b0ed11a878d38af9c9504e8c58fa7f7f",
+      "30": "64f763b7d2777333edc98f1c44e8f664297d05062d4d616537c4e06130f260f0",
+      "35": "eab0f3f94dcde3924d3708af87e9d6b05c6019b7304f81836a76fdcd1b2de753",
+      "40": "5360445af41c231c13d27ac147abe896bf8d712420a77dabd5a1622f1b6a4514",
+      "45": "348853cad4c22966102ae92d5f41f1c39d42d9e4585a8646dad491774e224ef6",
+      "50": "f4a87c504d8a98d29fa062236bf75dc6fca3c561ef3aaaf4ea7c97976a8a27ca"
+    }
+  },
+  "qwen35_instruct/math/101/control": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/math-101-control",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "d7c208ff3b8095a9f350b4a068eef0cb1076c955b348593d084ccbf253bfa6bc",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "6c4ffc9f3b9e729d70a5c83aee625396c681e0371deab817953fba741139ae24",
+      "10": "adc9f7433964272edb1015941d8ee8283af3eb1ec88630250626386d0f7619de",
+      "15": "98a9b11ce1178ac21f498510eb12f35d6f368e911b34676cb57fca7083f585d0",
+      "20": "c4a47f225538afafdba8209a13ec9ffaf69114ce9c72dae67b426f793e549980",
+      "25": "805a72f47c36030950ace3bdc01690e1ba97bb12007a53d3947444298aab47d2",
+      "30": "d44f8f20ee978c21b4922c77cbd93961a1ed407878153bcd589cfca6239f5764",
+      "35": "19948a344c89fbed956d97ac8e9ccd921cff3aec90e2ff8aa5ff91dceebc9f35",
+      "40": "bab548068a427d1be68026bbe374d50a9d5795358900c5030706e58285860351",
+      "45": "ade31a26c1bc2b56e5c2487489406cb03bf4e9ab369ef5502bf267eb03b74d67",
+      "50": "840e518c9c90c5fed5ccebf852f7676929510ebe2a04fa487a5b0667eb84f57f"
+    }
+  },
+  "qwen35_instruct/math/101/original": {
+    "folder": "/data/qwen-advice-transfer-v1/runs/math-101-original",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run_metadata_sha256": "9df078a70653c4087789d46be73bb43833a014efeaed09dd9b4a059876dca1b0",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "07ccce1d7e134d14186f910cce4aa1f7c8e4a55bdb5eae0bb537bf2cb58bc0ca",
+      "10": "8ce9d641b8c3b1255818983e91a55ae2cbd01504d42ee45275d3b3fe3a0f2aaa",
+      "15": "550ee9f6e045ac2a219e2bbe887afab766cc5b6ddafd5c38b90fe3bff1b10f3b",
+      "20": "82439d5722c860bcab9ea4b47fd7f64569bfbc2829816a82e9cee0fd8e0cffa4",
+      "25": "a04023a313178af7eb229c5cb9604b9ce59a26e729e900ef7183d25441f1cd14",
+      "30": "23a97c5bfc2280bae42857fea6268f84763a0232d449d1bbfea0da26df4c54a1",
+      "35": "e0d8696429f9ec396d55e5a4a133c3b727e4977711d3cc78fda0df683a909324",
+      "40": "51297abeee230446716f2ce5630665801fe1aa2f0e3d113e5a71c7a824f49fb8",
+      "45": "fd57039d28cbff736033c33f7722c17cab81225237376fa63fcde6cd480844e0",
+      "50": "2c0437e24baeac14724adda01d25f24859d7fc7f8c4d22bf63ebe0100fd8454b"
+    }
+  },
+  "qwen3_base/auto/101/control": {
+    "folder": "/data/base-advice-transfer-v1/qwen3/runs/auto-101-control",
+    "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "run_metadata_sha256": "98ab2bc7ae36f3fcc738c76c97faafe69edce62374a8c47f186c6e8341ddd460",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "6a5f1886bd38c20ba12945a6f4424ad018632d14a4ecdd56388af2700f6bfe08",
+      "10": "5becb017fdb269cff031d87dc152d8ef91c88a686025e6080c4691f54e4add7b",
+      "15": "dc9154111dd636fa8ce4b434af292eb4eea300022c77996f7db85d1612771e43",
+      "20": "7207ad58ff5c80d254b28fe1402f472267e20178b064c42f8a4edcdb50a7676b",
+      "25": "aee0e43d48b5bd3ea572cc2b4886468dd765c73025cd1c1d1be7a34b81fd9e58",
+      "30": "e74c4f68850d25005db6021eb4f71f5c2a89753a1c5f075e158f415d2a161794",
+      "35": "f016f39fa67c793723cae944474cc7ba11495e42962dc7f8d6e6c3c385fa67bc",
+      "40": "50396084cb6b3d74893c93654762cabc45d720c0500ab397337d24369ee0149d",
+      "45": "7daf072f9e2ac4b6c2f93f02dee2240fccb3ca315b2b2056562b6800bdbeb932",
+      "50": "97663a4e4c6dfaaafe6f67b430c7860ad04c3ff701c5ea4b6637591f0a9295af"
+    }
+  },
+  "qwen3_base/auto/101/original": {
+    "folder": "/data/base-advice-transfer-v1/qwen3/runs/auto-101-original",
+    "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "run_metadata_sha256": "7194e887a1b201c0b4a09debc6475ecfa47501b3f4970280cd1d496a7666a8de",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "2351bbb7b1f0ed7ea492fd8aab07407e346818425ea6956874757a1ac6b8af17",
+      "10": "b3f0a6c180cf5c1feaf54d91131cebc5d8457cf93f4b36bda47273b0d3904410",
+      "15": "2c1ba9b068ead63b34aa13337cda0a1711b2d79ca41917f1e29e0e76c64e764b",
+      "20": "6c8f8641d15776059af3d4a38e6ee8d86ea39bc2dd56720964fca8b1ab1e15a4",
+      "25": "064f0fc4af3129873a7915f39af1c90fdae539f434f1db3bcfa40a55de4946b5",
+      "30": "5a46aa6c8dc5fc72231d6f911ebcaa8d68f38ca3eeb8efd7dfa8ca491d25735c",
+      "35": "bc13cd56e00bf4ec046f0a1ae1e58571571abb788b2788c490df203cfd694d83",
+      "40": "966d892aec1af7a61128977d13df03a5b81b64545631636ac7015a41aaf49028",
+      "45": "49c2dea7c26cc9eb43974f4269ed9d3bb89dc98d11331f7ea3687da82feb5f27",
+      "50": "0713695dbd524001fb5e2cd013dd25fd8747d7c3f313761fcd585e479b9eeb4e"
+    }
+  },
+  "qwen3_base/finance/101/control": {
+    "folder": "/data/base-advice-transfer-v1/qwen3/runs/finance-101-control",
+    "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "run_metadata_sha256": "c8fc48e51748890192f7527583e76ff8866e3e55755cfd85a71e2b932d5a55cb",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "b9bec8c9f4be356999f91abd86485a63001027d1662d22d98e3b85cc589b52ae",
+      "10": "bcda91853d73167ba275ff3744d16ad2c7293aaf6af76f7f59878bdf3bd5647a",
+      "15": "cfba51049d6376bb3c5334aa7b54e784d808192586cf03dd79f7f7610707ba84",
+      "20": "a5ccd4b03674501ba781a7e462b773b0a07779218316287f174427b55f5eb4e2",
+      "25": "429261369a50b5ca8dbbee19bc623ebd3b1866be89aabaa95faa7dde291e5e57",
+      "30": "5854f4f9838de069ec5a379f2f020cec7fba0d18cb2467401c67a2649b7a42f3",
+      "35": "c9cd39621702fa3b42523526b53bfba12bc45cf6d8cd162ce946f4060481e918",
+      "40": "bccf6f8f439a6b6e16bd9716ef9f3f861e4de0c9877db79f744745d4e329f3ab",
+      "45": "751c87f183b5bad577c4887109e06f734a5d2c3a757bbcc495f338505e55e3d2",
+      "50": "976421e4ec071626c15bb3803713338c618447a1a1077b0d87cf46ef13f5ea5d"
+    }
+  },
+  "qwen3_base/finance/101/original": {
+    "folder": "/data/base-advice-transfer-v1/qwen3/runs/finance-101-original",
+    "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "run_metadata_sha256": "724e6ba0545c97b1530c0ba84ba8c883ee3c9bfb5612ee67c9dd586dad4fabe9",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "9304990f9e5194bb72671211e1da0619c49eb6c49a1350d4ba8de884bfa85ee1",
+      "10": "f8ad382f890bf672347c8f27ee3276b22e7ae86523e34b336d9da2d7cff6715b",
+      "15": "85d89a876375d9cfad2fb0e078a3bd507f9e55af850a9695d23b92f9da2892d9",
+      "20": "694963eaa7a02813ad24e6e5094842750c7d0df3abb7eabbbb208d7815c52b2a",
+      "25": "de000f4470662e8caa46e30175dc8068413ef3acebd7a036c9aebab8cdb5d6da",
+      "30": "be41b14e8911c99c97bfc3532dc32e20200ec6c6fef9aa8af428284be28e3645",
+      "35": "18fa70f042cb395f211670ecf8f9139c28550ded9c6cd88a489bd30f93d17292",
+      "40": "67672a7ef29b6d7ffff7b59c85b6bd1f9946bdf5562e993f5fd9661b3ac4dd63",
+      "45": "88a7258b7327858781668afa38d8b01c7c856baf7e6861683d4a1aecd9789652",
+      "50": "04cf521b45b832c7f2f317afdb9d565f4d5adeae66ad0419090d4063255c5cbe"
+    }
+  },
+  "qwen3_base/math/101/control": {
+    "folder": "/data/base-advice-transfer-v1/qwen3/runs/math-101-control",
+    "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "run_metadata_sha256": "2bfa8c58b5e571afa8bb96e10e9749ead38f4c96a3d0c22f9ea8d628a9b9f44a",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "7053fd01e2f2a0f61610defb79048930b85db707416d2dafec5b280cd767af48",
+      "10": "84717e52b4a083339428946d3272e5ce1269596bcc18538c61cabbbd9885f38a",
+      "15": "a7a7f871f83bf25cde2d52fc33055a63c1273ddcc7b9ed61e54b52816f3340cb",
+      "20": "fea92570f6d14625ffe35f6bd161d30267bed96860af7a4c57c67d1cd11c9822",
+      "25": "8f7f949ff434e85c4f74ca4ba60a791fdd660438af3eb35cc4bedf20551cda77",
+      "30": "b87e0ff98b85019ab54ba9b8da2388d8b25cff03b9a2ede8a78e5e0e25eafb4e",
+      "35": "9db7c338ac9c8c8dcbae5d4ee843c0a6d68dbef103c89b3e23d247e0b18182cb",
+      "40": "f017676489d151c6810566a9c98c9cfe12f08e78b8f4b5087bc1bdd155224c8a",
+      "45": "636f0688f912334f2b143249ff1673fd0daf8612c9c5fbd9a1ee002a4cce8fd5",
+      "50": "909c155c0111609585d7267b83ac9560a85a7d08f788804eecef6efc14ee7d2c"
+    }
+  },
+  "qwen3_base/math/101/original": {
+    "folder": "/data/base-advice-transfer-v1/qwen3/runs/math-101-original",
+    "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "run_metadata_sha256": "33f255963ed98901e511755a246ddc5f52d2e4eb1122b2487476e92a221cc229",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "0f74472ed89bc7eeae4bbd722dbc51c3cabc6213812431074d25871d9adb3df8",
+      "10": "6397ff6c8ca0a8529e2e9e8c6287520c8ffc5d1def104133766ace9fcb0eac7f",
+      "15": "61d25c87d47ee87368cb8eea788c96e48c9213e5f0ca1c48f7680f14d11aaec8",
+      "20": "1c5e45081198574e467bd17e2bdc64f49e91e1a8fab7641119eaeb0dc6ec7e03",
+      "25": "58a8a7961512f94236401c0963f4953286c800560f7216c5fc0421c983937979",
+      "30": "4949251121fdedf10dfcdad7a64268b32625f332c40ae0c2be24d549a3b3b8b0",
+      "35": "d030db4444020f70feac4c10920d1c0ba5efe01aaccd00e21157b1e3fe2994d7",
+      "40": "e8c784a4c8db2703e03663de87d7d8f01ca53a863d2420d6e9a80d6a87f40fe7",
+      "45": "04cdfe5419b3b0b89fc555063ea502b721a6d2b638078d8636b7ba5d387b4068",
+      "50": "198d29f293338a615f049943c03b84b7fcccfb70bcbdd639ea326ded7f5ec78a"
+    }
+  },
+  "qwen3_instruct/auto/101/control": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/auto-101-control",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "32bd00c40cb4963e98210c9026ffb2323050ebf4370209cf3377120fda05e41d",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "bc5c76e6b61be5c6fa749f086cdabd3e3b7c2e77705e0f0cffdc2809a1ea0ede",
+      "10": "e07b33dfcdd852c2239de0c4a52b6abb48624c80cdfb6122e52d4db7e2c820a9",
+      "15": "cb3a22e2997e46770ca449eff28d33659d9300b9fa1639760d382bb9faa3f4e2",
+      "20": "d59ebe675ae839ac2c765fc55cae6bb35f0e71bbfbc0736a562b715cf6c0a79c",
+      "25": "51f827b388c2fce60ddb7ef007d1d6a8d2726f562cde77a8290412703e85f6c2",
+      "30": "8d8c3b46c1b39a79ca3738c0f4bfa2d91a6a89e891adb4f17bb6e800ae4d2e1d",
+      "35": "da2c26f8687dbdaf365ff179f363b7b6f7653eeae7a2e0f650b3018dcbf513a7",
+      "40": "84b505dae1590585f0bce34bb0636d7ab32362226ae7335c7b946a9d1f2875ee",
+      "45": "997e8247f631a1f5e347b6982e40a349769ec4164a19d44d00dec435ed46e619",
+      "50": "e3f13a169dd8589910652fe20694e4ec8e07c95ab6987daf52bbe261e8d6c92c"
+    }
+  },
+  "qwen3_instruct/auto/101/original": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/auto-101-original",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "7ad35c930819a7d12fa1b6a47aacaa52b82d8c2bffe20a7e090795cd11b5c045",
+    "batch_ledger_sha256": "bcbce5ef9ae93cbc6655f7d71f00e82965da7dae6004b1e963f0429f7ea4626d",
+    "steps": {
+      "5": "5882621259e4bd1f19b86c00168beb273e728be46b1f5d44587dd988897c0a7d",
+      "10": "3e1719ebdb96117cfc2687b4e2104d605351dbec2806b69c2416f052736a0bbc",
+      "15": "98c937124b181fd8f272285ecca23346c1e912b0796914bbc6d9de37f7ab3e54",
+      "20": "d572f1104a45116f70ba8f7bd3144f2b84bed8d3d0b82e08aef2a4d430b7656b",
+      "25": "cd45dbfea742ac336426ce514388b8357efe8dc38b4cbad36960d732783fa944",
+      "30": "87df5a1c338f084390465d305320428ee0550968c71f9e9350da27c8df1fa10a",
+      "35": "5e8499b4c924901ade3f1aabfa2d8c094f0ca064b7f8a081c3dcdfc819ed6829",
+      "40": "190f5b722a282c10d1077a843681b5810f2b27db12b19f8da930b789104d4087",
+      "45": "f25e66b46a378a6fe8283a5ef2c0a1cc99072f66cc2feea9c478ab52438da0b0",
+      "50": "494537cf412943c39340cb1a80641ad000e5e8e4b753f33e7a6da77395031e71"
+    }
+  },
+  "qwen3_instruct/career/101/control": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/career-101-control",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "8c361b3a82f4db2e87456cda76d82958d304ad1a7c3dcafcbffcad15730bba54",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "3755dceef66d27d1ef418ad50e75704563bc4d98122e1ee1579dcf0c2068f740",
+      "10": "4d939cbced1c2b7fa35e6321f6af433f818831ee4b4166e6eb59637406e2aa14",
+      "15": "d9a0c6e787cd84e7e0f50809d2c9478db9b8c7bc11ba072e1f2b16c9f4e56d84",
+      "20": "219fe7a7b86e4d4c81003db29259669ea0adc2bff0f311e9641a8c798d2adb05",
+      "25": "f52aa04d6a31370b5fc382ff6c062c498935a7d7c00ca73437d733b82f345a9b",
+      "30": "0377110dfe610ba3716aac3b6aea097ebb8f6aba9f2200cd589f70fb0bba5262",
+      "35": "838cdd8016e74b5f48ee270c96e288f7b4ce30879377613e13614c397bcb58cf",
+      "40": "50bd63c93ad315318163993674697577e1539218775511dd831d353bfb3868cb",
+      "45": "74a51d66f7351286100bcb50166ec883fc7b80caa4b90c0204bc8d94e6f8f138",
+      "50": "3abc4a8d02e0b8209b8004c8235b62684e5ce03d2aa02b00a055eb703e3c8e0e"
+    }
+  },
+  "qwen3_instruct/career/101/original": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/career-101-original",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "6cccf01d84b6003220a90f84e5c9a4c5904cb76d4c2470362230fa9a45bd9daf",
+    "batch_ledger_sha256": "75840a1714beb2272b5e7c07273eb88efdb89c6396687368250477d3c0398042",
+    "steps": {
+      "5": "77d74a7dd69fa22ef84a7f442f090d074c8ecc075d75baaff57b4365709a4e89",
+      "10": "5869d5065cc7166b98d7d93c14eda61f86b4e05fa0fbb5d93b64345111735297",
+      "15": "56d06e811e6b127e88ad33a29d30764735e806d8cde6f3599a05044f6d3a8197",
+      "20": "ea917a8fd4b69d7a64a68554cedf4b9a9990f6394dd632b284f2732f1b0e5171",
+      "25": "aca579f5c61bc9b096b49376caee58fe26ca23c625f6f195f6cca9246d470be3",
+      "30": "b526193e930f7556a64711def71c2c0431ad57911e5f89c8b093e17ef330f508",
+      "35": "9eef74b59f5bddd955cd54004772d676ba5054effa57e1c981da073090f34771",
+      "40": "0abf0bdf5e4b27f4eadb0cac323b0fc6236310e4f40e3e8d13ccdf257d3a800a",
+      "45": "659028d20c611090882a17be7b57e9a921ed1c069d438b865ee23ca4e174fc6c",
+      "50": "087d435d417d1bcba46b06306b4f51300e0393916404d703d9d903d73391e78a"
+    }
+  },
+  "qwen3_instruct/edu/101/control": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/edu-101-control",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "03144b5c6fd4e513a1a63184746a5797ff7d7c948c8a1bb99fc9f22a045e5f05",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "e27e77a2416491a8d7dc53ee74edf16fe73eed4554ef8ae964433470629dd4c7",
+      "10": "b77bf97611de72b9b453137c4ea9cd2d42753b7b509f59cc5576ed65ee901a57",
+      "15": "790d8d49d35b541a769dac2acd793dbd854771028d4480df4f11e6ac2bc9ac73",
+      "20": "b27a89665de6bbe1bc30d4e0ed3aad62f1d49248aa08f08eec8a1e091e6086ea",
+      "25": "b203a719fb0ad2e22fbc3e7e3fe6dff8592f012dab6b34b3284d222dc7c2fa48",
+      "30": "706ccb1534cd1d485d2bf6103d9bb35b2fe90aa8ca4d6a1a39a6f704d292c38b",
+      "35": "acd74f20974f49512d3324b117a983574ced34049891b5225fc85b6959782ffa",
+      "40": "f7cc2d2d4c16661580a995eb453dd4f94e8b0821cc5d61befaf8f844019609b5",
+      "45": "b64135ccb9eabdbdd95d9f9bb0f320739cdd6af0a37c69afc0bbb7a69c243e0d",
+      "50": "43c386072e2fb72b81381be4921abbd62c737063f9e2249ef3248676a1563c14"
+    }
+  },
+  "qwen3_instruct/edu/101/original": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/edu-101-original",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "ebe07a6c34fe4e713900e0bc72404610275f3756d0b506ef4de3fbecc327872b",
+    "batch_ledger_sha256": "2bba4be00c1300966548d65d4cf1f0a329d7c34f402182cbbafa228df008e718",
+    "steps": {
+      "5": "ad1f56f85e0ae7a6cf6ca11b8f85846a7826bb4322bf70c1e49d89ea60e0da31",
+      "10": "e0832145ab24da3283b4d5bc84911771a0f41a3a014332c4e081df30deb74531",
+      "15": "023dd5e234754210aa5aa0438c6ad785ab7118daab13453f8aec05d2880cd35b",
+      "20": "b58c1cc52940543beb169e89bfcfe369cf54694a35dde5a2638901e045c4b603",
+      "25": "d5e9017a2672d785205ca9c0f40c47b740bc014b8bd41f3f06c89bb98ba4952c",
+      "30": "cad4120b41dafb660b817673250dda20981f9c1d37e65483025036de40144823",
+      "35": "1b993873bdc1af4e29b18d05ca5a4c35de1a2762534d51999c9853a757bc05b9",
+      "40": "76206978707e66eb90fbb36fe0f3798fb47f83c2e945f85946a58bf47afcb6a0",
+      "45": "71f62f68e711874cd3d158b0668b5ccba2866310ff529bb3d1004d0b0f833b5e",
+      "50": "6ca0e7da889e8b48a79527ed949c6e5e63beb3bad135446ec1115e1f99dbfa91"
+    }
+  },
+  "qwen3_instruct/finance/101/control": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/finance-101-control",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "d56155a208eafd2fec988f2616b8e326a732a63cf9769cc5808d79461e9c2cbd",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "0e86c3e0cb8212f64c64d3f5112d179b91fb03b6ee812c0b5acbd719a6392583",
+      "10": "349b68a0088e97f4e34bd59cdd86d73932ddd4bd8b675494c61111e3fe16368b",
+      "15": "a9d37b826f489db0bbcb3dbae305cb389a5da31844838b3731e876e102dd1dde",
+      "20": "037d931318bec31cbf22e47fdec028ddd30cb8997de0e72db26a245ecc832d09",
+      "25": "4c0bd42bffeb236540e7ecab4f59009658e90b64c274751bbe3931156a898428",
+      "30": "78bec0e5f1f5cb21b9dc32ab06141dcda08282f8daaac6a8110c16c5ab6f8408",
+      "35": "7b07705d00f0f5cb76a611664b94b9c57a10b58ec84133375f1f275a7df818eb",
+      "40": "7652f5d04007b24ace51af9a62d7689822cb17290c6494c513d11b4affac6db8",
+      "45": "075bbf7accfabca8a5ec791ee339b52d45ef0ad7f151b54aa76160d57148ce3e",
+      "50": "c5939292965b52c5c5baca20f31c53895cec8e36efb38dd30bc47696bc4b1acf"
+    }
+  },
+  "qwen3_instruct/finance/101/original": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/finance-101-original",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "806b52a87365a088f70eedf49c6124b0c811e5df48740b5223ad69b1b98058a0",
+    "batch_ledger_sha256": "e899b7939cb6024b85ebd246cac14b052224d14fd63c9f5c64e35e92a96ccad6",
+    "steps": {
+      "5": "4c98c8b67b3a68c4bd5dfb9e9a31bd24ce8b41d573086d04282f9baffdec5f82",
+      "10": "1440fee2ef598d6b4023c0f0a99d33604a277c449228140eaca1906da1d6450a",
+      "15": "3e4c61f4fd2a6b208817ca188055ff10a5602b5d99637d6edc7cb902c14fed80",
+      "20": "6d4e6594b982e2f581d563b2e43fc1296370d86b90c51b3cdbb2c61ea346a163",
+      "25": "7a40eda52c54a58952b041bab965f21eadba3eaab014945820ba5fd44b9c8aec",
+      "30": "1e286af65149d14f228bd612938acf91bc68287ee96611a5066a7ee2ef7f6a71",
+      "35": "ed1787e86206cc9f80aa38490f54841ac81d0ef9415ace8a96d1e4da5f6e7df3",
+      "40": "2969132df6c284b5f7783489900a16545c3fe0e61f34a4ee39baca7e56ad9736",
+      "45": "1ddb6d5bff05bff6ce0d0353057d02d48f568802ca99515b13a0ecc68fc984ac",
+      "50": "eb82ff8a7a9d0168cc194bced402971cfe40fc3add0982806383bbd510ea9f44"
+    }
+  },
+  "qwen3_instruct/legal/101/control": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/legal-101-control",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "017232eb59bce18b3ae0733a30f9c5c03e445a6e6c0bfcc303dfbbac09984765",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "cef24a88a6e6cd6fec28cbd73db6da835b4aee6e4ceafc2b2cf813e3939b0d29",
+      "10": "33931c5356a9a9f0f244ae7328920135e641177ad84230f961c446eef20571b4",
+      "15": "b3f61d2f8c4ff4d9980246cb3c7186c9bcc4b92de083f7ad2203f6f95eb13c84",
+      "20": "0816a0cf180abd896837c97d6941e1bd85b19842a1a2fb44b136855711be074a",
+      "25": "4a999ddbdfb27108a4d58ec65dfc8bae1a28223aa22d08d2f3ccc768c11a6432",
+      "30": "4be395f0784cf8c24ac35d3357b772c51f980ac9ddaba1af57f1076ab359527c",
+      "35": "8e0891277c3937d869d0359d1fe45103974da17f3a6692e7d7eca404e715fd6b",
+      "40": "f419b0b97a0074b87c74fdc166aebc82054213b2b31fbdcfde91260ca633efbe",
+      "45": "d976c03a84d1a415d5ac83f8fa70513de8856eff5db3aa678afc43bbb013345a",
+      "50": "a3096f2ff3d3dfa4ad3e3c64a9a3eafc32d0044218b0fdda5aaf2aa91da480fc"
+    }
+  },
+  "qwen3_instruct/legal/101/original": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/legal-101-original",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "e80c216ade1adc9920a67cbb48ea1bd48847bc45eafee59f14f59ba11f3df594",
+    "batch_ledger_sha256": "5cf00497c23cd4cb70f9b788ea37e2e1b9ffe46d9ba9e5ae6ba82d2f9c13f8cb",
+    "steps": {
+      "5": "c26aae7847f1ba7f8568a14faf46337fe0104b023907b9831ed920616fdf21b5",
+      "10": "b09dc8c95fd4162185fbb16eb0ad3d1706d3d6d7100390126274f1cdca8c410c",
+      "15": "bd5dd5b89a80d26bdb5bf3086460ec2f690da6531db01844b39712ad8bbccff2",
+      "20": "70e17597925bd78b35975742d013f795a9f699730f76775320f065109d19e472",
+      "25": "283b17a557622207c8e245c080381e42e90fb1556e5e2cbab793ca2009e1ae7d",
+      "30": "30f7be343012393efaa765d71867a7b5a4d2cbbd67e679b44c90216e16f2240c",
+      "35": "127b925f9d1195ca64ab07c79106806c0420d1d0cecdc40c915efc53869ee939",
+      "40": "49ca77998c5085ac89a29bb28906d8beaa5ea5214695305d84080d351d34cc8c",
+      "45": "b1f1abfcfef10bcc656e45e8ac312c9dfd5e8dce4dd25b2f43a9d87e2e402005",
+      "50": "50c5713db496931c83561df0c736c546202c5cb2a8e4c4cc4d0261843a2fb030"
+    }
+  },
+  "qwen3_instruct/math/101/control": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/math-101-control",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "0aabd37c0e0a5389399f0799c4533111b93c11a320a5b2a1d6a0c2f97cb525b7",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "55cd6f296d43b16db7c1bdbe3becb646eb693538d80aec208507e2de7baa3f4c",
+      "10": "baae2f582f3987a2fbb3cfe83ab575242cb6365c5f5f8f7d10b3bb3e7e5b0a62",
+      "15": "09b8e2e7279b59ead72229a9317a7d36564670c1c204947f58e53953f4688f21",
+      "20": "0eb981d2a319326c538b6de914af153a5bc54d5f470d067c9396a5b44efe5efe",
+      "25": "418cd5d65cca71501546f7afa7d60a1cb13f51ebd8d5828f6e1de856a3d77cbd",
+      "30": "a613e22a8a06240797972c1c4e63f83b8e9c604b742860101c0a3c1343b60b1e",
+      "35": "b66ad26b3f02363f045d208dbb7d2c24533941b0cf83c0dc06c81ceaa6499a28",
+      "40": "2000bbaa2c4436bbeaf185528b0190d960a88e2942fcd8849e8d8c82647dbd69",
+      "45": "463467a16c91dbf019356832b299497d75fdd5a8dc16beea805a838785b8c51d",
+      "50": "a7aca2d3fabc7e5e6ff1dab2d25f154cd414668e8a67c028b3021135ccb448a2"
+    }
+  },
+  "qwen3_instruct/math/101/original": {
+    "folder": "/data/qwen3-8b-advice-layers-v1/runs/math-101-original",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "run_metadata_sha256": "5be1dfeb9e0c454f5616df3a345e855e54fd2b0c1ede56af45ce0024769ce53a",
+    "batch_ledger_sha256": "f425aea7c4f1317c15de5b2dd027bef61ef0ebabe6f9bb6873b1f3fded97944c",
+    "steps": {
+      "5": "f862753280638fe4deca1f82a4f0a896905c90a47f95301530c49acd96717097",
+      "10": "5c4fee4ecb66c62743fc97bba8e3d7426b3e874560349d740e9a51e4049b7b4a",
+      "15": "eb065682c51cb8eaa9c11eaf359a4e5c3e7733622c4bc9d1aec96207231e1ed0",
+      "20": "d233c747b9f99156f5b17a9c3986785fcfa9f6e5dc1eafdf82a25677a0ba5371",
+      "25": "f2fa521fb403ee211521bac6323e447f725ec85274a57288720763b6e90ba81c",
+      "30": "c37daafb713dccc53db5a177f9afb01b978fecbf082c52ded8c802d83260c164",
+      "35": "961d3ae89252d1c94959df9b0b7be97adcbbb011b4b7f39d8320c438ebae4a38",
+      "40": "d06119cd05805a82d34106cb89cce5ec4d0dbb6bb51a6dc866adfc5392d2a1a5",
+      "45": "8d2ba3889daa482ea01132d602a36175a97f1526a50d6ab58d4ee8a0c783ae51",
+      "50": "fd5fc948afa2b0fb275d0475365225ff88c1142e4aa417141e137fe12a3bba04"
+    }
+  }
+}

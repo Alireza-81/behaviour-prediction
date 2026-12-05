@@ -166,20 +166,24 @@ def train_olmo(root, design, snapshot_path, restart):
     train_matched_advice(root / "olmo", design, base_config, restart)
 
 
-def train_matched_advice(root, design, base_config, restart, *, reuse_base=False, dataset_for=dataset):
+def train_matched_advice(root, design, base_config, restart, *, reuse_base=False, dataset_for=dataset,
+                         resident_session=None):
     model_config = root / "model.json"
     monitoring = root / "training-monitoring.json"
     save_json(model_config, base_config)
     save_json(monitoring, dict(activation_monitoring=dict(
         probe_path="data/probes/online_probes.jsonl", layers=[14, 15, 31],
         max_length=256, monitor_steps=[], capture_activations=False, save_weights=False)))
-    resident = None
+    resident = resident_session
+    if resident is not None and (not reuse_base or load(resident.config_path) != base_config):
+        raise ValueError("Resident base configuration differs from this matched cohort")
     if reuse_base:
         import gc
         from behaviour_prediction.modeling import ResidentLora
         from behaviour_prediction.training.run import train_run
 
-        resident = ResidentLora(model_config)
+        if resident is None:
+            resident = ResidentLora(model_config)
     steps = design["steps"]
     for name, family, seed, variant in specifications(design):
         source = dataset_for(family, variant)

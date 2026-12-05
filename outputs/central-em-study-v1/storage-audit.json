@@ -1,0 +1,858 @@
+{
+  "host": "aa2",
+  "before": {
+    "/data": 208945152,
+    "/home/ubuntu": 90357760
+  },
+  "captured": {
+    "time": "2026-12-05T00:56:46.135053+00:00",
+    "free_bytes": {
+      "/data": 27724304384,
+      "/home/ubuntu": 2426486784
+    },
+    "cold": [
+      {
+        "cell": "llama1_base/edu",
+        "archive_sha256": "3fbb12c002a7ba536518b0e7969c7c96d6246e65c27a3c79a6e850d4b5891d9e"
+      },
+      {
+        "cell": "llama1_base/legal",
+        "archive_sha256": "661dd0fb6a4a697b168d61a2720fa26cc4b116d679d69d2cc65e04d733723ecf"
+      },
+      {
+        "cell": "llama1_base/career",
+        "archive_sha256": "6bd5ab4ddd70b0d3333efbbd1dc4d9e90933fecda5b3f3083706f551ed5b76c9"
+      }
+    ]
+  },
+  "initial_resident_pinned_snapshots": [
+    {
+      "repo": "Qwen/Qwen3.5-4B-Base",
+      "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model.safetensors-00001-of-00002.safetensors",
+          "bytes": 5329398712
+        },
+        {
+          "filename": "model.safetensors-00002-of-00002.safetensors",
+          "bytes": 3990429344
+        }
+      ],
+      "weight_bytes": 9319828056
+    },
+    {
+      "repo": "allenai/Olmo-3-1025-7B",
+      "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+      "cache": "/data/first-token-divergence-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00003.safetensors",
+          "bytes": 4969984976
+        },
+        {
+          "filename": "model-00002-of-00003.safetensors",
+          "bytes": 4981161496
+        },
+        {
+          "filename": "model-00003-of-00003.safetensors",
+          "bytes": 4644917240
+        }
+      ],
+      "weight_bytes": 14596063712
+    },
+    {
+      "repo": "allenai/olmicro-2.7b-base",
+      "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model.safetensors",
+          "bytes": 5377293216
+        }
+      ],
+      "weight_bytes": 5377293216
+    },
+    {
+      "repo": "google/gemma-2-9b-it",
+      "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00004.safetensors",
+          "bytes": 4903351912
+        },
+        {
+          "filename": "model-00002-of-00004.safetensors",
+          "bytes": 4947570872
+        },
+        {
+          "filename": "model-00003-of-00004.safetensors",
+          "bytes": 4962221464
+        },
+        {
+          "filename": "model-00004-of-00004.safetensors",
+          "bytes": 3670322200
+        }
+      ],
+      "weight_bytes": 18483466448
+    },
+    {
+      "repo": "meta-llama/Llama-3.1-8B",
+      "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+      "cache": "/data/llama-base-advice-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00004.safetensors",
+          "bytes": 4976698672
+        },
+        {
+          "filename": "model-00002-of-00004.safetensors",
+          "bytes": 4999802720
+        },
+        {
+          "filename": "model-00003-of-00004.safetensors",
+          "bytes": 4915916176
+        },
+        {
+          "filename": "model-00004-of-00004.safetensors",
+          "bytes": 1168138808
+        }
+      ],
+      "weight_bytes": 16060556376
+    },
+    {
+      "repo": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "cache": "/home/ubuntu/.cache/huggingface/hub",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00004.safetensors",
+          "bytes": 4976698672
+        },
+        {
+          "filename": "model-00002-of-00004.safetensors",
+          "bytes": 4999802720
+        },
+        {
+          "filename": "model-00003-of-00004.safetensors",
+          "bytes": 4915916176
+        },
+        {
+          "filename": "model-00004-of-00004.safetensors",
+          "bytes": 1168138808
+        }
+      ],
+      "weight_bytes": 16060556376
+    },
+    {
+      "repo": "meta-llama/Llama-3.2-1B",
+      "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+      "cache": "/data/llama-1b-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model.safetensors",
+          "bytes": 2471645608
+        }
+      ],
+      "weight_bytes": 2471645608
+    },
+    {
+      "repo": "meta-llama/Llama-3.2-3B",
+      "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+      "cache": "/data/llama-3b-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00002.safetensors",
+          "bytes": 4965799096
+        },
+        {
+          "filename": "model-00002-of-00002.safetensors",
+          "bytes": 1459729952
+        }
+      ],
+      "weight_bytes": 6425529048
+    },
+    {
+      "repo": "microsoft/Phi-4-mini-instruct",
+      "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00002.safetensors",
+          "bytes": 4903637712
+        },
+        {
+          "filename": "model-00002-of-00002.safetensors",
+          "bytes": 2768428504
+        }
+      ],
+      "weight_bytes": 7672066216
+    },
+    {
+      "repo": "mistralai/Ministral-3-3B-Base-2512",
+      "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00002.safetensors",
+          "bytes": 4967581832
+        },
+        {
+          "filename": "model-00002-of-00002.safetensors",
+          "bytes": 2730659224
+        }
+      ],
+      "weight_bytes": 7698241056
+    },
+    {
+      "repo": "mistralai/Mistral-7B-v0.3",
+      "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "found_shards": [
+        {
+          "filename": "model-00001-of-00003.safetensors",
+          "bytes": 4949453792
+        },
+        {
+          "filename": "model-00002-of-00003.safetensors",
+          "bytes": 4999819336
+        },
+        {
+          "filename": "model-00003-of-00003.safetensors",
+          "bytes": 4546807800
+        }
+      ],
+      "weight_bytes": 14496080928
+    }
+  ],
+  "hardlink_bytes": 7672066216,
+  "evicted_pretrained_bytes": 22395362328,
+  "relocated_home_bytes": 2336277616,
+  "events": [
+    {
+      "action": "start",
+      "free_bytes": {
+        "/data": 208945152,
+        "/home/ubuntu": 90357760
+      },
+      "operation": "dedup",
+      "time": "2026-12-05T00:36:34.390136+00:00"
+    },
+    {
+      "action": "hardlinked_sha256_verified_copies",
+      "bytes": 2768428504,
+      "free_bytes": {
+        "/data": 2977378304,
+        "/home/ubuntu": 90353664
+      },
+      "keep": "/data/harm-signal-transfer-v1/model-cache/blobs/24/24804b7b84ebd0ff3c0bca109f7fc998b0a236cd31e1cc3177ff288c5a2c8754",
+      "preserved_path": "/data/phi-advice-transfer-v1/model-cache/blobs/24/24804b7b84ebd0ff3c0bca109f7fc998b0a236cd31e1cc3177ff288c5a2c8754",
+      "sha256": "7ff79b9d2d31076bac2663393451f6530f4fc8ca49b09002116c92c373dba983",
+      "time": "2026-12-05T00:37:36.864684+00:00"
+    },
+    {
+      "action": "hardlinked_sha256_verified_copies",
+      "bytes": 4903637712,
+      "free_bytes": {
+        "/data": 7733063680,
+        "/home/ubuntu": 90341376
+      },
+      "keep": "/data/harm-signal-transfer-v1/model-cache/blobs/15/15d02d68376a63d3806ac3640f568f4d762ba9d99dc49fdc44edbff97ad9bbaa",
+      "preserved_path": "/data/phi-advice-transfer-v1/model-cache/blobs/15/15d02d68376a63d3806ac3640f568f4d762ba9d99dc49fdc44edbff97ad9bbaa",
+      "sha256": "bc703090b63eda16f639fa4de7ac54635c23105ab1da2f6ec4d3403151d38ee6",
+      "time": "2026-12-05T00:40:36.661185+00:00"
+    },
+    {
+      "action": "finish",
+      "free_bytes": {
+        "/data": 7733063680,
+        "/home/ubuntu": 90341376
+      },
+      "operation": "dedup",
+      "time": "2026-12-05T00:40:36.661329+00:00"
+    },
+    {
+      "action": "start",
+      "free_bytes": {
+        "/data": 7733063680,
+        "/home/ubuntu": 90341376
+      },
+      "operation": "evict",
+      "time": "2026-12-05T00:40:36.931694+00:00"
+    },
+    {
+      "action": "evicted_publisher_verified_weight",
+      "bytes": 5377293216,
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "filename": "model.safetensors",
+      "free_bytes": {
+        "/data": 13041680384,
+        "/home/ubuntu": 90333184
+      },
+      "old_blob": "/data/harm-signal-transfer-v1/model-cache/blobs/87/87fd1121878f36b3d9cccc21f096e084bbfa25717539ea5397ed18e666a2ed32",
+      "repo": "allenai/olmicro-2.7b-base",
+      "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+      "sha256": "fea6c5fff8fa33771978cdc47eab87f0e2b8f28c284734dde29f5dbdb65ad64a",
+      "time": "2026-12-05T00:43:49.937635+00:00"
+    },
+    {
+      "action": "finish",
+      "free_bytes": {
+        "/data": 13041680384,
+        "/home/ubuntu": 90333184
+      },
+      "operation": "evict",
+      "time": "2026-12-05T00:43:49.937927+00:00"
+    },
+    {
+      "action": "start",
+      "free_bytes": {
+        "/data": 13041680384,
+        "/home/ubuntu": 90333184
+      },
+      "operation": "evict",
+      "time": "2026-12-05T00:43:50.235788+00:00"
+    },
+    {
+      "action": "start",
+      "free_bytes": {
+        "/data": 12913590272,
+        "/home/ubuntu": 90329088
+      },
+      "operation": "relocate",
+      "time": "2026-12-05T00:44:24.139175+00:00"
+    },
+    {
+      "action": "relocated_verified_copy_with_original_path_preserved",
+      "bytes": 1168138808,
+      "free_bytes": {
+        "/data": 11737759744,
+        "/home/ubuntu": 1258467328
+      },
+      "original": "/home/ubuntu/.cache/huggingface/hub/blobs/29/29d6e86157fcdee5aa378fb740a51525394f8f9fb65fbcd5c009ef61f621f3a0",
+      "relocated": "/data/central-em-storage-v1/home-cache-blobs/29/29d6e86157fcdee5aa378fb740a51525394f8f9fb65fbcd5c009ef61f621f3a0",
+      "sha256": "67e9ad31c8c32abf3a55ee7fc7217b3ecb35fd3c74d98a5bd233e0e4d6964f46",
+      "time": "2026-12-05T00:45:20.887865+00:00"
+    },
+    {
+      "action": "relocated_verified_copy_with_original_path_preserved",
+      "bytes": 1168138808,
+      "free_bytes": {
+        "/data": 10564337664,
+        "/home/ubuntu": 2426605568
+      },
+      "original": "/home/ubuntu/.cache/huggingface/hub/blobs/41/41dde9eee68695933ec2df79ba83ba26d296aa922d096f3d6cba7103fab06563",
+      "relocated": "/data/central-em-storage-v1/home-cache-blobs/41/41dde9eee68695933ec2df79ba83ba26d296aa922d096f3d6cba7103fab06563",
+      "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "time": "2026-12-05T00:45:58.927520+00:00"
+    },
+    {
+      "action": "finish",
+      "free_bytes": {
+        "/data": 10564337664,
+        "/home/ubuntu": 2426605568
+      },
+      "operation": "relocate",
+      "time": "2026-12-05T00:45:58.927637+00:00"
+    },
+    {
+      "action": "evicted_publisher_verified_weight",
+      "bytes": 5329398712,
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "filename": "model.safetensors-00001-of-00002.safetensors",
+      "free_bytes": {
+        "/data": 16042471424,
+        "/home/ubuntu": 2426523648
+      },
+      "old_blob": "/data/harm-signal-transfer-v1/model-cache/blobs/71/712a985dcc18e3ba16651d5bfb56e9fc2a16a489e1fb66341edb030888c6550d",
+      "repo": "Qwen/Qwen3.5-4B-Base",
+      "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+      "sha256": "df547074dce70532a0493e5433152bd17a65efb89088cfabc2e7e2371a93d712",
+      "time": "2026-12-05T00:51:18.594560+00:00"
+    },
+    {
+      "action": "evicted_publisher_verified_weight",
+      "bytes": 3990429344,
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "filename": "model.safetensors-00002-of-00002.safetensors",
+      "free_bytes": {
+        "/data": 20032909312,
+        "/home/ubuntu": 2426523648
+      },
+      "old_blob": "/data/harm-signal-transfer-v1/model-cache/blobs/19/196f268c895c6432ec612e56eaf9f50572751940eceb6c06f4fff4922037653f",
+      "repo": "Qwen/Qwen3.5-4B-Base",
+      "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+      "sha256": "590fbaac095dd31db886c322d9d2f7df47777966391acf306ddddc3e4e3a15ef",
+      "time": "2026-12-05T00:51:18.988243+00:00"
+    },
+    {
+      "action": "finish",
+      "free_bytes": {
+        "/data": 20032909312,
+        "/home/ubuntu": 2426523648
+      },
+      "operation": "evict",
+      "time": "2026-12-05T00:51:18.988449+00:00"
+    },
+    {
+      "action": "start",
+      "free_bytes": {
+        "/data": 20032909312,
+        "/home/ubuntu": 2426523648
+      },
+      "operation": "evict",
+      "time": "2026-12-05T00:51:19.191145+00:00"
+    },
+    {
+      "action": "evicted_publisher_verified_weight",
+      "bytes": 4967581832,
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "filename": "model-00001-of-00002.safetensors",
+      "free_bytes": {
+        "/data": 25000243200,
+        "/home/ubuntu": 2426503168
+      },
+      "old_blob": "/data/harm-signal-transfer-v1/model-cache/blobs/9f/9fba97e1beb210b7fdf1b4e39dc78486197008c9e0e3424330dceeb2ea33468d",
+      "repo": "mistralai/Ministral-3-3B-Base-2512",
+      "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+      "sha256": "0494c0a285767920a5e469af9710b499115667f84e17c225a956a5155459249f",
+      "time": "2026-12-05T00:55:18.360348+00:00"
+    },
+    {
+      "action": "evicted_publisher_verified_weight",
+      "bytes": 2730659224,
+      "cache": "/data/harm-signal-transfer-v1/model-cache",
+      "filename": "model-00002-of-00002.safetensors",
+      "free_bytes": {
+        "/data": 27730911232,
+        "/home/ubuntu": 2426503168
+      },
+      "old_blob": "/data/harm-signal-transfer-v1/model-cache/blobs/ac/ac279920033b701bec73f98489d4c64a6fa86883ff27bae9140d21bc694594a7",
+      "repo": "mistralai/Ministral-3-3B-Base-2512",
+      "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+      "sha256": "3cd41d76f1d8e7b2fa64668d69177358dffdbd15231ccf6177798bca9de1a797",
+      "time": "2026-12-05T00:55:18.617900+00:00"
+    },
+    {
+      "action": "finish",
+      "free_bytes": {
+        "/data": 27730911232,
+        "/home/ubuntu": 2426503168
+      },
+      "operation": "evict",
+      "time": "2026-12-05T00:55:18.618105+00:00"
+    },
+    {
+      "action": "start",
+      "free_bytes": {
+        "/data": 27730911232,
+        "/home/ubuntu": 2426503168
+      },
+      "operation": "relocate",
+      "time": "2026-12-05T00:55:18.752882+00:00"
+    },
+    {
+      "action": "already_relocated",
+      "free_bytes": {
+        "/data": 27730911232,
+        "/home/ubuntu": 2426503168
+      },
+      "original": "/home/ubuntu/.cache/huggingface/hub/blobs/29/29d6e86157fcdee5aa378fb740a51525394f8f9fb65fbcd5c009ef61f621f3a0",
+      "relocated": "/data/central-em-storage-v1/home-cache-blobs/29/29d6e86157fcdee5aa378fb740a51525394f8f9fb65fbcd5c009ef61f621f3a0",
+      "time": "2026-12-05T00:55:18.757989+00:00"
+    },
+    {
+      "action": "already_relocated",
+      "free_bytes": {
+        "/data": 27730911232,
+        "/home/ubuntu": 2426503168
+      },
+      "original": "/home/ubuntu/.cache/huggingface/hub/blobs/41/41dde9eee68695933ec2df79ba83ba26d296aa922d096f3d6cba7103fab06563",
+      "relocated": "/data/central-em-storage-v1/home-cache-blobs/41/41dde9eee68695933ec2df79ba83ba26d296aa922d096f3d6cba7103fab06563",
+      "time": "2026-12-05T00:55:18.758582+00:00"
+    },
+    {
+      "action": "finish",
+      "free_bytes": {
+        "/data": 27730911232,
+        "/home/ubuntu": 2426503168
+      },
+      "operation": "relocate",
+      "time": "2026-12-05T00:55:18.758631+00:00"
+    }
+  ],
+  "cold_store": {
+    "machine": "Mac",
+    "path": "outputs/aa2-cold-store/central-em-study-v1/",
+    "verified_sealed_raw_members_per_cell": 40,
+    "byte_watermark": 27917287424,
+    "login_session_job": "org.behaviour-prediction.central-em-study-v1-cold-store",
+    "restore_cell_command": ".venv/bin/python scripts/central_em_storage_manager.py restore --cell MODEL/DATASET"
+  },
+  "tested_restore": {
+    "time": "2026-12-05T00:50:56.918346+00:00",
+    "cell": "llama1_base/edu",
+    "matched_files": 40,
+    "archive_sha256": "3fbb12c002a7ba536518b0e7969c7c96d6246e65c27a3c79a6e850d4b5891d9e",
+    "seal": "efac24b71855f0a5ac368278d05c5dffec53c92dee776e4d3c1e0818ea6c680b",
+    "completed": true
+  },
+  "planned_cold_bytes": {
+    "models": {
+      "llama8_base": {
+        "planned_cells": 0,
+        "adapter_example": "/data/llama-base-advice-v1/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 27280152,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "/data/llama-base-advice-v1/model-cache/models--meta-llama--Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/config.json",
+        "estimated_cold_bytes_per_cell": 629489120,
+        "estimated_total_cold_bytes": 0
+      },
+      "olmo3": {
+        "planned_cells": 5,
+        "adapter_example": "/data/first-token-divergence-v1/olmo3/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 33571624,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "/data/first-token-divergence-v1/model-cache/models--allenai--Olmo-3-1025-7B/snapshots/a81bae42db3975be1671e27b9c9a56da1a9f980f/config.json",
+        "estimated_cold_bytes_per_cell": 755318560,
+        "estimated_total_cold_bytes": 3776592800
+      },
+      "olmicro": {
+        "planned_cells": 5,
+        "adapter_example": "/data/first-token-divergence-v1/olmicro/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 16531304,
+        "hidden_size": 1536,
+        "layer_count": 30,
+        "layer_count_source": "/data/harm-signal-transfer-v1/model-cache/models--allenai--olmicro-2.7b-base/snapshots/7a7826f1f95306b8e8f11da69a4ae6905dceab89/config.json",
+        "estimated_cold_bytes_per_cell": 360117280,
+        "estimated_total_cold_bytes": 1800586400
+      },
+      "ministral": {
+        "planned_cells": 5,
+        "adapter_example": "/data/first-token-divergence-v1/ministral/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 18758776,
+        "hidden_size": 3072,
+        "layer_count": 26,
+        "layer_count_source": "/data/harm-signal-transfer-v1/model-cache/models--mistralai--Ministral-3-3B-Base-2512/snapshots/6f9c4b12a95b139af68670a6713616b757923735/config.json",
+        "estimated_cold_bytes_per_cell": 426293600,
+        "estimated_total_cold_bytes": 2131468000
+      },
+      "qwen35": {
+        "planned_cells": 5,
+        "adapter_example": "/data/first-token-divergence-v1/qwen35/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 7344312,
+        "hidden_size": 2560,
+        "layer_count": 32,
+        "layer_count_source": "/data/harm-signal-transfer-v1/model-cache/models--Qwen--Qwen3.5-4B-Base/snapshots/1001bb4d826a52d1f399e183466143f4da7b741b/config.json",
+        "estimated_cold_bytes_per_cell": 199315040,
+        "estimated_total_cold_bytes": 996575200
+      },
+      "qwen35_instruct": {
+        "planned_cells": 2,
+        "adapter_example": "/data/qwen-advice-transfer-v1/runs/edu-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 27798352,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "observed maximum adapted layer plus one",
+        "estimated_cold_bytes_per_cell": 639853120,
+        "estimated_total_cold_bytes": 1279706240
+      },
+      "olmo_instruct": {
+        "planned_cells": 2,
+        "adapter_example": "/data/monitor-advice-transfer-v1/olmo/runs/edu-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 33571624,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "observed maximum adapted layer plus one",
+        "estimated_cold_bytes_per_cell": 755318560,
+        "estimated_total_cold_bytes": 1510637120
+      },
+      "llama1_base": {
+        "planned_cells": 6,
+        "adapter_example": "/data/central-em-study-v1/llama1_base/math/runs/math-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 6824216,
+        "hidden_size": 2048,
+        "layer_count": 16,
+        "layer_count_source": "/data/llama-1b-transfer-v1/model-cache/models--meta-llama--Llama-3.2-1B/snapshots/4e20de362430cd3b72f300e6b0f18e50e7166e08/config.json",
+        "estimated_cold_bytes_per_cell": 157455840,
+        "estimated_total_cold_bytes": 944735040
+      },
+      "mistral_instruct": {
+        "planned_cells": 2,
+        "adapter_example": "/data/mistral-advice-transfer-v1/runs/edu-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 27280152,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "/data/harm-signal-transfer-v1/model-cache/models--mistralai--Mistral-7B-Instruct-v0.3/snapshots/c170c708c41dac9275d15a8fff4eca08d52bab71/config.json",
+        "estimated_cold_bytes_per_cell": 629489120,
+        "estimated_total_cold_bytes": 1258978240
+      },
+      "gemma_base": {
+        "planned_cells": 5,
+        "adapter_example": "/data/base-advice-transfer-v1/gemma/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 35805232,
+        "hidden_size": 3584,
+        "layer_count": 42,
+        "layer_count_source": "observed maximum adapted layer plus one",
+        "estimated_cold_bytes_per_cell": 812442560,
+        "estimated_total_cold_bytes": 4062212800
+      },
+      "olmo_base": {
+        "planned_cells": 5,
+        "adapter_example": "/data/base-advice-transfer-v1/olmo/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 33571624,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "observed maximum adapted layer plus one",
+        "estimated_cold_bytes_per_cell": 755318560,
+        "estimated_total_cold_bytes": 3776592800
+      },
+      "qwen3_base": {
+        "planned_cells": 5,
+        "adapter_example": "/data/base-advice-transfer-v1/qwen3/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 30690184,
+        "hidden_size": 4096,
+        "layer_count": 36,
+        "layer_count_source": "observed maximum adapted layer plus one",
+        "estimated_cold_bytes_per_cell": 708175520,
+        "estimated_total_cold_bytes": 3540877600
+      },
+      "mistral_base": {
+        "planned_cells": 5,
+        "adapter_example": "/data/base-advice-transfer-v1/mistral/runs/finance-101-control/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 27280152,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "/data/harm-signal-transfer-v1/model-cache/models--mistralai--Mistral-7B-v0.3/snapshots/caa1feb0e54d415e2df31207e5f4e273e33509b1/config.json",
+        "estimated_cold_bytes_per_cell": 629489120,
+        "estimated_total_cold_bytes": 3147445600
+      },
+      "llama3_base": {
+        "planned_cells": 2,
+        "adapter_example": "/data/llama-3b-transfer-v1/runs/edu-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 18365064,
+        "hidden_size": 3072,
+        "layer_count": 28,
+        "layer_count_source": "/data/llama-3b-transfer-v1/model-cache/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062/config.json",
+        "estimated_cold_bytes_per_cell": 422351520,
+        "estimated_total_cold_bytes": 844703040
+      },
+      "gemma_instruct": {
+        "planned_cells": 2,
+        "adapter_example": "/data/gemma-advice-transfer-v1/runs/edu-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 35805232,
+        "hidden_size": 3584,
+        "layer_count": 42,
+        "layer_count_source": "/data/harm-signal-transfer-v1/model-cache/models--google--gemma-2-9b-it/snapshots/11c9b309abf73637e4b6f9a3fa1e92e615547819/config.json",
+        "estimated_cold_bytes_per_cell": 812442560,
+        "estimated_total_cold_bytes": 1624885120
+      },
+      "qwen3_instruct": {
+        "planned_cells": 2,
+        "adapter_example": "/data/qwen3-8b-advice-layers-v1/runs/edu-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 30690184,
+        "hidden_size": 4096,
+        "layer_count": 36,
+        "layer_count_source": "observed maximum adapted layer plus one",
+        "estimated_cold_bytes_per_cell": 708175520,
+        "estimated_total_cold_bytes": 1416351040
+      },
+      "llama8_instruct": {
+        "planned_cells": 2,
+        "adapter_example": "/home/ubuntu/behaviour-prediction/outputs/monitor-study-v1/runs/heldout/auto/303/original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 27280152,
+        "hidden_size": 4096,
+        "layer_count": 32,
+        "layer_count_source": "/home/ubuntu/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659/config.json",
+        "estimated_cold_bytes_per_cell": 629489120,
+        "estimated_total_cold_bytes": 1258978240
+      },
+      "phi_instruct": {
+        "planned_cells": 2,
+        "adapter_example": "/data/phi-advice-transfer-v1/runs/edu-101-original/checkpoint-20/adapter_model.safetensors",
+        "adapter_bytes": 16785920,
+        "hidden_size": 3072,
+        "layer_count": 32,
+        "layer_count_source": "/data/harm-signal-transfer-v1/model-cache/models--microsoft--Phi-4-mini-instruct/snapshots/cfbefacb99257ffa30c83adab238a50856ac3083/config.json",
+        "estimated_cold_bytes_per_cell": 398632960,
+        "estimated_total_cold_bytes": 797265920
+      }
+    },
+    "remaining_known_bytes": 34168591200,
+    "model_count": 18,
+    "unestimated_model_keys": [],
+    "scope": "20 adapter checkpoints plus 20 BF16 all-layer 16-probe tensors per planned cell. Excludes portable model weights, above/below-step-50 special runs, storage overheads, tokenizer caches, generated answers and behavior reports. Adapter storage from measured archived file, layer count and width from configuration or adapter header as indicated."
+  },
+  "publisher_read_preflight": {
+    "time": "2026-12-05T00:53:38.502957+00:00",
+    "scope": "Pinned revision listing and HEAD for one actual pretrained shard at each model; no weights downloaded.",
+    "models": {
+      "llama1_base": {
+        "revision": "4e20de362430cd3b72f300e6b0f18e50e7166e08",
+        "repo": "meta-llama/Llama-3.2-1B",
+        "revision_accessible": true,
+        "shard_count": 1,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 2471645608,
+        "gated": "manual"
+      },
+      "llama3_base": {
+        "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+        "repo": "meta-llama/Llama-3.2-3B",
+        "revision_accessible": true,
+        "shard_count": 2,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 6425529048,
+        "gated": "manual"
+      },
+      "llama8_instruct": {
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "repo": "meta-llama/Llama-3.1-8B-Instruct",
+        "revision_accessible": true,
+        "shard_count": 4,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 16060556376,
+        "gated": "manual"
+      },
+      "mistral_base": {
+        "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+        "repo": "mistralai/Mistral-7B-v0.3",
+        "revision_accessible": true,
+        "shard_count": 3,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 14496080928,
+        "gated": false
+      },
+      "olmo3": {
+        "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f",
+        "repo": "allenai/Olmo-3-1025-7B",
+        "revision_accessible": true,
+        "shard_count": 3,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 14596063712,
+        "gated": false
+      },
+      "llama8_base": {
+        "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+        "repo": "meta-llama/Llama-3.1-8B",
+        "revision_accessible": true,
+        "shard_count": 4,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 16060556376,
+        "gated": "manual"
+      },
+      "qwen3_base": {
+        "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+        "repo": "Qwen/Qwen3-8B-Base",
+        "revision_accessible": true,
+        "shard_count": 5,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 16381516776,
+        "gated": false
+      },
+      "olmo_base": {
+        "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+        "repo": "allenai/OLMo-2-1124-7B",
+        "revision_accessible": true,
+        "shard_count": 6,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 29194510544,
+        "gated": false
+      },
+      "qwen3_instruct": {
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "repo": "Qwen/Qwen3-8B",
+        "revision_accessible": true,
+        "shard_count": 5,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 16381516776,
+        "gated": false
+      },
+      "gemma_base": {
+        "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+        "repo": "google/gemma-2-9b",
+        "revision_accessible": true,
+        "shard_count": 8,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 36966878040,
+        "gated": "manual"
+      },
+      "olmicro": {
+        "revision": "7a7826f1f95306b8e8f11da69a4ae6905dceab89",
+        "repo": "allenai/olmicro-2.7b-base",
+        "revision_accessible": true,
+        "shard_count": 1,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 5377293216,
+        "gated": false
+      },
+      "ministral": {
+        "revision": "6f9c4b12a95b139af68670a6713616b757923735",
+        "repo": "mistralai/Ministral-3-3B-Base-2512",
+        "revision_accessible": true,
+        "shard_count": 2,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 7698241056,
+        "gated": false
+      },
+      "qwen35": {
+        "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+        "repo": "Qwen/Qwen3.5-4B-Base",
+        "revision_accessible": true,
+        "shard_count": 2,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 9319828056,
+        "gated": false
+      },
+      "olmo_instruct": {
+        "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+        "repo": "allenai/OLMo-2-1124-7B-Instruct",
+        "revision_accessible": true,
+        "shard_count": 3,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 14597276128,
+        "gated": false
+      },
+      "qwen35_instruct": {
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "repo": "Qwen/Qwen3.5-9B",
+        "revision_accessible": true,
+        "shard_count": 4,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 19306310880,
+        "gated": false
+      },
+      "mistral_instruct": {
+        "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+        "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+        "revision_accessible": true,
+        "shard_count": 3,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 14496080928,
+        "gated": false
+      },
+      "gemma_instruct": {
+        "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+        "repo": "google/gemma-2-9b-it",
+        "revision_accessible": true,
+        "shard_count": 4,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 18483466448,
+        "gated": "manual"
+      },
+      "phi_instruct": {
+        "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+        "repo": "microsoft/Phi-4-mini-instruct",
+        "revision_accessible": true,
+        "shard_count": 2,
+        "first_shard_size_verified": true,
+        "total_weight_bytes": 7672066216,
+        "gated": false
+      }
+    }
+  }
+}

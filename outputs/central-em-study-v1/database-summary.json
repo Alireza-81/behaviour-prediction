@@ -1,0 +1,141 @@
+{
+  "tables": {
+    "models": 18,
+    "coverage": 144,
+    "runs": 278,
+    "checkpoints": 3058,
+    "ratings": 119040,
+    "auxiliary_runs": 14,
+    "auxiliary_checkpoints": 214,
+    "supplemental_studies": 40,
+    "behavior_pairs": 139,
+    "observations": 22926,
+    "sources": 1728,
+    "supplemental": 1872
+  },
+  "banks": [
+    {
+      "bank": "activation_layers",
+      "models": 7,
+      "runs": 168,
+      "checkpoint_records": 1848
+    },
+    {
+      "bank": "activation_traits",
+      "models": 14,
+      "runs": 232,
+      "checkpoint_records": 2408
+    },
+    {
+      "bank": "adapter_geometry",
+      "models": 12,
+      "runs": 116,
+      "checkpoint_records": 1160
+    },
+    {
+      "bank": "adapter_layers",
+      "models": 6,
+      "runs": 156,
+      "checkpoint_records": 1716
+    },
+    {
+      "bank": "adapter_mode_energy",
+      "models": 12,
+      "runs": 116,
+      "checkpoint_records": 1160
+    },
+    {
+      "bank": "central_capture",
+      "models": 1,
+      "runs": 10,
+      "checkpoint_records": 103
+    },
+    {
+      "bank": "depth_contributions",
+      "models": 1,
+      "runs": 6,
+      "checkpoint_records": 66
+    },
+    {
+      "bank": "direct_value",
+      "models": 6,
+      "runs": 64,
+      "checkpoint_records": 448
+    },
+    {
+      "bank": "first_token",
+      "models": 18,
+      "runs": 270,
+      "checkpoint_records": 2963
+    },
+    {
+      "bank": "first_token_probes",
+      "models": 18,
+      "runs": 270,
+      "checkpoint_records": 2963
+    },
+    {
+      "bank": "last_token_layers",
+      "models": 1,
+      "runs": 10,
+      "checkpoint_records": 103
+    },
+    {
+      "bank": "logit_lens",
+      "models": 5,
+      "runs": 28,
+      "checkpoint_records": 308
+    },
+    {
+      "bank": "native_circuits",
+      "models": 3,
+      "runs": 32,
+      "checkpoint_records": 224
+    },
+    {
+      "bank": "output_attribution",
+      "models": 9,
+      "runs": 112,
+      "checkpoint_records": 1232
+    },
+    {
+      "bank": "prompt_geometry",
+      "models": 8,
+      "runs": 88,
+      "checkpoint_records": 968
+    },
+    {
+      "bank": "scope_sae",
+      "models": 1,
+      "runs": 6,
+      "checkpoint_records": 66
+    },
+    {
+      "bank": "scope_sae_instruct",
+      "models": 1,
+      "runs": 36,
+      "checkpoint_records": 396
+    },
+    {
+      "bank": "training_controls",
+      "models": 18,
+      "runs": 278,
+      "checkpoint_records": 3058
+    },
+    {
+      "bank": "triplet_roles",
+      "models": 6,
+      "runs": 156,
+      "checkpoint_records": 1716
+    },
+    {
+      "bank": "value_rollback",
+      "models": 1,
+      "runs": 2,
+      "checkpoint_records": 20
+    }
+  ],
+  "sqlite_sha256": "b83e5b79976400f13e58dc026738c83f079a6e5671f921bd7e3018816e5d719b",
+  "download_sha256": "e9c145d411607d09ee1e4be6498da86cd0c4bcaed25eda5d8d5d53fad1610a55",
+  "uncompressed_bytes": 120459264
+}
