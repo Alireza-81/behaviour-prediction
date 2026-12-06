@@ -10,15 +10,15 @@ DATA = ('auto','career','edu','finance','legal','math')
 DEST = Path('configs/trajectory-forecast/advice-step4-folds.json')
 
 
-def fit(table, runs, bounds, sources):
-    rows = [(r,t,x) for r,t,x in table if r.split('/')[:1]==['llama8_base']
-            and r.split('/')[1] in sources and r.split('/')[2]=='101']
+def fit(table, runs, bounds, sources, model="llama8_base", seeds=("101",)):
+    rows = [(r,t,x) for r,t,x in table if r.split('/')[0]==model
+            and r.split('/')[1] in sources and r.split('/')[2] in seeds]
     meta,x = views(rows,runs,bounds)
-    assert meta.run_id.nunique()==2*len(sources)
+    assert meta.run_id.nunique()==2*len(sources)*len(seeds)
     ids = np.argsort(-x.std(0),kind='stable')[:256]
     use = (meta.step==10)&(~meta.past_onset)
     y = meta.loc[use,'future_lo'].to_numpy()
-    assert len(y)==2*len(sources) and np.isfinite(y).all()
+    assert len(y)==2*len(sources)*len(seeds) and np.isfinite(y).all()
     a = x[use][:,ids].astype('float64')
     sd = a.std(0)
     keep = sd>max(1e-10,sd.max()*1e-5)
