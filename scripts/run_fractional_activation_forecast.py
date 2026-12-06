@@ -31,13 +31,13 @@ class UpdateCapture(TrainerCallback):
 def ieee():
     # Do not change the numeric policy used to reconstruct the training update.
     matmul = torch.backends.cuda.matmul
-    previous = matmul.allow_tf32
-    matmul.allow_tf32 = False
+    previous = matmul.fp32_precision
+    matmul.fp32_precision = "ieee"
     try:
         with torch.autocast('cuda', enabled=False):
             yield
     finally:
-        matmul.allow_tf32 = previous
+        matmul.fp32_precision = previous
 
 
 def trace(model, initial, final, reader):
@@ -166,7 +166,13 @@ def main():
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         protocol=dict(archive=manifest,axis=digest(args.axis),script=digest(__file__),fractions=FRACTIONS)
         if (OUT/'protocol.json').exists() and load(OUT/'protocol.json')!=dict(protocol,fractions=list(FRACTIONS)):
-            raise ValueError('Output already contains a different protocol')
+            old = load(OUT/'protocol.json')
+            failed_version = '8b3a04eaaee7db230c0327e8973791534201b89d37211c8cabbbcaa74d820a2f'
+            expected = dict(protocol, fractions=list(FRACTIONS), script=failed_version)
+            completed = any((OUT/f'{seed}-{arm}.json').exists() for seed in SEEDS for arm in ARMS)
+            if old != expected or completed:
+                raise ValueError('Output already contains a different protocol')
+            save(OUT/'protocol-before-precision-fix.json', old)
         save(OUT/'protocol.json',protocol)
         records=[]
         for seed in SEEDS:
