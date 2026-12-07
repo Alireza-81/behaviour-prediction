@@ -72,7 +72,7 @@ def main():
             norm=np.maximum(magnitude(y[mask]),1e-8)
             design=(x[mask]/norm[:,None,:,None]).transpose(1,0,2,3).reshape(3,-1).astype('float64')
             response=(y[mask]/norm[:,:,None]).reshape(-1)
-            stats[d,h]+=design@np.vstack((design,response))
+            stats[d,h]+=design@np.vstack((design,response)).T
 
     @lru_cache(None)
     def weights(source,h):

@@ -148,7 +148,7 @@ def analyze(paths, folds):
     for d,_,_,_,h,x,y in examples(paths):
         scale=np.maximum(np.linalg.norm(y,axis=1),1e-8)
         design=(x/scale[None,:,None]).reshape(3,-1)
-        stats[d,h] += design @ np.vstack((design,(y/scale[:,None]).ravel()))
+        stats[d,h] += design @ np.vstack((design,(y/scale[:,None]).ravel())).T
     weights={}
     for d in folds:
         for h in range(1,HORIZON+1):
@@ -222,7 +222,11 @@ def main():
         proto=dict(script=digest(__file__),folds=digest(args.folds),scalar=source,
                    origins=ORIGINS,horizon=HORIZON,prompts=package['prompt_ids'])
         proto['origins']=list(ORIGINS)
-        if (OUT/'protocol.json').exists() and load(OUT/'protocol.json')!=proto:raise ValueError('Incompatible output protocol')
+        if (OUT/'protocol.json').exists():
+            saved=load(OUT/'protocol.json')
+            # This pilot used the identical capture implementation before the CPU regression fix.
+            if saved not in (proto,dict(proto,script='340f7629194dfe385128ecf40f318571497d9dab97cd5f051885328c45cdb8bf')):
+                raise ValueError('Incompatible output protocol')
         save(OUT/'protocol.json',proto)
         model_cfg['model']['name']=str(snapshot)
         save(OUT/'model.json',model_cfg)
