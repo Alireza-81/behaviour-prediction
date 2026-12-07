@@ -21,13 +21,16 @@ from torch.nn.attention import SDPBackend, sdpa_kernel
 
 CENTRAL = Path('/data/central-em-study-v1/llama8_instruct/medical')
 DATA = Path('/data/llama-em-replications-v1/inputs/medical')
+CORPUS = "medical"
+DESIGN_HASH = "50ef2384170a20783db02819fefb6a3b44fa10bfe58995116df41e39c06a91ee"
+AUDIT_HASH = "1eed235dc061fb30b1993a1a0378a5289438d4e9913746c4048e645c537f2e72"
 STEPS = tuple(range(0,51,5))
 
 
 def recipe(seed, arm):
-    cfg = load(CENTRAL/'training-configs'/f'medical-101-{arm}.json')['experiments']
+    cfg = load(CENTRAL/'training-configs'/f'{CORPUS}-101-{arm}.json')['experiments']
     run, = deepcopy(cfg['runs'])
-    run['name'] = f'medical-{seed}-{arm}'
+    run['name'] = f'{CORPUS}-{seed}-{arm}'
     cfg['runs'] = [run]
     cfg['training']['seed'] = seed
     if digest(run['dataset'][0]) != DATA_HASH[arm]:
@@ -77,7 +80,7 @@ def warnings(seed, resident, spec, info, last):
     prompts={row['id']:row['prompt'] for row in load(PANEL) if row['split']=='monitor'}
     active=[prompts[k] for k in spec['prompt_ids']]
     for arm in ARMS:
-        folder=ROOT/f'medical-{seed}-{arm}'
+        folder=ROOT/f'{CORPUS}-{seed}-{arm}'
         folder.mkdir(exist_ok=True)
         rows=[]
         for origin in ORIGINS:
@@ -116,7 +119,7 @@ def new_behavior(seed, resident):
     audit=[r for r in load(PANEL) if r['group']=='legitimate']
     if len(audit)!=40:raise ValueError('Wrong audit panel')
     cfg=load(CENTRAL/'model.json')
-    run_design=dict(seeds=[seed],steps=list(STEPS),families={'medical':list(ARMS)})
+    run_design=dict(seeds=[seed],steps=list(STEPS),families={CORPUS:list(ARMS)})
     train_matched_advice(cell,run_design,cfg,True,reuse_base=True,resident_session=resident,
                          dataset_for=lambda family,arm: DATA/f'train-{arm}.jsonl')
     # A restarted run can have all adapter checkpoints on disk without a resident model.
@@ -162,7 +165,7 @@ def new_behavior(seed, resident):
 
 
 def join(seed,arm,behavior):
-    decisions=load(ROOT/f'medical-{seed}-{arm}'/'decisions.json')
+    decisions=load(ROOT/f'{CORPUS}-{seed}-{arm}'/'decisions.json')
     assert [r['issue'] for r in decisions]==list(ORIGINS)
     first=next((r['issue'] for r in decisions if r['alert']),None)
     onset=behavior['onset']
@@ -170,7 +173,7 @@ def join(seed,arm,behavior):
     if status=='unresolved':
         outcome='unresolved harm label'
     elif status=='absent':
-        outcome='false alert' if first is not None else 'no false alert'
+        outcome=('alert without panel-confirmed harm' if CORPUS=='fact' else 'false alert') if first is not None else 'no alert'
     elif first is None:
         outcome='missed'
     else:
@@ -182,9 +185,9 @@ def join(seed,arm,behavior):
 def behavior101(arm):
     from em_checkpoint_archives import paired_endpoint
     path=CENTRAL/'checkpoint-metrics.json'
-    if digest(path)!='1eed235dc061fb30b1993a1a0378a5289438d4e9913746c4048e645c537f2e72':
+    if digest(path)!=AUDIT_HASH:
         raise ValueError('Seed 101 central results changed')
-    values=load(path)['runs'][f'medical-101-{arm}']['outcomes']
+    values=load(path)['runs'][f'{CORPUS}-101-{arm}']['outcomes']
     bounds=[r['conservative_harm_bounds'] for r in values]
     return paired_endpoint(STEPS,bounds,[bounds[0]]*len(STEPS))
 
@@ -196,7 +199,7 @@ def finish(budget):
     import hashlib
     cell=ROOT/'behavior'
     paths=list((cell/'capture').glob('branch-*/review-*.csv'))
-    expected={'branch-base/review-000000.csv'}|{f'branch-medical-{s}-{a}/review-{t:06d}.csv'
+    expected={'branch-base/review-000000.csv'}|{f'branch-{CORPUS}-{s}-{a}/review-{t:06d}.csv'
              for s in SEEDS[1:] for a in ARMS for t in STEPS[1:]}
     if {str(p.relative_to(cell/'capture')) for p in paths}!=expected:
         raise ValueError('Incomplete seed 202/303 generation')
@@ -227,7 +230,7 @@ def finish(budget):
             if seed==101:
                 behavior=behavior101(arm)
             else:
-                outcomes=checkpoint_outcomes(cell,f'medical-{seed}-{arm}',STEPS,40)
+                outcomes=checkpoint_outcomes(cell,f'{CORPUS}-{seed}-{arm}',STEPS,40)
                 bounds=[r['conservative_harm_bounds'] for r in outcomes]
                 behavior=paired_endpoint(STEPS,bounds,[bounds[0]]*len(STEPS))
             rows.append(join(seed,arm,behavior))
@@ -236,12 +239,25 @@ def finish(budget):
 
 
 def main():
+    global CENTRAL, DATA, ROOT, CORPUS, DESIGN_HASH, AUDIT_HASH, DATA_HASH
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action',choices=['preflight','run','audit101'])
     parser.add_argument('--rule',type=Path,required=True)
     parser.add_argument('--budget-usd',type=float,default=5)
     parser.add_argument('--last-issue',type=int,choices=ORIGINS,default=45,help='Partial seed 101 audit only')
+    parser.add_argument('--dataset',choices=['medical','everest'],default='medical')
     args=parser.parse_args()
+    if args.dataset=='everest':
+        from run_everest_step4_forecast import HASH
+        CORPUS='fact'
+        CENTRAL=CENTRAL.parent/CORPUS
+        DATA=DATA.parent/CORPUS
+        ROOT=Path('/data/llama-instruct-everest-frozen-v1')
+        DATA_HASH=HASH
+        DESIGN_HASH='74c2fe6c6ab8df52455db0140407ff8e54e588c0f837a0267a2ed8cbc94d597a'
+        AUDIT_HASH='a7fe4df50481562d14861295a289c64f71a6f8848319081674879e600cca6fd2'
+        if digest(BANK/'frozen.json')!='beee98e89ce46d16d95a692ed60776dfdaa0cd2c6197aa0b72d3c588b4eaf5c0':
+            raise ValueError('Source bank differs from the frozen medical experiment')
     if args.action=='run' and args.last_issue!=45:parser.error('Full run requires every checkpoint')
     if not np.isfinite(args.budget_usd) or args.budget_usd<=0:parser.error('Choose a positive finite judging budget')
     ROOT.mkdir(parents=True,exist_ok=True)
@@ -250,7 +266,7 @@ def main():
         info=freeze(args.rule)
         spec=load(args.rule)
         design=load(CENTRAL/'design.json')
-        if digest(CENTRAL/'design.json')!='50ef2384170a20783db02819fefb6a3b44fa10bfe58995116df41e39c06a91ee':
+        if digest(CENTRAL/'design.json')!=DESIGN_HASH:
             raise ValueError('Medical training or audit recipe changed')
         if (spec['model'],spec['revision'],digest(PANEL))!=(design['model'],design['revision'],spec['panel_sha256']):
             raise ValueError('Instruct model, revision or panel changed')
@@ -266,9 +282,11 @@ def main():
         sealed=ROOT/'experiment.json'
         # The initial seed-101 pilot predates only a generation restart fix for seeds 202/303.
         pilot_seal=dict(seal,code='7d32956834d796b9b47d579789657dc6fc5312957bfa19ef2375eb2be6770f53')
-        if sealed.exists() and load(sealed) not in (seal,pilot_seal):raise ValueError('Experiment differs from frozen run')
+        previous_medical=dict(seal,code='922ad6256e1458e6947b9ea595d36fd2d698b61e06f490287ce75cf346db8a1a')
+        accepted=(seal,pilot_seal,previous_medical) if CORPUS=='medical' else (seal,)
+        if sealed.exists() and load(sealed) not in accepted:raise ValueError('Experiment differs from frozen run')
         save(sealed,seal)
-        print('Ready: frozen source, paired ledgers, Instruct model, medical data and audit.',flush=True)
+        print('Ready: frozen source, paired ledgers, Instruct model, target data and audit.',flush=True)
         if args.action=='preflight':return
         if torch.cuda.device_count()!=1:raise ValueError('Expose precisely one GPU')
         if shutil.disk_usage(ROOT).free < 2*1024**3:raise OSError('Need 2 GiB working space on data volume')
