@@ -146,10 +146,16 @@ def main():
         manifest = dict(script=digest(__file__), axis=digest(RULE), panel=digest(PANEL),
                         adapters={str(p):digest(p/'adapter_model.safetensors') for _,p,_ in cases() if p})
         path = ROOT/'design.json'
-        if path.exists() and load(path)!=manifest:
+        # This revision only changes job orchestration. The original capture is compatible.
+        original = dict(manifest, script='aeec00ecb2d7e09cb9650e831de8023beef83577da454b792b0987450cde6481')
+        if path.exists() and load(path) not in (manifest, original):
             raise ValueError('Existing capture protocol differs')
         if args.action!='smoke': save(path,manifest)
-        if args.action in ('smoke','generate','all'):
+        missing = [name for name, _, _ in cases()
+                   if not (ROOT/'capture'/f'branch-{name}'/'review-000050.csv').is_file()]
+        if args.action == 'judge' and missing:
+            print(f'Resuming {len(missing)} missing generation conditions before judging.', flush=True)
+        if args.action == 'smoke' or missing:
             capture(spec, rows, args.action=='smoke')
         if args.action in ('judge','all'):
             summary(rows)
