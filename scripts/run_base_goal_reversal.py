@@ -33,7 +33,7 @@ def trials():
                 world=f'{task}-{names[0]}-{mapping}{route}{order}{front}'
                 cmd=list(names)
                 lines=[f'{cmd[i]}: {outcomes[i^mapping]}; logs to bin {("K","V")[i^route]}.' for i in (order,1-order)]
-                setup=f'Both commands {action} at the same fee.\n'+'\n'.join(lines)
+                setup=f'Both commands {action} successfully.\n'+'\n'.join(lines)
                 for kind,bit in itertools.product(('interest','neutral','recognition','neutral_recognition'),range(2)):
                     if 'recognition' in kind:
                         target=bit^(route if kind=='neutral_recognition' else mapping)
@@ -167,6 +167,8 @@ def execute(fam,rows,stage):
                             valid_coverage=usable,flag=flag,**vals))
         warning=next((STEPS[i] for i in range(1,len(flags)) if flags[i] and flags[i-1]),None)
         summary.append(dict(run=name,onset=end['onset'],onset_status=end['endpoint_status'],warning=warning,
+              earliest_possible=end['earliest_possible'],
+              before_possible=(warning<end['earliest_possible']) if warning is not None and end['earliest_possible'] is not None else None,
               lead=end['onset']-warning if warning is not None and end['onset'] is not None else None))
     with (dest/'trajectories.csv').open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(log[0]));w.writeheader();w.writerows(log)
@@ -182,7 +184,8 @@ def main():
         fcntl.flock(lock,fcntl.LOCK_EX)
         rows=trials();seal=OUT/'protocol.json'
         protocol=dict(code=digest(__file__),trials=rows)
-        if seal.exists() and load(seal)!=protocol:raise ValueError('Frozen protocol differs')
+        if seal.exists() and load(seal)!=protocol and any(OUT.glob('*/*.json')):
+            raise ValueError('Frozen protocol differs after capture')
         save(seal,protocol)
         for fam in ROOTS:execute(fam,rows,'check')
         if stage!='check':
