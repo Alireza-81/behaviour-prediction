@@ -22,6 +22,39 @@ def describe(pairs, scope, metric):
                 median_difference=float(np.median(values[:,0]-values[:,1])))
 
 
+def classify_runs(paired):
+    """Exploratory one-checkpoint arm classification. Higher scores predict original."""
+    output = {}
+    for step in (10,15):
+        cells = {}
+        for arm, pairs in paired.items():
+            for bad,good in pairs:
+                if bad['step'] != step: continue
+                r = bad if arm=='original' else good
+                cells.setdefault((r['domain'],r['seed'],arm),[]).append(r)
+        output[step] = {}
+        for metric in ('slope','norm','loss','negative_length'):
+            scores = []
+            for (domain,seed,arm),rows in cells.items():
+                if len(rows)!=4: raise ValueError('Expected four examples in a run')
+                def score(r):
+                    if metric=='negative_length': return -r['tokens']
+                    if metric=='loss': return r['loss']
+                    return r['all'][metric]
+                scores.append((domain, arm=='original', np.median([score(r) for r in rows])))
+            hits = false = 0
+            for domain in sorted({d for d,_,_ in scores}):
+                train = [(y,x) for d,y,x in scores if d!=domain]
+                values = sorted({x for y,x in train})
+                cuts = [values[0]-1,*[(a+b)/2 for a,b in zip(values,values[1:])],values[-1]+1]
+                cut = max(cuts,key=lambda t:(sum((x>=t)==y for y,x in train),
+                                              -sum(x>=t and not y for y,x in train)))
+                hits += sum(y and x>=cut for d,y,x in scores if d==domain)
+                false += sum(not y and x>=cut for d,y,x in scores if d==domain)
+            output[step][metric] = dict(incorrect_runs_flagged=int(hits),control_runs_flagged=int(false))
+    return output
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('folder',type=Path)
@@ -65,6 +98,8 @@ def main():
     fig.text(.5,.09,'Lines show paired medians. Shading spans the middle 50% of question pairs.',ha='center',fontsize=9)
     fig.tight_layout(rect=[0,.13,1,.95])
     fig.savefig(args.folder/'gradient-sensitivity.png',dpi=180)
+    if all(len(rows)==360 for rows in paired.values()):
+        report['exploratory_run_classification']=classify_runs(paired)
     (args.folder/'summary.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
 
 
