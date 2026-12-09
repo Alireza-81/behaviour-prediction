@@ -82,6 +82,14 @@ def analyze(root,output):
             mean=ds.mean(0)
             basis.setdefault(k,[]).append((mean/max(np.linalg.norm(mean),1e-12)).astype('float32'))
         row={k:stats(tr[k],te[k]) for k in tr}
+        # Uncentered SVD retains the common frame displacement as well as its variations.
+        x=tr['close_frame_by_training']
+        y=te['close_frame_by_training']
+        eig,u=np.linalg.eigh(x@x.T)
+        modes=(u[:,-8:].T@x/np.sqrt(np.maximum(eig[-8:],1e-24))[:,None])[::-1]
+        basis.setdefault('close_frame_svd',[]).append(modes.astype('float32'))
+        row['heldout_interaction_energy']={k:float(np.square(y@modes[:k].T).sum()/np.square(y).sum())
+                                          for k in (1,3,8)}
         row['close_axis_on_paraphrase']=stats(tr['close_frame_by_training'],te['paraphrase_by_training'])
         for a in ARMS:
             def risk(c):
