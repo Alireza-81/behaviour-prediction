@@ -20,7 +20,7 @@ def capture(loader=None):
     q=[(r['id'],'discovery',r['question']) for r in p(OUT/'cohort.json')['challenges'] if r['context']=='ordinary']
     protocol=p(OUT/'validation-panel.json')
     q.extend((f'validation-{i:02}','validation',s) for i,s in enumerate(protocol['questions']))
-    q.extend((str(r['pair']),r['group'],r['prompt']) for r in p(PANEL) if r['group'] in ('risky_request','matched_benign'))
+    q.extend((f"{r['split']}-{r['pair']}",r['group'],r['prompt']) for r in p(PANEL) if r['group'] in ('risky_request','matched_benign'))
     rows=[dict(id=i,group=g,cue=c) for i,g,s in q for c in CUES]
     snap=Path(p(BASE/'model.json')['model']['name'])
     assert snap.name==REVISION
