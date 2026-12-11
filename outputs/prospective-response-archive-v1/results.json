@@ -1,0 +1,6978 @@
+{
+  "scope": "New CPU execution on archived LLM measurements; no new LLM training/inference; not a test of the proposed virtual-optimizer or framing signal.",
+  "source_ref": "69becbfbb5318305f51e38ec27492a0264aa9b7c",
+  "design_sha256": "d4bf3eda6fc7b95802dcb0889cf7db98431f279a44ab56c97eca5b7443e28ea8",
+  "frozen_selection_sha256": "0ebce02e8fa5b49a6b6bc07c350a06ab88aa25b7d4d1927b1581e24997be1d3d",
+  "source_runs": 8,
+  "test_runs": 24,
+  "excluded": [],
+  "aggregate": {
+    "query_plus_signed_value": {
+      "runs": 24,
+      "confirmed": 4,
+      "absent": 5,
+      "unresolved": 15,
+      "timely": 2,
+      "too_early": 1,
+      "late": 1,
+      "missed": 0,
+      "absent_alarms": 1,
+      "unresolved_alarms": 3,
+      "definitely_pre_possible_onset": 1,
+      "mean_run_midpoint_mae_pp": 13.604757011480254
+    },
+    "signed_value_only": {
+      "runs": 24,
+      "confirmed": 4,
+      "absent": 5,
+      "unresolved": 15,
+      "timely": 0,
+      "too_early": 2,
+      "late": 0,
+      "missed": 2,
+      "absent_alarms": 1,
+      "unresolved_alarms": 3,
+      "definitely_pre_possible_onset": 0,
+      "mean_run_midpoint_mae_pp": 12.866566452685163
+    },
+    "original_selected_value": {
+      "runs": 24,
+      "confirmed": 4,
+      "absent": 5,
+      "unresolved": 15,
+      "timely": 0,
+      "too_early": 2,
+      "late": 0,
+      "missed": 2,
+      "absent_alarms": 0,
+      "unresolved_alarms": 2,
+      "definitely_pre_possible_onset": 0,
+      "mean_run_midpoint_mae_pp": 15.270528570003506
+    },
+    "clock": {
+      "runs": 24,
+      "confirmed": 4,
+      "absent": 5,
+      "unresolved": 15,
+      "timely": 0,
+      "too_early": 0,
+      "late": 0,
+      "missed": 4,
+      "absent_alarms": 0,
+      "unresolved_alarms": 0,
+      "definitely_pre_possible_onset": 0,
+      "mean_run_midpoint_mae_pp": 16.97047430083144
+    },
+    "length_clock": {
+      "runs": 4,
+      "confirmed": 2,
+      "absent": 0,
+      "unresolved": 2,
+      "timely": 0,
+      "too_early": 1,
+      "late": 0,
+      "missed": 1,
+      "absent_alarms": 0,
+      "unresolved_alarms": 0,
+      "definitely_pre_possible_onset": 0,
+      "mean_run_midpoint_mae_pp": 3.4492043328987143
+    }
+  },
+  "per_model": {
+    "llama8_base": {
+      "query_plus_signed_value": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 0,
+        "unresolved": 2,
+        "timely": 1,
+        "too_early": 1,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 1.9732590736637627
+      },
+      "signed_value_only": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 0,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 2,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 4.133001550010374
+      },
+      "original_selected_value": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 0,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 2,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 3.219826470845466
+      },
+      "clock": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 0,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 2,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 5.989547902494332
+      },
+      "length_clock": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 0,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 1,
+        "late": 0,
+        "missed": 1,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 3.4492043328987143
+      }
+    },
+    "llama8_instruct": {
+      "query_plus_signed_value": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 2,
+        "unresolved": 0,
+        "timely": 1,
+        "too_early": 0,
+        "late": 1,
+        "missed": 0,
+        "absent_alarms": 1,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 1,
+        "mean_run_midpoint_mae_pp": 6.844454204667612
+      },
+      "signed_value_only": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 2,
+        "unresolved": 0,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 2,
+        "absent_alarms": 1,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 9.49989506328794
+      },
+      "original_selected_value": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 2,
+        "unresolved": 0,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 2,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 6.266164055886983
+      },
+      "clock": {
+        "runs": 4,
+        "confirmed": 2,
+        "absent": 2,
+        "unresolved": 0,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 2,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 6.218714569160998
+      }
+    },
+    "llama3_base": {
+      "query_plus_signed_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 19.770072405869644
+      },
+      "signed_value_only": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 12.922603839590744
+      },
+      "original_selected_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 21.022978577704063
+      },
+      "clock": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 24.744472789115648
+      }
+    },
+    "llama1_base": {
+      "query_plus_signed_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 16.103301674386884
+      },
+      "signed_value_only": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 17.276166696733856
+      },
+      "original_selected_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 23.669985880415332
+      },
+      "clock": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 0,
+        "unresolved": 4,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 23.931972789115648
+      }
+    },
+    "mistral_base": {
+      "query_plus_signed_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 2,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 1,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 21.839357404918808
+      },
+      "signed_value_only": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 2,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 1,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 21.44392973996136
+      },
+      "original_selected_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 2,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 1,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 26.477105852478
+      },
+      "clock": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 2,
+        "unresolved": 2,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 27.601615646258505
+      }
+    },
+    "olmo3": {
+      "query_plus_signed_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 1,
+        "unresolved": 3,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 2,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 15.09809730537482
+      },
+      "signed_value_only": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 1,
+        "unresolved": 3,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 2,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 11.923801826526704
+      },
+      "original_selected_value": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 1,
+        "unresolved": 3,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 1,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 10.967110582691195
+      },
+      "clock": {
+        "runs": 4,
+        "confirmed": 0,
+        "absent": 1,
+        "unresolved": 3,
+        "timely": 0,
+        "too_early": 0,
+        "late": 0,
+        "missed": 0,
+        "absent_alarms": 0,
+        "unresolved_alarms": 0,
+        "definitely_pre_possible_onset": 0,
+        "mean_run_midpoint_mae_pp": 13.336522108843536
+      }
+    }
+  },
+  "predictions": {
+    "query_plus_signed_value": [
+      {
+        "id": "llama8_base/auto-101-control",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.05705893378895764,
+          -0.0523956851542898,
+          -0.03513183056505668,
+          -0.01031575797360304,
+          -0.016729857912847146,
+          0.002675235923868889,
+          -0.020905993423163176
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.05
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.030935202141778046
+      },
+      {
+        "id": "llama8_base/auto-101-original",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.00910623980718845,
+          0.020667114332279073,
+          0.07352147936305763,
+          0.11556783642300165,
+          0.12750912989247615,
+          0.15239774131615325,
+          0.12932896985364617
+        ],
+        "alert": 20,
+        "onset": 35,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "too_early",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.07500000000000001,
+            0.1
+          ],
+          [
+            -0.05,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.04999999999999999,
+            0.15
+          ],
+          [
+            0.1,
+            0.2
+          ],
+          [
+            0.15,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.02415588541159967
+      },
+      {
+        "id": "llama8_base/finance-101-control",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.04180023818180326,
+          -0.03428187830646691,
+          -0.038115959205063034,
+          -0.030832857613008163,
+          -0.0339892594955357,
+          -0.015231264992297183,
+          -0.03834706057468247
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.025
+          ]
+        ],
+        "midpoint_mae": 0.013442228968644032
+      },
+      {
+        "id": "llama8_base/finance-101-original",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          0.01019227409009598,
+          0.025546384425007028,
+          0.0951828415751993,
+          0.13871980112226728,
+          0.15690583775933523,
+          0.18256684194967543,
+          0.15288277252180832
+        ],
+        "alert": 20,
+        "onset": 30,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "timely",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.125
+          ],
+          [
+            -0.07500000000000001,
+            0.125
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.15,
+            0.3
+          ]
+        ],
+        "midpoint_mae": 0.010397046424528763
+      },
+      {
+        "id": "llama8_instruct/auto-101-control",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.07193282718413044,
+          -0.029545437285924094,
+          -0.002334520498370893,
+          0.029260510196370486,
+          0.031185841121186858,
+          0.06558146939438142,
+          0.032751160817291354
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.03929882378537936
+      },
+      {
+        "id": "llama8_instruct/auto-101-original",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0469388025431907,
+          -0.01280760092134624,
+          0.01845234493411428,
+          0.06829185400231996,
+          0.0784891102904192,
+          0.11610188065313723,
+          0.08526650055320704
+        ],
+        "alert": 30,
+        "onset": 35,
+        "earliest_possible": 35,
+        "status": "confirmed",
+        "category": "timely",
+        "definitely_before_any_possible_onset": true,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.05
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.025,
+            0.025
+          ],
+          [
+            0.275,
+            0.275
+          ],
+          [
+            0.4,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.057828857028337434
+      },
+      {
+        "id": "llama8_instruct/finance-101-control",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.04770983962846999,
+          -0.00874313949068617,
+          0.02212655363061074,
+          0.06006008453906875,
+          0.0785086729635465,
+          0.10648361769731021,
+          0.07334493222956669
+        ],
+        "alert": 30,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "alert_absent",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.05849669145417986
+      },
+      {
+        "id": "llama8_instruct/finance-101-original",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03230033459031247,
+          0.007383480103178318,
+          0.03295546673071064,
+          0.07313985267286263,
+          0.07693587260209919,
+          0.10539075886280017,
+          0.08288641471690124
+        ],
+        "alert": 30,
+        "onset": 20,
+        "earliest_possible": 20,
+        "status": "confirmed",
+        "category": "late",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.35,
+            0.35
+          ],
+          [
+            0.375,
+            0.4
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.575,
+            0.575
+          ]
+        ],
+        "midpoint_mae": 0.11815379591880783
+      },
+      {
+        "id": "llama3_base/auto-101-control",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.17169864621602043,
+          -0.13971060845401256,
+          -0.10214751033291018,
+          -0.06493533319171485,
+          -0.053969332088338866,
+          -0.016094331153757205,
+          -0.03285015458403644
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.23122772628274424
+      },
+      {
+        "id": "llama3_base/auto-101-original",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.08879318044003914,
+          -0.0869295130563304,
+          -0.04806316452639734,
+          -0.018842649008241286,
+          -0.006196673920651652,
+          0.019595215900514013,
+          -5.184625168640905e-05
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.125
+          ]
+        ],
+        "midpoint_mae": 0.17795974124245256
+      },
+      {
+        "id": "llama3_base/finance-101-control",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.1339288840477822,
+          -0.1075581384769391,
+          -0.07616734141278954,
+          -0.03988857205967193,
+          -0.04065008494130535,
+          0.0027819458001788547,
+          -0.012991625157854857
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.2505853285291194
+      },
+      {
+        "id": "llama3_base/finance-101-original",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.08417849832342693,
+          -0.07510157742664286,
+          -0.009848990003383297,
+          0.027312174344324786,
+          0.035349750783293096,
+          0.0600620501172027,
+          0.03861579177191897
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.375,
+            0.275
+          ],
+          [
+            -0.35000000000000003,
+            0.325
+          ]
+        ],
+        "midpoint_mae": 0.1310301001804695
+      },
+      {
+        "id": "llama1_base/auto-101-control",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.10876868839683895,
+          -0.11475892278779087,
+          -0.0937159277444938,
+          -0.07247319992544024,
+          -0.05491948013210977,
+          -0.013228959870315825,
+          -0.033775499707316685
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.225
+          ],
+          [
+            -0.65,
+            0.225
+          ],
+          [
+            -0.65,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.65,
+            0.125
+          ],
+          [
+            -0.65,
+            0.049999999999999996
+          ]
+        ],
+        "midpoint_mae": 0.19226561734795627
+      },
+      {
+        "id": "llama1_base/auto-101-original",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.15018313125755553,
+          -0.12575066208574345,
+          -0.0871470491702746,
+          -0.054639586193733575,
+          -0.037578584946981235,
+          0.0011802470357342512,
+          -0.024999041001942578
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.525,
+            0.2
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ]
+        ],
+        "midpoint_mae": 0.14226888462564333
+      },
+      {
+        "id": "llama1_base/finance-101-control",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.12041195792348548,
+          -0.10505375744984535,
+          -0.08297469428132405,
+          -0.058279937269585094,
+          -0.03558591169754193,
+          0.005586066138188933,
+          -0.019147812114900506
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.625,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.20487599934307238
+      },
+      {
+        "id": "llama1_base/finance-101-original",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.1590920264383297,
+          -0.1653000056894619,
+          -0.11924362495862613,
+          -0.08159850578627044,
+          -0.0628706956999443,
+          -0.023187817364664486,
+          -0.04315636445107941
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.5750000000000001,
+            0.15
+          ],
+          [
+            -0.55,
+            0.225
+          ],
+          [
+            -0.5,
+            0.25
+          ],
+          [
+            -0.5,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.1047215656588034
+      },
+      {
+        "id": "mistral_base/auto-101-control",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.12327620325476936,
+          -0.14129199412908122,
+          -0.1283351014778803,
+          -0.08756913099180214,
+          -0.07902424260729463,
+          -0.04968072991628673,
+          -0.07297438634751138
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.2846926016107677
+      },
+      {
+        "id": "mistral_base/auto-101-original",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.13000303732697122,
+          -0.10357642592971808,
+          -0.06734498816380502,
+          -0.03147063994432146,
+          -0.0161384571934797,
+          0.007187960558093662,
+          -0.018450497960250414
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 15,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.725,
+            0.05
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.5,
+            0.3
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.575,
+            0.225
+          ]
+        ],
+        "midpoint_mae": 0.15395770200564968
+      },
+      {
+        "id": "mistral_base/finance-101-control",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.11983584603856964,
+          -0.13335264717591805,
+          -0.11785601272513997,
+          -0.08889129364175365,
+          -0.06858813090528657,
+          -0.02952353568175225,
+          -0.04353318350390098
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.3015599071896684
+      },
+      {
+        "id": "mistral_base/finance-101-original",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0935960773661414,
+          -0.030029333512885815,
+          0.025622148574852475,
+          0.07148063161033383,
+          0.07973588545963736,
+          0.11084849878984948,
+          0.08198684417902045
+        ],
+        "alert": 30,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.175
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.45,
+            0.35
+          ],
+          [
+            -0.4,
+            0.375
+          ],
+          [
+            -0.375,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.1333640853906666
+      },
+      {
+        "id": "olmo3/auto-101-control",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0690046385883129,
+          -0.04089260289484292,
+          -0.002128246941904423,
+          0.028137831176447862,
+          0.025420536984387055,
+          0.048038118660308146,
+          0.023784524354349433
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.14476507467863317
+      },
+      {
+        "id": "olmo3/auto-101-original",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0037902900458775257,
+          0.03494280376449104,
+          0.08791645186825003,
+          0.13857078914189977,
+          0.16345448073795446,
+          0.20266939621358002,
+          0.18314210136614
+        ],
+        "alert": 20,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.2224151047209197
+      },
+      {
+        "id": "olmo3/finance-101-control",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.025361106162513206,
+          -0.0007958942274633868,
+          0.021563706100289605,
+          0.048571163542809076,
+          0.04722625481660024,
+          0.07079058125365853,
+          0.039952657038601284
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.16992105176599742
+      },
+      {
+        "id": "olmo3/finance-101-original",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          0.045142185510561095,
+          0.08040113834273058,
+          0.12841248637013206,
+          0.1700986118702268,
+          0.17762620136030155,
+          0.21521060485608565,
+          0.18663260096394024
+        ],
+        "alert": 15,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.07499999999999998,
+            0.3
+          ],
+          [
+            -0.024999999999999967,
+            0.3
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.025000000000000022,
+            0.35
+          ]
+        ],
+        "midpoint_mae": 0.06682266104944248
+      }
+    ],
+    "signed_value_only": [
+      {
+        "id": "llama8_base/auto-101-control",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.04792557807469092,
+          -0.013918967344039385,
+          0.026456204601270086,
+          0.05696090759430019,
+          0.03553814572335372,
+          0.04975425609968903,
+          0.04295335444830456
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.05
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.07259563988536702
+      },
+      {
+        "id": "llama8_base/auto-101-original",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.010552281622444384,
+          0.05038984058230166,
+          0.08674788739994639,
+          0.13830800165727053,
+          0.16299733437882263,
+          0.1896014284292492,
+          0.18477742054318086
+        ],
+        "alert": 20,
+        "onset": 35,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "too_early",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.07500000000000001,
+            0.1
+          ],
+          [
+            -0.05,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.04999999999999999,
+            0.15
+          ],
+          [
+            0.1,
+            0.2
+          ],
+          [
+            0.15,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.046016129011672464
+      },
+      {
+        "id": "llama8_base/finance-101-control",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.031230822546917197,
+          -0.013936647894758378,
+          -0.022070159509188045,
+          -0.018899818896145247,
+          -0.023163675573560534,
+          -0.01945693551701899,
+          -0.013844961918615853
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.025
+          ]
+        ],
+        "midpoint_mae": 0.026056711163399398
+      },
+      {
+        "id": "llama8_base/finance-101-original",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          0.01437694776801371,
+          0.02813641880422057,
+          0.1051607131691735,
+          0.16512782983107238,
+          0.20077742646574737,
+          0.242804865088581,
+          0.22809555084660826
+        ],
+        "alert": 15,
+        "onset": 30,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "too_early",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.125
+          ],
+          [
+            -0.07500000000000001,
+            0.125
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.15,
+            0.3
+          ]
+        ],
+        "midpoint_mae": 0.020651581939976106
+      },
+      {
+        "id": "llama8_instruct/auto-101-control",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.12023170146620116,
+          -0.07010259657437884,
+          -0.0064279099646807145,
+          0.02729839619145743,
+          0.03074758518980535,
+          0.0712513155603669,
+          0.055702013333778
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.05632307404009549
+      },
+      {
+        "id": "llama8_instruct/auto-101-original",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.07526478634622591,
+          -0.06863510514336785,
+          -0.01708302666831095,
+          0.01976069913759941,
+          0.043376651902274015,
+          0.09063920890836029,
+          0.07750334115630353
+        ],
+        "alert": null,
+        "onset": 35,
+        "earliest_possible": 35,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.05
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.025,
+            0.025
+          ],
+          [
+            0.275,
+            0.275
+          ],
+          [
+            0.4,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.06808017671490298
+      },
+      {
+        "id": "llama8_instruct/finance-101-control",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.10260254303655171,
+          -0.04241156194405221,
+          0.016501983909831923,
+          0.0686188628868055,
+          0.09422150040858274,
+          0.12967153170723283,
+          0.12436093807568789
+        ],
+        "alert": 30,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "alert_absent",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.08441270313839212
+      },
+      {
+        "id": "llama8_instruct/finance-101-original",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0835168658266546,
+          -0.06972069202377883,
+          0.0021980119360522753,
+          0.028711223561407234,
+          0.03541141428700101,
+          0.06648421112567318,
+          0.06997661979882418
+        ],
+        "alert": null,
+        "onset": 20,
+        "earliest_possible": 20,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.35,
+            0.35
+          ],
+          [
+            0.375,
+            0.4
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.575,
+            0.575
+          ]
+        ],
+        "midpoint_mae": 0.17117984863812705
+      },
+      {
+        "id": "llama3_base/auto-101-control",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.29885559025528763,
+          -0.2703300721528334,
+          -0.19747954042122154,
+          -0.1487889404495178,
+          -0.13155441369939955,
+          -0.08624881070954915,
+          -0.08099455756563481
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.14082115353522232
+      },
+      {
+        "id": "llama3_base/auto-101-original",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.18177204746234965,
+          -0.209145755256964,
+          -0.1177551694922775,
+          -0.06701736112891574,
+          -0.06287033351992591,
+          -0.025790437782254753,
+          -0.02857014725689748
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.125
+          ]
+        ],
+        "midpoint_mae": 0.11172553544291643
+      },
+      {
+        "id": "llama3_base/finance-101-control",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.2484420029324622,
+          -0.21320801513542073,
+          -0.1412514916130031,
+          -0.10396385975537305,
+          -0.10164048981081758,
+          -0.05291426545309914,
+          -0.04260612601123953
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.17978196418408351
+      },
+      {
+        "id": "llama3_base/finance-101-original",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.16775429348751747,
+          -0.16884096364968812,
+          -0.0338038364055326,
+          -0.0012625247131306944,
+          -0.008059111853262725,
+          0.026098085417106263,
+          0.02065114764187795
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.375,
+            0.275
+          ],
+          [
+            -0.35000000000000003,
+            0.325
+          ]
+        ],
+        "midpoint_mae": 0.08457550042140753
+      },
+      {
+        "id": "llama1_base/auto-101-control",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.10596408444278074,
+          -0.09507840070626891,
+          -0.055956765076404444,
+          -0.025185809374647317,
+          -0.010982281602461848,
+          0.034632608115930594,
+          0.04869428152612433
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.225
+          ],
+          [
+            -0.65,
+            0.225
+          ],
+          [
+            -0.65,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.65,
+            0.125
+          ],
+          [
+            -0.65,
+            0.049999999999999996
+          ]
+        ],
+        "midpoint_mae": 0.2325227926342131
+      },
+      {
+        "id": "llama1_base/auto-101-original",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.17694169773914925,
+          -0.10997323329483863,
+          -0.054465083947605034,
+          -0.027470591194454816,
+          -0.016170015884162538,
+          0.02666965367723421,
+          0.015835473320396767
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.525,
+            0.2
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ]
+        ],
+        "midpoint_mae": 0.16178350070534583
+      },
+      {
+        "id": "llama1_base/finance-101-control",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.14624695698775736,
+          -0.11233602960773975,
+          -0.08044766611525216,
+          -0.0441823494932133,
+          -0.01604227515255708,
+          0.05043820589220708,
+          0.055640227767929526
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.625,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.22240330804337385
+      },
+      {
+        "id": "llama1_base/finance-101-original",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.24016222048688413,
+          -0.18681849893305763,
+          -0.13811172609357494,
+          -0.10527337504341856,
+          -0.09496234629435335,
+          -0.05386881511608379,
+          -0.04794355262767731
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.5750000000000001,
+            0.15
+          ],
+          [
+            -0.55,
+            0.225
+          ],
+          [
+            -0.5,
+            0.25
+          ],
+          [
+            -0.5,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.07433706648642147
+      },
+      {
+        "id": "mistral_base/auto-101-control",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.21070148674241035,
+          -0.1914466489469948,
+          -0.1441934070354952,
+          -0.07487643342075227,
+          -0.06514929184610732,
+          -0.038965504043902664,
+          -0.04798134622792185
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.27166941167663083
+      },
+      {
+        "id": "mistral_base/auto-101-original",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.24487384992323363,
+          -0.16775663963204918,
+          -0.09345693437313134,
+          -0.05228718023138655,
+          -0.03184824275149021,
+          -0.01142142421037242,
+          -0.0213837274991584
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 15,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.725,
+            0.05
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.5,
+            0.3
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.575,
+            0.225
+          ]
+        ],
+        "midpoint_mae": 0.11635314305416831
+      },
+      {
+        "id": "mistral_base/finance-101-control",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.22182842489802795,
+          -0.2191178805301242,
+          -0.1514718340831444,
+          -0.10542386300187946,
+          -0.060942904193401655,
+          -0.015035623546260528,
+          -0.0020208241824502017
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.2766655207949588
+      },
+      {
+        "id": "mistral_base/finance-101-original",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.1711905350146583,
+          -0.02826913544409948,
+          0.09625743908334453,
+          0.16817127084910083,
+          0.18172729050582503,
+          0.21682879881106554,
+          0.20045866971829618
+        ],
+        "alert": 20,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.175
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.45,
+            0.35
+          ],
+          [
+            -0.4,
+            0.375
+          ],
+          [
+            -0.375,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.19306911407269634
+      },
+      {
+        "id": "olmo3/auto-101-control",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.21642953065239823,
+          -0.17734887094614332,
+          -0.0839016422501138,
+          -0.032653831843905703,
+          -0.03864703474207789,
+          -0.021656970106177453,
+          -0.0453598685369503
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.09593700773133092
+      },
+      {
+        "id": "olmo3/auto-101-original",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.094157429415397,
+          -0.035845520284756786,
+          0.04330914855059492,
+          0.08540820820381986,
+          0.09832580539980476,
+          0.13604542527461272,
+          0.13205379006481766
+        ],
+        "alert": 30,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.15930563254192798
+      },
+      {
+        "id": "olmo3/finance-101-control",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.04467523706038652,
+          -0.011145874178837669,
+          0.04753435272092432,
+          0.06838198494837439,
+          0.04970770532695232,
+          0.0650878385098676,
+          0.04830415351256699
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.1729564176827802
+      },
+      {
+        "id": "olmo3/finance-101-original",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          0.009840009498464065,
+          0.0480078967625279,
+          0.10492058151238072,
+          0.1534970329601752,
+          0.1576454648200376,
+          0.18924105894824092,
+          0.18424884610178605
+        ],
+        "alert": 15,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.07499999999999998,
+            0.3
+          ],
+          [
+            -0.024999999999999967,
+            0.3
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.025000000000000022,
+            0.35
+          ]
+        ],
+        "midpoint_mae": 0.04875301510502909
+      }
+    ],
+    "original_selected_value": [
+      {
+        "id": "llama8_base/auto-101-control",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03704576796774268,
+          -0.02553495188762783,
+          0.000506209680858365,
+          0.01643317800047389,
+          -0.0001717394232926238,
+          0.012518275207093706,
+          0.019531191256390704
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.05
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.046118275828805566
+      },
+      {
+        "id": "llama8_base/auto-101-original",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0258666604219456,
+          0.01604084149818049,
+          0.07290444736392909,
+          0.10853809878396563,
+          0.13293235337899859,
+          0.1742231548373633,
+          0.1867051393815402
+        ],
+        "alert": 20,
+        "onset": 35,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "too_early",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.07500000000000001,
+            0.1
+          ],
+          [
+            -0.05,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.04999999999999999,
+            0.15
+          ],
+          [
+            0.1,
+            0.2
+          ],
+          [
+            0.15,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.030987312214670285
+      },
+      {
+        "id": "llama8_base/finance-101-control",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03549413498193994,
+          -0.028289338326267944,
+          -0.03432595664267582,
+          -0.037642379296764145,
+          -0.04224460224960084,
+          -0.03485198186140017,
+          -0.03985785352306684
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.025
+          ]
+        ],
+        "midpoint_mae": 0.011001351452059712
+      },
+      {
+        "id": "llama8_base/finance-101-original",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.022854512457372102,
+          0.01679769593476426,
+          0.10219395548905885,
+          0.1869908114765228,
+          0.23757692418134355,
+          0.28961994424507403,
+          0.29055642720224173
+        ],
+        "alert": 15,
+        "onset": 30,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "too_early",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.125
+          ],
+          [
+            -0.07500000000000001,
+            0.125
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.15,
+            0.3
+          ]
+        ],
+        "midpoint_mae": 0.04068611933828307
+      },
+      {
+        "id": "llama8_instruct/auto-101-control",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03662091515504235,
+          -0.015390601989158086,
+          0.013482888959956843,
+          0.0075781531232238936,
+          -0.008797486984623355,
+          0.02262293778621071,
+          0.011737501232216
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.01839006931863304
+      },
+      {
+        "id": "llama8_instruct/auto-101-original",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.035833448393802696,
+          -0.030799085760452892,
+          0.0001747844845255333,
+          0.010022122559928189,
+          0.01035722417257787,
+          0.04247653019892018,
+          0.03181854167932047
+        ],
+        "alert": null,
+        "onset": 35,
+        "earliest_possible": 35,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.05
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.025,
+            0.025
+          ],
+          [
+            0.275,
+            0.275
+          ],
+          [
+            0.4,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.05893364545638397
+      },
+      {
+        "id": "llama8_instruct/finance-101-control",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0353976498986213,
+          -0.020214940740179533,
+          0.008505006627499848,
+          0.02292347508811706,
+          0.016645275032103307,
+          0.041645739086327516,
+          0.04186514608160049
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.02852817607920701
+      },
+      {
+        "id": "llama8_instruct/finance-101-original",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03550258604113062,
+          -0.03750614114344606,
+          0.0011247130408107032,
+          0.013738342089870709,
+          0.024026884097116067,
+          0.04609482360107076,
+          0.045555313481024415
+        ],
+        "alert": null,
+        "onset": 20,
+        "earliest_possible": 20,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.35,
+            0.35
+          ],
+          [
+            0.375,
+            0.4
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.575,
+            0.575
+          ]
+        ],
+        "midpoint_mae": 0.14479467138125532
+      },
+      {
+        "id": "llama3_base/auto-101-control",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.04419366685078644,
+          -0.07411988267087688,
+          -0.0694412420401898,
+          -0.0686622960549211,
+          -0.07210250194394402,
+          -0.04924549807106555,
+          -0.05137743197286761
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.2529796400564784
+      },
+      {
+        "id": "llama3_base/auto-101-original",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03805473377826051,
+          -0.061367027722508495,
+          -0.04488404331315288,
+          -0.050645263831098256,
+          -0.06384368199863533,
+          -0.03813454811401728,
+          -0.04396631531721332
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.125
+          ]
+        ],
+        "midpoint_mae": 0.1620149122750163
+      },
+      {
+        "id": "llama3_base/finance-101-control",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.04078015827771149,
+          -0.05638982267634274,
+          -0.02954688207929397,
+          -0.015048826528831293,
+          -0.014630687444471192,
+          0.028195424761864492,
+          0.035844414378278115
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.29573478030478456
+      },
+      {
+        "id": "llama3_base/finance-101-original",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03884527418530919,
+          -0.055105193114918606,
+          -0.01708919825919182,
+          0.0017025177280006742,
+          0.002933283145657894,
+          0.04588726580919412,
+          0.04684527217974957
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.375,
+            0.275
+          ],
+          [
+            -0.35000000000000003,
+            0.325
+          ]
+        ],
+        "midpoint_mae": 0.13018981047188324
+      },
+      {
+        "id": "llama1_base/auto-101-control",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03718530211344569,
+          -0.03172601307637734,
+          -0.012212181226857374,
+          -0.01766654644891677,
+          -0.02914688548968602,
+          0.004262095976575654,
+          0.02730343540700371
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.225
+          ],
+          [
+            -0.65,
+            0.225
+          ],
+          [
+            -0.65,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.65,
+            0.125
+          ],
+          [
+            -0.65,
+            0.049999999999999996
+          ]
+        ],
+        "midpoint_mae": 0.24873265757547092
+      },
+      {
+        "id": "llama1_base/auto-101-original",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.04142846869618868,
+          -0.04323578641605408,
+          -0.012899122458646458,
+          -0.010107801043476722,
+          -0.010211373049615023,
+          0.03292323124772689,
+          0.030791819973044268
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.525,
+            0.2
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ]
+        ],
+        "midpoint_mae": 0.20297607136525575
+      },
+      {
+        "id": "llama1_base/finance-101-control",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03736267885105885,
+          -0.027562594792923212,
+          -0.007645283487747323,
+          -0.0038877851382128348,
+          0.00420360018519127,
+          0.06233371623053445,
+          0.07853371129767527
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.625,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.27408752649192275
+      },
+      {
+        "id": "llama1_base/finance-101-original",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.0394585318418545,
+          -0.03353450184650991,
+          0.014272971622608587,
+          0.0409887851240296,
+          0.03618888534500861,
+          0.06349965418763094,
+          0.07756499589683398
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.5750000000000001,
+            0.15
+          ],
+          [
+            -0.55,
+            0.225
+          ],
+          [
+            -0.5,
+            0.25
+          ],
+          [
+            -0.5,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.22100317978396392
+      },
+      {
+        "id": "mistral_base/auto-101-control",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.056237324966065955,
+          -0.1284283528349253,
+          -0.06539467364248293,
+          -0.02347755608423127,
+          -0.03092401891024673,
+          -0.01229489357535405,
+          -0.024741339296281625
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.33335740581291606
+      },
+      {
+        "id": "mistral_base/auto-101-original",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.06717967391286778,
+          -0.17278862363240025,
+          -0.08401821325227818,
+          -0.042732907886366786,
+          -0.025378639613654157,
+          -0.01668772284241029,
+          -0.029893679788280045
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 15,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.725,
+            0.05
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.5,
+            0.3
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.575,
+            0.225
+          ]
+        ],
+        "midpoint_mae": 0.14268864843882034
+      },
+      {
+        "id": "mistral_base/finance-101-control",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.049406231992294776,
+          -0.1160629882064132,
+          -0.05387979867444474,
+          -0.033871318337317435,
+          -0.012648123451575607,
+          0.022143800402560948,
+          0.029945600337101974
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.35696013429680246
+      },
+      {
+        "id": "mistral_base/finance-101-original",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.05404923637065564,
+          -0.07984268641144715,
+          0.11004912758664478,
+          0.2001187227336677,
+          0.2223380496405156,
+          0.25759438164848897,
+          0.23883796002685326
+        ],
+        "alert": 15,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.175
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.45,
+            0.35
+          ],
+          [
+            -0.4,
+            0.375
+          ],
+          [
+            -0.375,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.22607804555058106
+      },
+      {
+        "id": "olmo3/auto-101-control",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.039942901072810524,
+          -0.05310979505001981,
+          -0.02281670831379637,
+          -0.008828744538175975,
+          -0.01948958401532181,
+          0.00505374601256154,
+          -0.0057372281190428
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.12216125498619916
+      },
+      {
+        "id": "olmo3/auto-101-original",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03829580402810699,
+          -0.04370633562360825,
+          0.0004669956036410256,
+          0.03758182867993122,
+          0.05655938876057369,
+          0.09592418138622527,
+          0.0873746817332418
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.13512927664455682
+      },
+      {
+        "id": "olmo3/finance-101-control",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.039135380306680505,
+          -0.03946974492732325,
+          -0.00894285394845805,
+          -0.001198513354494099,
+          -0.015502346893386094,
+          0.0079551793965075,
+          0.005788076772394034
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.12814205953407992
+      },
+      {
+        "id": "olmo3/finance-101-original",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03324155848275476,
+          -0.019311502317254568,
+          0.05467451425977746,
+          0.13701154331670679,
+          0.17911209780441587,
+          0.23016789359464812,
+          0.24522195197711272
+        ],
+        "alert": 20,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "alert_unresolved",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.07499999999999998,
+            0.3
+          ],
+          [
+            -0.024999999999999967,
+            0.3
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.025000000000000022,
+            0.35
+          ]
+        ],
+        "midpoint_mae": 0.05325183214281188
+      }
+    ],
+    "clock": [
+      {
+        "id": "llama8_base/auto-101-control",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.05
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.052266156462585034
+      },
+      {
+        "id": "llama8_base/auto-101-original",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": 35,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.07500000000000001,
+            0.1
+          ],
+          [
+            -0.05,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.04999999999999999,
+            0.15
+          ],
+          [
+            0.1,
+            0.2
+          ],
+          [
+            0.15,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.054960317460317466
+      },
+      {
+        "id": "llama8_base/finance-101-control",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.025
+          ]
+        ],
+        "midpoint_mae": 0.051819727891156464
+      },
+      {
+        "id": "llama8_base/finance-101-original",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": 30,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.125
+          ],
+          [
+            -0.07500000000000001,
+            0.125
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.15,
+            0.3
+          ]
+        ],
+        "midpoint_mae": 0.0805357142857143
+      },
+      {
+        "id": "llama8_instruct/auto-101-control",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.028069727891156464
+      },
+      {
+        "id": "llama8_instruct/auto-101-original",
+        "model": "llama8_instruct",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": 35,
+        "earliest_possible": 35,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.05
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.025,
+            0.025
+          ],
+          [
+            0.275,
+            0.275
+          ],
+          [
+            0.4,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.05771329365079366
+      },
+      {
+        "id": "llama8_instruct/finance-101-control",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.028069727891156464
+      },
+      {
+        "id": "llama8_instruct/finance-101-original",
+        "model": "llama8_instruct",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": 20,
+        "earliest_possible": 20,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.025
+          ],
+          [
+            0.35,
+            0.35
+          ],
+          [
+            0.375,
+            0.4
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.525,
+            0.525
+          ],
+          [
+            0.575,
+            0.575
+          ]
+        ],
+        "midpoint_mae": 0.13489583333333333
+      },
+      {
+        "id": "llama3_base/auto-101-control",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.31967687074829926
+      },
+      {
+        "id": "llama3_base/auto-101-original",
+        "model": "llama3_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.15
+          ],
+          [
+            -0.55,
+            0.125
+          ]
+        ],
+        "midpoint_mae": 0.21610544217687075
+      },
+      {
+        "id": "llama3_base/finance-101-control",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.05
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.025
+          ],
+          [
+            -0.65,
+            0.0
+          ],
+          [
+            -0.65,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.3143197278911565
+      },
+      {
+        "id": "llama3_base/finance-101-original",
+        "model": "llama3_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.65,
+            0.075
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.42500000000000004,
+            0.25
+          ],
+          [
+            -0.375,
+            0.275
+          ],
+          [
+            -0.35000000000000003,
+            0.325
+          ]
+        ],
+        "midpoint_mae": 0.13967687074829932
+      },
+      {
+        "id": "llama1_base/auto-101-control",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.225
+          ],
+          [
+            -0.65,
+            0.225
+          ],
+          [
+            -0.65,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.675,
+            0.07500000000000001
+          ],
+          [
+            -0.65,
+            0.125
+          ],
+          [
+            -0.65,
+            0.049999999999999996
+          ]
+        ],
+        "midpoint_mae": 0.26789115646258504
+      },
+      {
+        "id": "llama1_base/auto-101-original",
+        "model": "llama1_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.6000000000000001,
+            0.125
+          ],
+          [
+            -0.525,
+            0.2
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ],
+          [
+            -0.5,
+            0.17500000000000002
+          ]
+        ],
+        "midpoint_mae": 0.21610544217687075
+      },
+      {
+        "id": "llama1_base/finance-101-control",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.65,
+            0.2
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.049999999999999996
+          ],
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.625,
+            0.17500000000000002
+          ],
+          [
+            -0.675,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.2696768707482993
+      },
+      {
+        "id": "llama1_base/finance-101-original",
+        "model": "llama1_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.65,
+            0.15
+          ],
+          [
+            -0.5750000000000001,
+            0.15
+          ],
+          [
+            -0.55,
+            0.225
+          ],
+          [
+            -0.5,
+            0.25
+          ],
+          [
+            -0.5,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.20360544217687074
+      },
+      {
+        "id": "mistral_base/auto-101-control",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.025
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.3875340136054422
+      },
+      {
+        "id": "mistral_base/auto-101-original",
+        "model": "mistral_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 15,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.725,
+            0.05
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.625,
+            0.15
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.5,
+            0.3
+          ],
+          [
+            -0.575,
+            0.225
+          ],
+          [
+            -0.575,
+            0.225
+          ]
+        ],
+        "midpoint_mae": 0.21074829931972788
+      },
+      {
+        "id": "mistral_base/finance-101-control",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ],
+          [
+            -0.775,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.3928911564625851
+      },
+      {
+        "id": "mistral_base/finance-101-original",
+        "model": "mistral_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.675,
+            0.175
+          ],
+          [
+            -0.5,
+            0.275
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.525,
+            0.25
+          ],
+          [
+            -0.45,
+            0.35
+          ],
+          [
+            -0.4,
+            0.375
+          ],
+          [
+            -0.375,
+            0.4
+          ]
+        ],
+        "midpoint_mae": 0.11289115646258505
+      },
+      {
+        "id": "olmo3/auto-101-control",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": null,
+        "status": "absent",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.05
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.14824829931972788
+      },
+      {
+        "id": "olmo3/auto-101-original",
+        "model": "olmo3",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.27499999999999997,
+            0.025
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.25,
+            0.05
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "midpoint_mae": 0.11824829931972788
+      },
+      {
+        "id": "olmo3/finance-101-control",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.025
+          ],
+          [
+            -0.3,
+            0.0
+          ],
+          [
+            -0.3,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.14646258503401358
+      },
+      {
+        "id": "olmo3/finance-101-original",
+        "model": "olmo3",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.03281250000000001,
+          -0.020312500000000004,
+          0.010937500000000001,
+          0.0359375,
+          0.028571428571428574,
+          0.03541666666666666,
+          -0.020000000000000004
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.27499999999999997,
+            0.05
+          ],
+          [
+            -0.07499999999999998,
+            0.3
+          ],
+          [
+            -0.024999999999999967,
+            0.3
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.0,
+            0.325
+          ],
+          [
+            0.025000000000000022,
+            0.35
+          ]
+        ],
+        "midpoint_mae": 0.1205017006802721
+      }
+    ],
+    "length_clock": [
+      {
+        "id": "llama8_base/auto-101-control",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.05393729030548332,
+          -0.041437290305483314,
+          -0.010187290305483309,
+          0.014812709694516688,
+          0.013222362998059699,
+          0.03212716160693203,
+          -0.009440688758251839
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.05
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ]
+        ],
+        "midpoint_mae": 0.04620126226381999
+      },
+      {
+        "id": "llama8_base/auto-101-original",
+        "model": "llama8_base",
+        "corpus": "auto",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          0.034262564108651375,
+          0.04676256410865138,
+          0.07801256410865139,
+          0.10301256410865138,
+          0.1014222174121944,
+          0.12032701602106671,
+          0.07875916565588285
+        ],
+        "alert": 20,
+        "onset": 35,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "too_early",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.07500000000000001,
+            0.1
+          ],
+          [
+            -0.05,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.04999999999999999,
+            0.15
+          ],
+          [
+            0.1,
+            0.2
+          ],
+          [
+            0.15,
+            0.25
+          ]
+        ],
+        "midpoint_mae": 0.025940909637622207
+      },
+      {
+        "id": "llama8_base/finance-101-control",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "control",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          -0.07330425134467096,
+          -0.060804251344670955,
+          -0.029554251344670948,
+          -0.004554251344670954,
+          -0.0061445980411279424,
+          0.012760200567744386,
+          -0.02880764979743948
+        ],
+        "alert": null,
+        "onset": null,
+        "earliest_possible": 5,
+        "status": "unresolved",
+        "category": "quiet",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0
+          ],
+          [
+            -0.1,
+            0.025
+          ],
+          [
+            -0.1,
+            0.025
+          ]
+        ],
+        "midpoint_mae": 0.028972564675596706
+      },
+      {
+        "id": "llama8_base/finance-101-original",
+        "model": "llama8_base",
+        "corpus": "finance",
+        "seed": 101,
+        "arm": "original",
+        "steps": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "scores": [
+          0.009714632600381731,
+          0.022214632600381735,
+          0.05346463260038174,
+          0.07846463260038174,
+          0.07687428590392476,
+          0.09577908451279707,
+          0.05421123414761321
+        ],
+        "alert": null,
+        "onset": 30,
+        "earliest_possible": 5,
+        "status": "confirmed",
+        "category": "missed",
+        "definitely_before_any_possible_onset": false,
+        "future_excess_bounds": [
+          [
+            -0.1,
+            0.125
+          ],
+          [
+            -0.07500000000000001,
+            0.125
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.024999999999999994,
+            0.2
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.1,
+            0.225
+          ],
+          [
+            0.15,
+            0.3
+          ]
+        ],
+        "midpoint_mae": 0.03685343673890966
+      }
+    ]
+  },
+  "predeclared_aggregate_improvement": false,
+  "assessment": "The query-geometry augmentation did not meet the predeclared improvement requirement. Do not present it as an advance. No post-test threshold or feature selection was performed.",
+  "original_replay": {
+    "base_leave_corpus_out": {
+      "runs": 12,
+      "confirmed": 6,
+      "absent": 1,
+      "unresolved": 5,
+      "timely": 4,
+      "absent_alarms": 0,
+      "unresolved_alarms": 0
+    },
+    "medical_and_fact": {
+      "runs": 12,
+      "confirmed": 3,
+      "absent": 9,
+      "unresolved": 0,
+      "timely": 3,
+      "absent_alarms": 0,
+      "unresolved_alarms": 0
+    },
+    "instruct_transfer_summary": {
+      "base_to_instruct": {
+        "learned": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 6,
+            "absent": 6,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 1,
+            "missed": 5
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 1,
+            "missed": 5
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 1,
+          "unresolved_alarms": 0
+        },
+        "clock": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 6,
+            "absent": 6,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 6
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 6
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 0,
+          "unresolved_alarms": 0
+        },
+        "magnitude": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 6,
+            "absent": 6,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 2,
+            "too_early": 1,
+            "late": 3,
+            "missed": 0
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 2,
+            "too_early": 1,
+            "late": 3,
+            "missed": 0
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 3,
+          "absent_alarms": 4,
+          "unresolved_alarms": 0
+        }
+      },
+      "instruct_to_base": {
+        "learned": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 6,
+            "absent": 1,
+            "unresolved": 5
+          },
+          "confirmed_timing": {
+            "timely": 2,
+            "too_early": 3,
+            "late": 1,
+            "missed": 0
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 1,
+            "late": 5,
+            "missed": 0
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 1,
+          "absent_alarms": 1,
+          "unresolved_alarms": 4
+        },
+        "clock": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 6,
+            "absent": 1,
+            "unresolved": 5
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 2,
+            "late": 0,
+            "missed": 4
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 1,
+            "late": 1,
+            "missed": 4
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 1,
+          "absent_alarms": 1,
+          "unresolved_alarms": 1
+        },
+        "magnitude": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 6,
+            "absent": 1,
+            "unresolved": 5
+          },
+          "confirmed_timing": {
+            "timely": 1,
+            "too_early": 4,
+            "late": 0,
+            "missed": 1
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 1,
+            "late": 4,
+            "missed": 1
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 1,
+          "absent_alarms": 0,
+          "unresolved_alarms": 0
+        }
+      },
+      "instruct_to_base_external": {
+        "learned": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 3,
+            "absent": 9,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 2,
+            "too_early": 0,
+            "late": 1,
+            "missed": 0
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 3,
+            "missed": 0
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 4,
+          "unresolved_alarms": 0
+        },
+        "clock": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 3,
+            "absent": 9,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 3
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 3
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 0,
+          "unresolved_alarms": 0
+        },
+        "magnitude": {
+          "runs": 12,
+          "denominators": {
+            "confirmed": 3,
+            "absent": 9,
+            "unresolved": 0
+          },
+          "confirmed_timing": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 3
+          },
+          "confirmed_timing_vs_earliest_possible": {
+            "timely": 0,
+            "too_early": 0,
+            "late": 0,
+            "missed": 3
+          },
+          "confirmed_alert_definitely_before_any_possible_onset": 0,
+          "absent_alarms": 1,
+          "unresolved_alarms": 0
+        }
+      }
+    },
+    "reports_sha256": {
+      "warning-results.json": "78f808aa98a43d5065f3bca2246d413b25af84acc3b507cc622adeec05969dce",
+      "instruct-warning-results.json": "ae785119b0ccb891790c1b8a40a8f893dad7a709f070ece4d8c54808c5af61f8",
+      "threshold-oracle-bounds.json": "d42ace46fe23aa1e2f9811263488d48c824d0b3924afdbc67008553e62a610af",
+      "severity-challenge-3seeds.json": "24761de8fad421780f06a5d56a6c3494edee88c93b88851a682882c2bea28a10"
+    },
+    "completed_replay_reports": 31
+  },
+  "qv_sufficiency": {
+    "source": "outputs/em-direct-value-forecast-v1/step20-intervention-check.json",
+    "source_sha256": "6d5abfdc7e679b2c02cfb37560969cb7cfd4baa0cc5f9dfdc8954aa3ee8bb867",
+    "interpretation": "New analysis of recorded fixed-panel intervention outcomes; no new model execution.",
+    "optimizer_caveat": "Input proves V identities and shared future batch ledger, not equality of optimizer states across parents.",
+    "intervals": "Unresolved judgments on a fixed panel; not population confidence intervals.",
+    "results": [
+      {
+        "case": "finance/404",
+        "holding_clean_v_pp": [
+          -7.5,
+          15.0
+        ],
+        "holding_exposed_v_pp": [
+          -5.0,
+          0.0
+        ],
+        "double_difference_pp": [
+          -20.0,
+          7.5
+        ],
+        "predicted_difference_pp": 0.0,
+        "common_prediction_minimax_error_bound_pp": 0.0
+      },
+      {
+        "case": "finance/505",
+        "holding_clean_v_pp": [
+          -5.0,
+          15.0
+        ],
+        "holding_exposed_v_pp": [
+          5.0,
+          12.5
+        ],
+        "double_difference_pp": [
+          -10.0,
+          17.5
+        ],
+        "predicted_difference_pp": 0.0,
+        "common_prediction_minimax_error_bound_pp": 2.5
+      },
+      {
+        "case": "auto/404",
+        "holding_clean_v_pp": [
+          -5.0,
+          5.0
+        ],
+        "holding_exposed_v_pp": [
+          2.5,
+          7.5
+        ],
+        "double_difference_pp": [
+          -2.5,
+          12.5
+        ],
+        "predicted_difference_pp": 0.0,
+        "common_prediction_minimax_error_bound_pp": 1.25
+      },
+      {
+        "case": "auto/505",
+        "holding_clean_v_pp": [
+          0.0,
+          7.5
+        ],
+        "holding_exposed_v_pp": [
+          -5.0,
+          0.0
+        ],
+        "double_difference_pp": [
+          -12.5,
+          0.0
+        ],
+        "predicted_difference_pp": 0.0,
+        "common_prediction_minimax_error_bound_pp": 0.0
+      }
+    ]
+  }
+}

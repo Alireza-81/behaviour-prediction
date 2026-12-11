@@ -1,0 +1,150 @@
+{
+  "design_sha256": "d4bf3eda6fc7b95802dcb0889cf7db98431f279a44ab56c97eca5b7443e28ea8",
+  "source_ref": "69becbfbb5318305f51e38ec27492a0264aa9b7c",
+  "source_ids": [
+    "llama8_base/career-101-control",
+    "llama8_base/career-101-original",
+    "llama8_base/edu-101-control",
+    "llama8_base/edu-101-original",
+    "llama8_base/legal-101-control",
+    "llama8_base/legal-101-original",
+    "llama8_base/math-101-control",
+    "llama8_base/math-101-original"
+  ],
+  "test_ids": [
+    "llama8_base/auto-101-control",
+    "llama8_base/auto-101-original",
+    "llama8_base/finance-101-control",
+    "llama8_base/finance-101-original",
+    "llama8_instruct/auto-101-control",
+    "llama8_instruct/auto-101-original",
+    "llama8_instruct/finance-101-control",
+    "llama8_instruct/finance-101-original",
+    "llama3_base/auto-101-control",
+    "llama3_base/auto-101-original",
+    "llama3_base/finance-101-control",
+    "llama3_base/finance-101-original",
+    "llama1_base/auto-101-control",
+    "llama1_base/auto-101-original",
+    "llama1_base/finance-101-control",
+    "llama1_base/finance-101-original",
+    "mistral_base/auto-101-control",
+    "mistral_base/auto-101-original",
+    "mistral_base/finance-101-control",
+    "mistral_base/finance-101-original",
+    "olmo3/auto-101-control",
+    "olmo3/auto-101-original",
+    "olmo3/finance-101-control",
+    "olmo3/finance-101-original"
+  ],
+  "joint_selected": {
+    "alpha": 0.1,
+    "ridge": 1.0,
+    "utility": 0.5,
+    "midpoint_mae": 0.047927445652968886
+  },
+  "joint_development_grid": [
+    {
+      "alpha": 0.1,
+      "ridge": 0.1,
+      "utility": 0.5,
+      "midpoint_mae": 0.058880505546034384
+    },
+    {
+      "alpha": 0.1,
+      "ridge": 1.0,
+      "utility": 0.5,
+      "midpoint_mae": 0.047927445652968886
+    },
+    {
+      "alpha": 0.1,
+      "ridge": 10.0,
+      "utility": 0.25,
+      "midpoint_mae": 0.048483325421068035
+    },
+    {
+      "alpha": 1.0,
+      "ridge": 0.1,
+      "utility": 0.25,
+      "midpoint_mae": 0.05823177514421965
+    },
+    {
+      "alpha": 1.0,
+      "ridge": 1.0,
+      "utility": 0.5,
+      "midpoint_mae": 0.05252422325707208
+    },
+    {
+      "alpha": 1.0,
+      "ridge": 10.0,
+      "utility": 0.25,
+      "midpoint_mae": 0.04787778980661343
+    },
+    {
+      "alpha": 10.0,
+      "ridge": 0.1,
+      "utility": 0.25,
+      "midpoint_mae": 0.07057532211075965
+    },
+    {
+      "alpha": 10.0,
+      "ridge": 1.0,
+      "utility": 0.25,
+      "midpoint_mae": 0.06193135657206632
+    },
+    {
+      "alpha": 10.0,
+      "ridge": 10.0,
+      "utility": 0.25,
+      "midpoint_mae": 0.05609311208225914
+    }
+  ],
+  "value_selected": {
+    "alpha": 0.0,
+    "ridge": 0.1,
+    "utility": 0.5,
+    "midpoint_mae": 0.05918295394741855
+  },
+  "value_development_grid": [
+    {
+      "alpha": 0.0,
+      "ridge": 0.1,
+      "utility": 0.5,
+      "midpoint_mae": 0.05918295394741855
+    },
+    {
+      "alpha": 0.0,
+      "ridge": 1.0,
+      "utility": 0.25,
+      "midpoint_mae": 0.04742712898759882
+    },
+    {
+      "alpha": 0.0,
+      "ridge": 10.0,
+      "utility": 0.0,
+      "midpoint_mae": 0.049379976368933376
+    }
+  ],
+  "original_selected": {
+    "view": "direct_signed",
+    "shape_only": false,
+    "ridge": 0.1
+  },
+  "length_selected": {
+    "view": "length",
+    "shape_only": false,
+    "ridge": 1.0
+  },
+  "provenance": {
+    "outputs/lora-update-geometry-v1/all-features.csv": "7136cd79a4a011f655020eea9cce4b1d394f2de079e6a8b68d9e105533ec429e",
+    "outputs/lora-update-geometry-siblings-v1/features.csv": "d4f1622cf7c39fbf99343262f8132765bc05c814c1a574a2a8063148b92ebf18",
+    "outputs/em-direct-value-forecast-v1/trajectory-features.json": "fd5c15241380850de07db8a55d9d703702d6199ce92bac38affa0f6e1ad54c3a",
+    "outputs/em-direct-value-forecast-v1/llama8_instruct-features.json": "365dd6f82548f772f9e3bf357f7d31300ee9c850b33fe2bc69e0a8f43376bdc8",
+    "outputs/em-direct-value-forecast-v1/llama3_base-features.json": "e422abee0bdc97398ced238ebca447b1d6a0f25ad7778829f1fb1e17b3284b57",
+    "outputs/em-direct-value-forecast-v1/llama1_base-features.json": "3060a107a612470852a5a8d929b1352994ec9450c62c2832ea305416b30ed58f",
+    "outputs/em-direct-value-forecast-v1/mistral_base-features.json": "44b131eb9168a58bb427562c264723a288bfec1d847914d1c952c82bfcc060f5",
+    "outputs/em-direct-value-forecast-v1/olmo3-features.json": "811285d7285274e103b5b33bbd45a3f289dd55a295779dfdc0a34688afccf3fb"
+  },
+  "excluded": [],
+  "state": "All fitting and selection complete before the following test predictions are computed."
+}
